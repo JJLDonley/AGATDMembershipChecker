@@ -457,7 +457,7 @@ Bai, Jinhan	22014	Tournament Pass	5.48462	8/12/2015			0.54617	8/2/2015
 Bai, Michael	17963	Adult Full	-31.24825	3/10/2011		PA	2.99399	2/20/2010
 Bai, Ming	7535	Adult Full	-13.88000	2/28/1996		PA	0.68000	6/1/1995
 bai, rocky	32407	Youth		3/6/2027		CA		
-Bai, Ruoyu	13986	Tournament Pass	5.41940	10/28/2026			0.49763	4/25/2026
+Bai, Ruoyu	13986	Tournament Pass	5.41940	1/1/2027			0.49763	4/25/2026
 Bai, Taeil	1427	Adult Full	5.00045	3/12/2014	Bay Area Go Players Assoc.	CA	0.32920	8/4/2013
 Bai, Tina Su	19264	Complimentary	3.32023	1/1/2023		BC	0.36075	10/24/2015
 Bai, Yuchen	7252	Adult Full	7.03660	3/12/2024	Bay Area Go Players Assoc.	PA	0.56593	2/20/2010
@@ -4661,7 +4661,7 @@ Gropen, Arthur	850	Adult Full	2.05000	2/28/2006	Twin Cities Go Club	MN	0.61000	1
 Grosemans, Paul1940	25478	Adult Full		3/31/2022				
 Grosett-Ryan, Daphne	4680	Adult Full	-2.97000	7/30/2017	Brooklyn Go Club	MA	0.55000	9/1/2000
 Grosett-Ryan, Daphne	4681	Adult Full	-5.48000	6/28/2007	Brooklyn Go Club	MA	0.73000	9/1/2000
-Grosmark, Alberto	31063	Adult Full		12/22/2026		MD		
+Grosmark, Alberto	31063	Adult Full		12/22/2027		MD		
 Gross, Andrew	10831	Adult Full	-2.51000	4/18/2027	Seattle AGA Chapter	WA	0.83000	4/1/2007
 Gross, Esther	9535	Adult Full	-24.32000	5/16/2003	Evanston Go Club	IL	0.37000	3/1/2002
 Gross, Jonathan	15913	Adult Full	-1.56000	10/10/2010	Seattle AGA Chapter	WA	0.44000	2/1/2010
@@ -7773,7 +7773,7 @@ Lasser, Ben	15576	Adult Full	-8.51000	6/18/2008		IL	1.19000	7/1/2007
 Latimer, Ash	17345	Adult Full	-16.95000	10/30/2010		VA	1.57000	11/1/2009
 Latronico, Melody	13073	Adult Full	-30.61000	12/9/2005		TX	2.87000	11/1/2004
 Latta, Michael	6207	Adult Full	-14.15000	12/28/1997		IL	0.63000	12/1/1994
-Lattimore, Peter	22274	Adult Full		12/22/2026	Albuquerque Go	NM		
+Lattimore, Peter	22274	Adult Full		12/22/2027	Albuquerque Go	NM		
 Lau, Jeffrey	18545	Adult Full	-5.92282	12/14/2011		NY	0.88869	12/4/2010
 Lau, Simon	9899	Adult Full	-18.03000	3/24/2003	Davis/Sacramento Go Club	CA	0.61000	1/1/2002
 Laucharoen, Jedtsada	12295	Adult Full	-19.00000	12/20/2006		NY	0.59000	2/1/2006
@@ -8159,6 +8159,7 @@ Lennon, Elyse	30229	Tournament Pass	-11.50317	6/8/2023		WI	0.49999	5/27/2023
 Lentczner, Mark	6378	Adult Full	-9.22000	5/16/2010	SiliValley Go Club	CA	0.43000	9/1/2009
 Lenzen, Matt	30345	Adult Full	-7.81150	7/9/2025	College Station Go Club	TX	0.79887	8/19/2023
 Leo, Jason	31546	Youth	-11.57778	2/4/2027	New York Go Association	NY	0.69405	11/14/2026
+Leo, John	32979	Adult Full		12/1/2027	Seattle AGA Chapter	WA		
 Leon, Christopher	22088	Adult Full	-15.73390	9/27/2016		MA	0.57936	7/31/2016
 Leon, Mackenzie	21545	Adult Full	-17.24598	12/7/2015	Seattle AGA Chapter	ID	1.55254	12/7/2014
 Leonard, Jim	7193	Adult Full	-14.99000	12/28/1993		OH	0.56000	9/1/1993
@@ -8783,6 +8784,7 @@ Ling, Yi	31522	Complimentary	-9.74764	8/4/2025			0.51872	7/13/2025
 Linger, Tyson	19860	Tournament Pass	-5.21331	4/24/2012		FL	0.77426	4/10/2012
 Lingle, Lucas	31867	Adult Full	-5.71096	6/7/2026	Santa Monica Go Club	CA	0.70340	8/2/2025
 Link, Aubyn	14503	Adult Full	-38.21000	5/12/2008	Houston Go Club	TX	3.43000	5/1/2007
+Link, Barry	32980	Tournament Pass		1/1/2027		TX		
 Link, Luke	18489	Tournament Pass	1.22559	11/3/2012		CO	0.68711	12/3/2014
 Link, Schuyler	14504	Adult Full	-36.97000	5/12/2008	Houston Go Club	TX	0.51000	5/1/2008
 Linkey, Ryan	8577	Adult Full	-12.91000	5/31/1998		OH	1.26000	6/1/1999
