@@ -2999,6 +2999,7 @@ d'Avezac, Mayeul	14761	Adult Full	-3.45000	10/9/2007		CO	0.64000	10/1/2007
 David, Brian	19739	Adult Full	-5.79139	7/19/2015	Twin Cities Go Club	MN	0.45096	2/28/2015
 David, John	16917	Adult Full	4.00000	10/17/2009			0.67000	11/1/2008
 David, Sonya	20198	Adult Full		9/14/2024	Crane's Nest Go Club	LA		
+David, Sonya	32981	Adult Full		12/4/2027				
 David Steward, Gage	25378	Adult Full	2.49790	1/11/2027		UT	0.75747	2/28/2026
 Davidson, Jeffrey	18399	Adult Full	-32.12857	11/16/2011			2.71845	2/16/2013
 Davidson, Jonathan	22568	Tournament Pass	2.44057	4/18/2016		CA	0.54069	7/23/2016
@@ -10276,7 +10277,7 @@ Morrison, Michael	6871	Adult Full	-6.89489	8/1/2011		IL	0.57397	7/24/2010
 Morrison, Roberto	16847	Tournament Pass	1.93000	9/28/2008			0.65000	10/1/2008
 Morrison, Zahn	31067	Adult Full	-3.34759	6/21/2025	Triangle Go Group	MO	0.59218	6/20/2024
 Morrow, Will	8420	Adult Full	-3.96000	11/30/2010	Evanston Go Club	CO	0.50000	10/1/2008
-Morse, Chris	20310	Adult Full	-4.61479	11/20/2026	Western Mass. Go Club	MA	0.29003	11/22/2025
+Morse, Chris	20310	Adult Full	-4.61479	12/2/2027	Western Mass. Go Club	MA	0.29003	11/22/2025
 Morse, Evan	11276	Adult Full	-4.23000	9/24/2005		CT	0.38000	7/1/2005
 Morse, Geordie	15477	Adult Full	-13.58000	12/14/2009			0.54000	12/1/2008
 Morse, Nate	23952	Adult Full	6.09385	7/17/2027		NY	0.38286	7/25/2026
@@ -11923,7 +11924,7 @@ Rickhoff, Kevin	16186	Adult Full	-4.71000	1/17/2009		CA	0.72000	2/1/2008
 Ricotti, Noemi	32166	Youth		10/27/2026	Univ. of Maryland Go Club			
 Rida, Ziad	9866	Adult Full	-2.22000	3/13/2005	Princeton Go Club	NJ	0.87000	3/1/2004
 Ridgeway, Nathan	32285	Tournament Pass	-8.43611	2/12/2026		SC	1.34638	1/17/2026
-Ridley, Evan	32912	Adult Full		10/19/2027	Arizona Go Club	AZ		
+Ridley, Evan	32912	Adult Full		10/19/2027		AZ		
 Riedeman, Dirk Evert Jan	21412	Complimentary	3.99482	1/1/2023			0.53120	8/10/2014
 Riedeman, Emil	21415	Complimentary	-17.43515	1/1/2023			0.80821	8/10/2014
 Riedeman, Marcel	21414	Complimentary	-9.72835	1/1/2023			0.58202	8/10/2014
