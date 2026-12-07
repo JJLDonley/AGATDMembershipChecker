@@ -4529,7 +4529,7 @@ Gorman, Jonathan	10969	Tournament Pass	-7.99000	4/5/2004		MI	0.69000	4/1/2004
 Gormley, Zachary	24595	Adult Full	2.38346	5/8/2021		UT	0.52096	7/14/2019
 Gornall, David	4843	Adult Full	-11.45000	1/31/1999	Charlotte Go Club	NC	0.50000	12/1/1996
 Gorsline, David	10866	Adult Full	-19.39000	1/11/2003	Seattle AGA Chapter	WA	2.37000	10/1/2001
-Gorsuch, eddy	12375	Adult Full		1/16/2027		CA		
+Gorsuch, eddy	12375	Adult Full		12/7/2027		CA		
 Goss, Chris	16511	Adult Full	-20.96000	4/6/2009		VA	0.81000	12/1/2008
 Goss, IlanaRei	17485	Adult Full	-24.25000	5/2/2010	Massachusetts Go Association	MA	1.51000	8/1/2009
 Gossett, John	9602	Adult Full	-18.78000	10/1/2005	Austin Go Club	TX	1.11000	11/1/2004
@@ -5770,7 +5770,7 @@ Huang, Alex	25025	Tournament Pass	-22.27591	1/14/2020			1.00230	10/26/2019
 Huang, Alexander	22167	Adult Full	-5.52896	11/3/2019		NY	0.42583	4/20/2019
 Huang, Alvin	26213	Adult Full	6.67268	4/11/2027		WA	0.30512	7/25/2026
 Huang, Amy	12220	Adult Full	-22.22000	11/2/2004	Empty Sky Go Club	NY	0.70000	2/1/2004
-Huang, An	22126	Tournament Pass	6.90050	9/27/2015		MA	0.62977	9/26/2015
+Huang, An	22126	Adult Full	6.90050	12/5/2027		MA	0.62977	9/26/2015
 Huang, Andrew	13637	Adult Full	6.07751	8/27/2027	Princeton Go Club	NY	0.31584	9/12/2026
 Huang, Andrew	19672	Youth	-31.67350	2/16/2013		CO	0.91625	5/12/2012
 Huang, Barbara	14149	Youth	-7.23851	1/5/2016		NY	0.25513	3/2/2013
@@ -8962,7 +8962,7 @@ Liu, Siqi	14388	Adult Full	-29.30000	3/19/2007	Evanston Go Club	IL	0.76000	4/1/2
 Liu, Siyuan	24375	Adult Full	-25.52965	12/16/2019		CA	2.86848	9/29/2018
 Liu, Songsong	24471	Adult Full	-29.22071	2/21/2020		VA	1.03282	10/26/2019
 Liu, Steve	19379	Complimentary	5.37703	4/18/2027	Austin Go Club	TX	0.61055	10/15/2011
-Liu, Sung-Yen	25338	Tournament Pass	5.66785	11/11/2025		WA	0.40390	10/12/2025
+Liu, Sung-Yen	25338	Adult Full	5.66785	12/5/2027		WA	0.40390	10/12/2025
 Liu, Thomas	13697	Adult Full	2.77000	6/19/2008	Massachusetts Go Association	MA	0.58000	5/1/2007
 Liu, Thomas	30687	Youth		1/15/2025		NY		
 Liu, Tianyi	18357	Adult Full	5.55313	9/16/2013		CA	0.53851	1/7/2012
@@ -14328,7 +14328,7 @@ Tu, Oscar	32790	Adult Full	-16.56046	8/22/2027		CA	1.17444	9/5/2026
 Tu, Serena	25075	Youth		2/1/2022		OH		
 Tu, Teng	32719	Youth	-2.53274	7/22/2027		CA	0.62207	10/24/2026
 Tu, Tom Nai-Tang	1445	Tournament Pass	6.58000	6/19/2002		CA	0.62000	5/1/2002
-Tu, Xinyu	10446	Adult Full	6.71014	12/23/2025	Western Mass. Go Club	NJ	0.37183	10/18/2025
+Tu, Xinyu	10446	Adult Full	6.71014	12/5/2027	Western Mass. Go Club	NJ	0.37183	10/18/2025
 Tu, yixiao	32545	Youth		4/30/2027		CA		
 Tuan, Henry	6687	Adult Full	2.10000	10/28/1994		IL	0.00000	1/15/1994
 Tuan, Shiangtai	3326	Adult Full	-13.45000	8/22/2007	Triangle Go Group	NC	1.19000	10/1/2004
