@@ -8890,6 +8890,7 @@ Liu, Jasper	23519	Adult Full	7.09890	8/8/2027	San Diego Go Club	CA	0.19739	9/19/
 Liu, Jen-Tien	4103	Adult Full	-4.74000	3/28/1993	Arizona Go Club	AZ	0.44000	9/1/1993
 Liu, Jiajing	32532	Youth		4/27/2027		MA		
 Liu, Jian	16316	Adult Full	1.71949	5/10/2015		VA	0.49428	4/26/2014
+Liu, Jian	32983	Adult Full		12/7/2027		NC		
 Liu, Jianbo	14834	Adult Full	3.97000	10/29/2008		MD	0.37000	12/1/2009
 Liu, Jiangning	8313	Adult Full	5.77000	5/31/2001		KS	0.35000	9/1/2000
 Liu, Jianhua	23047	Tournament Pass	-15.65920	12/31/2016			0.56216	10/21/2017
@@ -12469,7 +12470,7 @@ Schilpp, Jonathon	14752	Adult Full - Lifetime		9/1/2064		NY
 Schladt, Markus	10518	Adult Full	-20.06000	4/30/2002		TX	0.70000	5/1/2001
 Schlaick, Andrew	16359	Adult Full	-8.79000	2/22/2009		UT	0.65000	4/1/2008
 Schlak, Eddie	15021	Adult Full	-28.13000	12/29/2007	Vermont Go Club	VT	1.19000	1/1/2007
-Schlatter, Mark	14413	Adult Full	-11.80000	5/28/2017	Shreveport-Bossier Go Club	LA	0.71000	5/1/2007
+Schlatter, Mark	14413	Adult Full	-11.80000	12/9/2027	Shreveport-Bossier Go Club	LA	0.71000	5/1/2007
 Schlemper, Ronald	6487	Tournament Pass	7.79000	5/28/1993			0.70000	9/1/1993
 Schlesinger, Jack	24923	Adult Full		3/4/2027	Gotham Go Group	NY		
 Schmalenberg, Paul	16012	Adult Full	-5.06000	11/30/2008	Ann Arbor Go Club	MI	0.64000	1/1/2008
