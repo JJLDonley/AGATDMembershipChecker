@@ -781,7 +781,7 @@ Berk, David	9369	Adult Full	-18.83000	1/11/2000		NJ	2.19000	3/1/1999
 Berkenkotter, Frank	140	Adult Full	-2.74000	3/13/2018			0.46000	4/1/2005
 Berla, Tim	5651	Tournament Pass	-4.30000	12/28/1979			0.00000	11/15/1992
 Berlekamp, Elwyn	4879	Adult Full	-5.88076	7/8/2020	Bay Area Go Players Assoc.	CA	0.72683	2/4/2017
-Bernadsky, Boris	13734	Adult Full	1.55911	9/20/2026		NY	0.35662	12/10/2022
+Bernadsky, Boris	13734	Adult Full	1.55911	12/10/2027		NY	0.35662	12/10/2022
 Bernardo, Neil	12689	Adult Full	2.28000	5/16/2010	Univ. of Maryland Go Club	MD	0.33000	9/1/2009
 Berne, Philip	2067	Adult Full	-14.03000	11/30/2005		OH	1.70000	9/1/1996
 Berner, Mallory	17001	Adult Full	-20.42000	12/11/2009		FL	1.03000	1/1/2009
@@ -797,7 +797,7 @@ Bernstein, Neil	6042	Adult Full	-5.50084	11/3/2012		OH	0.58052	9/17/2011
 Bernstein, Ryan	16578	Adult Full	2.91900	10/25/2010		CO	0.43465	11/6/2010
 Berrian-Phillips, Andrea	17002	Adult Full	-25.22000	12/11/2009		FL	1.26000	1/1/2009
 Berry, Joseph	11	Adult Full - Lifetime	-7.04246	9/1/2064	Triangle Go Group	NC	0.62465	5/28/2011
-Berry, Spenser	31052	Adult Full	-4.32719	12/11/2027		NC	0.53406	9/20/2025
+Berry, Spenser	31052	Adult Full	-4.32719	12/10/2027		NC	0.53406	9/20/2025
 Berson, David	4090	Adult Full	-12.70000	4/28/1994		PA	0.00000	11/15/1992
 Bertelsen, Derrick	15967	Adult Full	-1.04000	11/12/2008	Santa Monica Go Club	CA	0.56000	2/1/2008
 Berthelette, Julia	17588	Adult Full	-25.23000	6/24/2010		FL	0.97000	7/1/2009
@@ -4236,7 +4236,7 @@ Garcia, Alex	31307	Adult Full		11/3/2026	Rio Grande Valley Shogi & Go Society	TX
 Garcia, Anthony	18800	Adult Full	-1.04005	1/23/2027	Western Mass. Go Club	NY	0.20048	11/14/2026
 Garcia, Bryant	17920	Adult Full	-6.72624	2/24/2013		IL	0.31276	4/14/2012
 Garcia, Christopher Sean	22483	Adult Full	-9.78817	3/18/2017		IL	0.46986	2/4/2017
-Garcia, Enrique	24519	Adult Full	-3.19325	12/1/2026	San Diego Go Club	CA	0.38705	9/6/2026
+Garcia, Enrique	24519	Adult Full	-3.19325	12/12/2027	San Diego Go Club	CA	0.38705	9/6/2026
 Garcia, Gaiton	15209	Adult Full	-18.74000	2/8/2008		VA	1.09000	3/1/2007
 Garcia, Hena	19966	Adult Full	-6.06555	5/31/2014		CA	0.50200	5/4/2013
 Garcia, Ian	19965	Adult Full	-3.90215	5/31/2014		CA	0.46429	5/4/2013
@@ -5746,7 +5746,7 @@ Hu, Xiaomin	9155	Adult Full	-1.63000	10/10/2001	Houston Go Club	TX	0.42000	3/1/1
 Hu, Xiaotian	21219	Adult Full	7.78790	5/26/2015		CA	0.39924	2/14/2015
 Hu, Xiaoting	17658	Adult Full	-7.24701	7/31/2010	Capital Go Club	MD	0.66793	4/3/2010
 Hu, yinda	24745	Youth	-3.79573	7/22/2020	Mason Go Club	OH	0.74614	8/10/2019
-Hu, Yiyao	31332	Adult Full	7.81903	11/24/2026	San Diego Go Club	CA	0.37715	5/23/2026
+Hu, Yiyao	31332	Adult Full	7.81903	12/12/2027	San Diego Go Club	CA	0.37715	5/23/2026
 Hu, Yufei	21913	Adult Full	5.36005	1/10/2019		CA	0.52547	2/4/2017
 Hu, Yunfei	25823	Adult Full	1.58196	3/22/2023	Gotham Go Group	NY	0.67835	3/26/2022
 Hu, Yunze	22651	Youth	1.04287	5/21/2018		MA	0.49631	8/3/2016
@@ -15282,7 +15282,7 @@ Westergaard, Kirk	4864	Adult Full	-1.13000	10/28/1995		BC	0.69000	6/1/1997
 Westerman, Lloyd	2982	Adult Full	-1.18000	3/13/2025		NY	0.55000	2/1/2006
 Westfall, Dan	9898	Adult Full	-5.97000	3/24/2002	Davis/Sacramento Go Club	CA	0.49000	1/1/2002
 Westlund, Lane	11126	Adult Full	-11.56000	6/28/2003	Wings Across Calm Water	NY	0.76000	6/1/2003
-Westman, Clay	31236	Tournament Pass	-15.35444	1/9/2027		NC	0.98404	12/14/2024
+Westman, Clay	31236	Tournament Pass	-15.35444	1/10/2027		NC	0.98404	12/14/2024
 Weybright, Stephen	2908	Adult Full	1.14000	3/28/1990		CA	0.48000	12/1/1993
 Weyler, Rex	6142	Tournament Pass	1.60000	12/28/1979			0.00000	11/15/1992
 Whalen, Bradley	25632	Adult Full		4/10/2025		IL		
@@ -15802,7 +15802,7 @@ Xia, Ziyu	23633	Youth	-19.73601	11/12/2019		CA	0.60487	5/19/2019
 Xiang, Cheng	10492	Adult Full	5.94000	4/15/2002		MD	0.45000	8/1/2001
 Xiang, Jiexin	17423	Adult Full	-24.37000	4/9/2010	Houston Go Club	TX	0.79000	5/1/2009
 Xiang, Qian	17424	Adult Full	3.52000	4/9/2010	Houston Go Club	TX	0.52000	5/1/2009
-Xiang, Richard	26191	Youth	-7.77539	11/28/2026	San Diego Go Club	CA	0.42036	7/25/2026
+Xiang, Richard	26191	Youth	-7.77539	12/12/2027	San Diego Go Club	CA	0.42036	7/25/2026
 Xiang, Ricky	15467	Adult Full	-23.43000	5/6/2008	Feng Yun Go School	NJ	0.53000	12/1/2007
 Xiang, Ruiqing	31087	Adult Full	-6.26958	7/5/2025	San Francisco Go Club	CA	0.78599	7/6/2024
 Xiang, Shou	13253	Adult Full	3.68000	2/3/2006	Salt Lake Go Club	UT	0.65000	10/1/2007
@@ -15888,7 +15888,7 @@ Xu, Alvin	30851	Youth	-18.57874	4/26/2026	Yorba Linda Go Club	CA	0.55320	1/17/20
 Xu, Andy	12730	Adult Full	-22.67000	4/15/2008	Feng Yun Go School	NJ	0.44000	6/1/2007
 Xu, Ben	12561	Tournament Pass	-1.91000	3/26/2004	Evanston Go Club	IL	0.51000	4/1/2004
 Xu, Bibo	13947	Adult Full	-23.11000	10/28/2006		NY	2.06000	11/1/2005
-Xu, Bowei	30045	Adult Full	6.57599	12/11/2027	College Station Go Club	TX	0.30515	12/6/2026
+Xu, Bowei	30045	Adult Full	6.57599	3/21/2028	College Station Go Club	TX	0.30515	12/6/2026
 Xu, Caohua	17095	Adult Full	2.42000	1/10/2010		MD	0.47000	5/1/2009
 Xu, Celine	30374	Youth	5.77093	8/3/2025		CA	0.63796	1/27/2024
 Xu, Chang	30165	Adult Full	4.93489	4/21/2027	Capital Go Club	MD	0.21639	10/17/2026
