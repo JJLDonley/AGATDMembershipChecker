@@ -2914,7 +2914,7 @@ Curtis, Bill	8167	Adult Full	-12.26000	7/31/1999		AZ	0.91000	12/1/1996
 Curtis, Nathan	10742	Adult Full	-4.14000	11/13/2006	Empty Sky Go Club	OR	0.31000	11/1/2005
 Curtis, Nolan	3375	Adult Full	-4.61981	5/23/2027		SC	0.43118	7/13/2025
 Curtis, Robin	17797	Adult Full	-4.48632	10/14/2010	Vermont Go Club	VT	0.53688	2/13/2010
-Curtis, Tim	32226	Adult Full		11/23/2026		WA		
+Curtis, Tim	32226	Adult Full		12/12/2027		WA		
 Cushing, William	12858	Adult Full	3.36093	2/7/2014	Arizona Go Club	AZ	0.31162	1/26/2013
 Cutler, Christopher	22455	Adult Full	-18.06851	3/15/2019	Massachusetts Go Association	NH	0.83289	3/19/2016
 Cutler, Kyle	21837	Adult Full	-7.13619	4/19/2016	Empty Sky Go Club	MD	0.78055	10/24/2015
@@ -4171,7 +4171,7 @@ Galante, Pasquate	25024	Tournament Pass	-8.07408	1/14/2020		CA	0.63432	10/26/201
 Galarneau, Connor	32503	Adult Full	-14.44352	4/18/2027	Milwaukee Go Club	WI	0.74688	10/24/2026
 Galate, Pasquale	23612	Tournament Pass	-8.33281	11/11/2017			0.65924	10/21/2017
 Galehouse, Ben	11067	Tournament Pass	-9.14000	6/18/2002	Berkeley Go Club	CA	0.46000	7/1/2002
-Galko, Iris	31448	Adult Full	-1.93671	1/12/2027	Phoenixville Go Club	PA	0.65820	6/18/2026
+Galko, Iris	31448	Adult Full	-1.93671	12/15/2027	Phoenixville Go Club	PA	0.65820	6/18/2026
 Gallagher, Charles	32803	Adult Full	-11.20798	8/29/2027		PA	0.78106	9/12/2026
 Gallagher, Christopher	18672	Adult Full	-5.02346	3/9/2016		PA	0.79323	2/28/2015
 Gallagher, Dan	8394	Tournament Pass	-6.40000	1/28/1997		MD	0.78000	3/1/1997
@@ -9545,8 +9545,8 @@ Marcus, Lev	30698	Adult Full	-3.61073	1/22/2027	East Bay Go Players	CA	0.26908	1
 Marcus, Mat	4063	Adult Full	1.98000	9/28/1996	Seattle AGA Chapter	WA	0.45000	3/1/1997
 Mare, Jesse	16742	Tournament Pass	-14.68000	8/14/2008			1.62000	9/1/2008
 Margetts, Isabelle	21872	Youth	-35.49257	7/22/2025	San Diego Go Club	CA	3.53315	1/10/2016
-Margetts, Paul	4307	Adult Full	-2.89980	1/7/2027	San Diego Go Club	CA	0.19832	11/28/2026
-Margetts, Rebecca	21871	Adult Full	-22.51160	7/22/2027	San Diego Go Club	CA	0.30733	9/6/2026
+Margetts, Paul	4307	Adult Full	-2.89980	1/7/2028	San Diego Go Club	CA	0.19832	11/28/2026
+Margetts, Rebecca	21871	Adult Full	-22.51160	7/22/2028	San Diego Go Club	CA	0.30733	9/6/2026
 Margetts, Yvonne	21870	Adult Full	-14.75783	7/22/2023	San Diego Go Club	CA	0.74483	1/10/2016
 Margo, Ari	18386	Tournament Pass	-15.71133	11/16/2010		CA	0.86639	9/18/2010
 Margo, Margo	18038	Tournament Pass	-17.72249	3/13/2010			1.11029	2/20/2010
@@ -12594,7 +12594,7 @@ Segal, Andy	13439	Adult Full	-5.12352	5/6/2022		NY	0.30906	2/8/2020
 Sege, Tony	21432	Adult Full	-16.20583	10/10/2018		NY	0.53758	4/16/2016
 Seguin, Brian	15910	Adult Full	-8.94000	11/1/2008		PA	0.55000	5/1/2008
 Segura, Carlos	6499	Tournament Pass	2.06000	5/28/1993			0.87000	9/1/1993
-Seibert, James	25061	Adult Full	-11.64439	1/23/2027	Danger Monkey Go Club	CO	0.41551	6/20/2026
+Seibert, James	25061	Adult Full	-11.64439	12/14/2027	Danger Monkey Go Club	CO	0.41551	6/20/2026
 Seidman, Todd	4968	Adult Full	-5.12000	7/28/1992	Brooklyn Go Club		0.80000	9/1/1993
 Seifrid, Alicia	15398	Adult Full	-10.71372	4/15/2028	Fox Valley Go Club	IL	0.23169	10/24/2026
 Seigler, Aaron	14315	Adult Full	-9.74705	1/9/2017		NY	1.19924	2/28/2015
