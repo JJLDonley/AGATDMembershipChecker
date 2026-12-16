@@ -3761,7 +3761,7 @@ Fathauer, Max	20640	Adult Full	-18.49719	6/10/2014	Arizona Go Club	AZ	2.63745	6/
 Faulkner, David	30372	Adult Full	-15.32927	3/20/2027		CA	0.40540	1/17/2026
 Faulkner, Edward	15097	Adult Full	-14.94000	1/15/2008		MA	1.05000	2/1/2007
 Faust, Bill	9507	Adult Full	-8.37000	6/11/2002		OR	0.85000	6/1/2001
-Faust, William	30366	Adult Full	-9.92662	12/15/2027		OR	0.77009	7/23/2024
+Faust, William	30366	Adult Full	-9.92662	12/14/2027	Portland Go Club	OR	0.77009	7/23/2024
 Favata, Sean	10248	Adult Full	-14.88000	11/22/2001		NY	1.44000	12/1/2000
 Fawthrop, Steve	1032	Adult Full	5.27000	3/13/2018			0.55000	11/1/2005
 Fay, Edward	32330	Adult Full	-13.34353	1/29/2027	Austin Go Club	TX	0.57221	4/25/2026
@@ -5302,7 +5302,7 @@ Her, Finn	31964	Youth		8/5/2026		MD
 Herbert, Tommy	17473	Tournament Pass	-9.66000	5/1/2009			0.99000	5/1/2009
 Herbison, B.J.	4780	Adult Full	-10.70000	12/30/2023	Massachusetts Go Association	MA	0.00000	11/15/1992
 Hergenrather, Jackson	17999	Adult Full	-11.37822	11/17/2014		VA	0.75454	3/29/2014
-Hergenrather, Jackson	32264	Adult Full	-7.01403	12/15/2027		VA	0.51656	8/3/2026
+Hergenrather, Jackson	32264	Adult Full	-7.01403	12/29/2027		VA	0.51656	8/3/2026
 Herman, David	347	Adult Full	1.90181	3/31/2028		NH	0.42674	8/3/2016
 Herman, Ezra	1569	Adult Full	-2.57483	3/4/2012	Santa Monica Go Club	CA	0.65664	3/5/2011
 Herman, Lewis	23113	Adult Full	-7.69579	7/29/2023	Evanston Go Club	IL	0.87346	11/12/2022
@@ -8799,7 +8799,7 @@ Liotard, Herve	14539	Adult Full	-7.39000	5/26/2007		IL	0.83000	3/1/2007
 Liou, Leo	9128	Tournament Pass		6/18/1998				
 Lipkind, Ben-Ami	19492	Youth	-18.09996	1/17/2015	SiliValley Go Club	CA	0.64976	1/18/2014
 Lipkind, Ilya	10803	Adult Full	-9.34116	1/18/2015	SiliValley Go Club	CA	0.57782	1/18/2014
-Lipman, Everett	4432	Adult Full	-13.61000	12/15/2027		CA	0.74000	2/1/2008
+Lipman, Everett	4432	Adult Full	-13.61000	1/19/2028		CA	0.74000	2/1/2008
 Lipofsky, Barton	1396	Adult Full	-7.76165	10/20/2027	Space Coast Area Go Association	FL	0.44693	1/27/2024
 Lipofsky, Daniel	32072	Adult Full	-10.43482	9/24/2027	Orlando Go Club	FL	0.89167	9/27/2025
 Lipson, Andrew	8929	Adult Full	-4.11000	9/18/2000		NJ	0.53000	3/1/1999
@@ -9542,7 +9542,7 @@ Maranhao-Klahr, Amalie	25725	Adult Full	-17.87771	2/14/2023	Centre County Go	PA	
 Marco Rider, Pablo	31994	Adult Full	-1.86625	8/24/2027	Massachusetts Go Association	MA	0.38914	7/25/2026
 Marcum, Jeremy	18867	Adult Full	-19.41048	6/10/2012		CO	0.70679	6/11/2011
 Marcus, Joshua	15013	Adult Full	-17.45000	12/17/2007	Penn Go Society	PA	0.98000	1/1/2007
-Marcus, Lev	30698	Adult Full	-3.61073	12/15/2027	East Bay Go Players	CA	0.26908	11/22/2026
+Marcus, Lev	30698	Adult Full	-3.61073	1/22/2028	East Bay Go Players	CA	0.26908	11/22/2026
 Marcus, Mat	4063	Adult Full	1.98000	9/28/1996	Seattle AGA Chapter	WA	0.45000	3/1/1997
 Mare, Jesse	16742	Tournament Pass	-14.68000	8/14/2008			1.62000	9/1/2008
 Margetts, Isabelle	21872	Youth	-35.49257	7/22/2025	San Diego Go Club	CA	3.53315	1/10/2016
@@ -11204,7 +11204,7 @@ Paulsen, Jeff	16967	Adult Full	-8.54000	11/14/2009			0.67000	11/1/2008
 Paulsen, Robert	13569	Adult Full		5/13/2027		TX		
 Paulson, Lars	13603	Tournament Pass	-3.45327	11/7/2015	Corvallis Go Club	OR	0.66546	1/13/2018
 Pavelka, Antonin	23049	Tournament Pass	-3.78452	12/31/2016			0.46194	2/25/2017
-Pavelka, Antonin	32990	Adult Full		12/15/2027				
+Pavelka, Antonin	32990	Adult Full		12/14/2027		CA		
 Paven, Horia	10833	Adult Full	-8.96000	12/8/2002		WA	0.67000	4/1/2002
 Pavlovich, Jeanette	9566	Adult Full	-30.41000	6/5/2003	Ann Arbor Go Club	MI	0.61000	8/1/2002
 Payette, James	582	Tournament Pass	-2.95958	5/26/2010		VA	0.59388	5/25/2019
@@ -14952,6 +14952,7 @@ Wang, Shaoze	32231	Youth		11/27/2026		CA
 Wang, Shaozhe	26078	Adult Full	4.60450	10/17/2023	College Station Go Club	TX	0.53080	8/19/2023
 Wang, Shawn	13678	Tournament Pass	5.74000	6/14/2005		IL	0.80000	7/1/2005
 Wang, Shein	4256	Adult Full	5.21000	3/31/2003	Houston Go Club	TX	0.70000	6/1/1997
+Wang, Sherman	32991	Adult Full		12/14/2027		IL		
 Wang, Shih-Yu	31414	Adult Full	4.39652	12/14/2025		PA	0.46845	5/24/2025
 Wang, Shiyang	30804	Adult Full	3.92308	9/15/2027	Pasadena Go Club	CA	0.27478	9/19/2026
 Wang, Shiyu	32317	Adult Full	1.37678	1/24/2027		CA	0.71837	5/23/2026
