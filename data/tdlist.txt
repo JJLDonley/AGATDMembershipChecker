@@ -112,7 +112,7 @@ Albright, Hugh N.	1600	Adult Full	-5.80000	3/18/2018			0.35000	6/1/2006
 Alden, Charles	4679	Adult Full	-1.17494	9/18/2026	Triangle Go Group	NC	0.52959	6/15/2023
 alegria ruiz, renato andres	26027	Complimentary	-15.57256	1/1/2023			0.74512	8/1/2022
 Alejandro, Frank	11262	Adult Full	-10.51797	9/7/2024		HI	0.61345	9/14/2010
-Aleshintsev, Andrey	14232	Adult Full	-3.74529	11/10/2027		NY	0.86597	11/14/2026
+Aleshintsev, Andrey	14232	Adult Full	-3.74547	11/10/2027		NY	0.86604	11/14/2026
 aleshunas, john	22255	Adult Full		11/27/2027	St. Louis Go Club	MO		
 Alexander, Brance	23303	Adult Full	-17.62133	4/25/2018		TX	0.96317	4/22/2017
 Alexander, Greg	3617	Adult Full	-2.95981	4/23/2025	Springs Go Club	CO	0.58763	7/23/2024
@@ -472,7 +472,7 @@ Bailo, Giovanni	11915	Adult Full	-19.73000	2/26/2008		CO	0.69000	3/1/2004
 Baily, Aric	16221	Adult Full	-12.63000	1/23/2009	Corvallis Go Club	OR	1.05000	2/1/2008
 Bainbridge, Rachel	20048	Adult Full	-21.39749	7/16/2014		MA	0.75372	7/12/2012
 Bains, Shamsher	31560	Adult Full	-8.17468	2/26/2027	NOVA Go Club	VA	0.33018	4/18/2026
-Baisero, Andrea	23523	Adult Full	-1.70984	10/31/2027	Massachusetts Go Association	CA	0.40964	11/22/2026
+Baisero, Andrea	23523	Adult Full	-1.70981	10/31/2027	Massachusetts Go Association	CA	0.40964	11/22/2026
 Baize, Jacob	32937	Adult Full		11/1/2027		MI		
 Baker, Bryan	4366	Adult Full - Lifetime		9/1/2064		CO		
 Baker, Collin	25840	Adult Full	-9.19935	9/10/2027	Gotham Go Group	NY	0.54619	9/12/2026
@@ -579,7 +579,7 @@ Barnes, Tarek	32270	Adult Full		1/5/2027		CA
 Barnett, Caleb	30499	Youth	-2.43548	10/15/2027		TX	0.32250	11/7/2026
 Barnett, Charles	30923	Adult Full	-14.64378	1/17/2027		MI	0.57343	1/31/2026
 Barnett, David	10711	Adult Full	-9.73000	1/21/2008	Wings Across Calm Water	NY	0.73000	2/1/2007
-Barnett, Drew	21272	Adult Full	1.79379	8/1/2027	Seattle AGA Chapter	WA	0.21952	12/6/2026
+Barnett, Drew	21272	Adult Full	1.79377	8/1/2027	Seattle AGA Chapter	WA	0.21952	12/6/2026
 Barnett, Janet	9211	Adult Full	-23.22000	8/13/1999		NM	0.94000	9/1/1998
 Barnett, Kevin	30600	Adult Full		11/9/2024	Tulsa Go Club	OK		
 Barney, Stephen	30136	Youth		4/11/2024	Salt Lake Go Club	UT		
@@ -746,7 +746,7 @@ Benson, Curt	6195	Adult Full	-12.79000	10/28/1993		IL	0.52000	9/1/1993
 Benson, Justin	17379	Adult Full	-22.21000	4/4/2010		FL	0.81000	4/1/2009
 Benson, Nathan	15019	Adult Full	-12.11000	12/29/2007	Vermont Go Club	VT	1.41000	8/1/2007
 Benson, Ross	7368	Adult Full	-15.35000	9/30/1999		NY	0.53000	9/1/1998
-Benson, Terence	138	Adult Full - Lifetime	-3.75354	9/1/2064	Brooklyn Go Club	NY	0.27363	11/14/2026
+Benson, Terence	138	Adult Full - Lifetime	-3.75356	9/1/2064	Brooklyn Go Club	NY	0.27363	11/14/2026
 Benthem, Adam	6327	Tournament Pass	-6.15000	3/26/2004		MI	0.53000	4/1/2004
 Benthem, Gerrit	6578	Adult Full	-8.85000	6/26/2004	Columbus Go Club	MI	0.40000	4/1/2004
 Benthem, James	139	Adult Full	1.35833	11/3/2021		MI	0.32660	7/14/2019
@@ -797,7 +797,7 @@ Bernstein, Neil	6042	Adult Full	-5.50084	11/3/2012		OH	0.58052	9/17/2011
 Bernstein, Ryan	16578	Adult Full	2.91900	10/25/2010		CO	0.43465	11/6/2010
 Berrian-Phillips, Andrea	17002	Adult Full	-25.22000	12/11/2009		FL	1.26000	1/1/2009
 Berry, Joseph	11	Adult Full - Lifetime	-7.04246	9/1/2064	Triangle Go Group	NC	0.62465	5/28/2011
-Berry, Spenser	31052	Adult Full	-4.64911	12/10/2027		NC	0.46054	12/12/2026
+Berry, Spenser	31052	Adult Full	-4.64917	12/10/2027		NC	0.46054	12/12/2026
 Berson, David	4090	Adult Full	-12.70000	4/28/1994		PA	0.00000	11/15/1992
 Bertelsen, Derrick	15967	Adult Full	-1.04000	11/12/2008	Santa Monica Go Club	CA	0.56000	2/1/2008
 Berthelette, Julia	17588	Adult Full	-25.23000	6/24/2010		FL	0.97000	7/1/2009
@@ -897,14 +897,14 @@ Blair, Max	30058	Adult Full	3.67247	3/30/2027		PA	0.25106	7/29/2026
 Blair, Pat	6012	Adult Full	-21.10000	3/28/1994	Portland Go Club	OR	0.00000	11/15/1992
 Blair, Ryan	30936	Adult Full		4/19/2027		NY		
 Blaisdell, Robert	8690	Adult Full	-2.78000	7/9/1998		CA	0.55000	9/1/1997
-Blake, Ken	4408	Adult Full	-2.09555	12/7/2027	Austin Go Club	TX	0.19658	12/6/2026
+Blake, Ken	4408	Adult Full	-2.09554	12/7/2027	Austin Go Club	TX	0.19658	12/6/2026
 Blake, Nicholas	13099	Adult Full	2.94703	5/8/2027	Empty Sky Go Club	MA	0.35551	9/19/2026
 Blanchard, Bjorn	13089	Adult Full	-24.12000	12/21/2005		NJ	2.49000	1/1/2005
 Bland, Mark	6417	Adult Full	-19.86000	4/30/1998	Charlotte Go Club	NC	0.86000	3/1/1997
 Blandy, Mika	25197	Youth	-6.95205	7/12/2023	Portland Go Club	OR	0.68153	8/1/2022
 Blandy, Vivienne	21420	Adult Full	-6.95501	12/24/2027	Portland Go Club	OR	0.39039	7/23/2024
 Blank, Justin	13891	Adult Full	-3.33673	9/17/2023	Triangle Go Group	NC	0.33394	12/10/2022
-Blank-Edelman, Elijah	30683	Youth	-2.12582	1/9/2027		MA	0.33004	12/5/2026
+Blank-Edelman, Elijah	30683	Youth	-2.12651	1/9/2027		MA	0.32996	12/5/2026
 Blann, Dale	10348	Adult Full	-11.91616	2/15/2020	Triangle Go Group	NC	0.28602	5/19/2019
 Blanton, Henry	25676	Adult Full	-5.88318	4/18/2027	Seattle AGA Chapter	WA	0.54962	4/19/2026
 Blasiak, Jonah	10363	Adult Full	-21.93000	2/23/2002	Princeton Go Club	NJ	4.02000	4/1/2003
@@ -934,7 +934,7 @@ Bloom, Robert	6408	Adult Full	-19.65000	9/2/2004		CA	0.67000	6/1/2003
 Bloom, Steve	30818	Adult Full	2.11708	3/16/2025	East Bay Go Players	CA	0.74142	4/14/2024
 Bloomer, Cameron	22242	Adult Full - Lifetime	-5.04936	9/1/2064		NY	1.18333	7/27/2026
 Bloomer, Tonle	20648	Adult Full	-9.33123	11/9/2016		MD	0.55730	2/20/2016
-Bloomquist, Robert	26132	Adult Full	-2.15215	9/5/2027		KS	0.47766	11/7/2026
+Bloomquist, Robert	26132	Adult Full	-2.15214	9/5/2027		KS	0.47766	11/7/2026
 Blowers, Allen	7510	Adult Full	-9.84000	9/30/1998	NOVA Go Club	VA	0.67000	6/1/1998
 Blue, Allen	1744	Adult Full	-3.38000	7/29/2005	Triangle Go Group	NC	0.36000	10/1/2004
 Blue, Cecilia	14978	Tournament Pass	-35.15002	11/16/2010		CA	0.72658	9/18/2010
@@ -1032,7 +1032,7 @@ Bouscal, Nathan	23077	Adult Full	-5.12189	1/12/2020		WA	0.34347	4/7/2018
 Bouvier, Brendan	12862	Tournament Pass	-9.55000	8/21/2004		NY	1.47000	9/1/2004
 Bouzy, Bruno	6481	Tournament Pass	3.43000	5/28/1993			0.79000	9/1/1993
 Bova, Jill	3314	Adult Full	-22.70000	6/28/1993	Cleveland Go Club	OH	0.00000	11/15/1992
-Bove, Luca	31133	Youth	-3.96120	8/30/2027	Massachusetts Go Association	MA	0.57476	12/5/2026
+Bove, Luca	31133	Youth	-3.94948	8/30/2027	Massachusetts Go Association	MA	0.57340	12/5/2026
 Bove, Pier	31183	Adult Full	-18.67564	9/6/2026	Massachusetts Go Association	MA	0.70620	1/25/2025
 Bovill, Ted	4220	Adult Full	-17.80000	12/28/1997		VT	0.00000	11/15/1992
 Bowden, Derek	25693	Adult Full		1/3/2024	Danger Monkey Go Club	CO		
@@ -1185,7 +1185,7 @@ Brown, Drew	31070	Adult Full		6/24/2026		NC
 Brown, Duncan	3913	Adult Full	-12.74951	7/1/2021		IN	0.43847	6/22/2013
 Brown, Dylan Patrick Atticu	25925	Adult Full	-14.77139	5/2/2023	Gotham Go Group	NY	1.11988	5/7/2022
 Brown, Ernest	168	Adult Full	-1.16486	1/8/2027	San Francisco Go Club	CA	0.82874	4/16/2022
-Brown, Frank	6096	Adult Full	-5.86175	1/8/2027	Seattle AGA Chapter	WA	0.14533	12/6/2026
+Brown, Frank	6096	Adult Full	-5.86172	1/8/2027	Seattle AGA Chapter	WA	0.14533	12/6/2026
 Brown, Gregory	16064	Adult Full	-12.39000	12/16/2008		CT	0.63000	2/1/2008
 Brown, Harold	23830	Adult Full		3/27/2025				
 Brown, Hugh	7748	Adult Full	2.77000	7/28/1996		OR	0.59000	9/1/1995
@@ -1195,7 +1195,7 @@ Brown, Jonathan	11074	Adult Full	2.53981	6/19/2012		CA	0.36809	4/28/2012
 Brown, Ken	31699	Adult Full		4/16/2026		MO		
 Brown, Linda	10265	Adult Full	-14.75000	12/13/2006	Davis/Sacramento Go Club	CA	0.61000	5/1/2006
 Brown, Mackenzie	21312	Adult Full	-8.45742	8/9/2017		NY	0.59061	8/13/2014
-Brown, Mark	2045	Adult Full	-7.27137	3/21/2027	Syracuse Go Club	NY	0.57490	11/14/2026
+Brown, Mark	2045	Adult Full	-7.27127	3/21/2027	Syracuse Go Club	NY	0.57490	11/14/2026
 Brown, Marshall	10875	Adult Full	-34.92000	12/28/2006		LA	0.66000	1/1/2002
 Brown, Michael	24103	Adult Full	2.59019	9/14/2019		CA	0.47821	3/3/2019
 Brown, Neel	21134	Adult Full	-3.94701	5/8/2027	National Go Center	VA	0.63424	7/29/2026
@@ -1221,7 +1221,7 @@ Broyles, Alexander	30749	Adult Full		2/17/2025		IL
 Brucato, Amanda	13997	Adult Full	-10.16000	1/1/2007	Seattle AGA Chapter	WA	1.20000	11/1/2005
 Bruch, Sam	11952	Adult Full	-23.62000	6/22/2004	Corvallis Go Club	OR	1.18000	6/1/2003
 Bruck, Eric	14974	Tournament Pass	-28.01000	9/19/2007		CA	0.95000	11/1/2006
-Brueckner, Ethan	24157	Adult Full	-5.52333	11/20/2027	Vermont Go Club	VT	0.35704	11/21/2026
+Brueckner, Ethan	24157	Adult Full	-5.52334	11/20/2027	Vermont Go Club	VT	0.35704	11/21/2026
 Bruening, Julie	9056	Tournament Pass	-29.42000	4/11/1998		OH	3.48000	6/1/1998
 Brumley, Joshua	25310	Adult Full		9/5/2023		PA		
 brummelkamp, Erik	21291	Tournament Pass	-1.97704	8/8/2014			0.80747	8/10/2014
@@ -1393,7 +1393,7 @@ Calder, Aaron	10953	Adult Full	-30.27000	12/14/2004		TX	0.60000	6/1/2004
 Calder, Merrick	13959	Tournament Pass	-31.40000	11/2/2005		OR	2.68000	11/1/2005
 Calderon, Joseph	6833	Adult Full	-20.50000	1/16/2003		CA	3.15000	5/1/2002
 Caldwell, Hazel	25976	Adult Full	-30.89142	6/14/2023	Columbus Go Club	OH	3.09863	6/16/2022
-Calhoun, Barbara	874	Adult Full	-9.49156	10/5/2027	Brooklyn Go Club	NY	0.32843	11/14/2026
+Calhoun, Barbara	874	Adult Full	-9.49199	10/5/2027	Brooklyn Go Club	NY	0.32835	11/14/2026
 Callahan, Blaine	25790	Adult Full	-11.28418	3/12/2027	Salt Lake Go Club	UT	0.57792	2/28/2026
 Callahan, Zachary	31978	Adult Full	-9.19077	8/16/2026		CA	1.05485	8/23/2025
 Callas, Bashar	23001	Adult Full	-14.94684	12/4/2017		VA	0.76760	12/10/2016
@@ -1422,7 +1422,7 @@ Canales, Alex	23009	Adult Full	-16.85333	12/10/2017		FL	1.67609	12/10/2016
 Canario, Nelson	31995	Adult Full	-11.69537	8/24/2026	San Diego Go Club	CA	1.39253	9/6/2025
 Canary-King, Becky	9534	Adult Full	-16.56000	5/16/2004	Ann Arbor Go Club	MI	0.42000	8/1/2002
 Canavan, Gerry	15515	Adult Full	-9.28624	5/29/2015	Milwaukee Go Club	WI	0.46069	9/17/2011
-Canaway, Howard	20613	Adult Full	-5.25534	4/18/2027	Syracuse Go Club	NY	0.34460	11/14/2026
+Canaway, Howard	20613	Adult Full	-5.25537	4/18/2027	Syracuse Go Club	NY	0.34460	11/14/2026
 Cane, Ariel	17737	Adult Full	-20.02000	12/8/2015		MD	1.36240	11/16/2014
 Canedy, Brandon	19837	Adult Full	-15.35861	9/21/2016	Empty Sky Go Club	PA	0.74234	10/24/2015
 Canfield, Paul	21052	Adult Full	-7.37379	4/19/2027	Twin Cities Go Club	MN	0.23126	10/10/2026
@@ -1490,7 +1490,7 @@ Carleton, Hal	15521	Adult Full	-7.14000	5/31/2008		ME	0.62000	11/1/2007
 Carley, Nicklaus	17382	Adult Full	-23.70000	4/4/2010		FL	0.98000	7/1/2009
 Carlisle, Thomas	32745	Adult Full		8/6/2027		IA		
 Carlock, Robert	6053	Adult Full	-17.35000	12/16/2004	Evanston Go Club	IL	0.22000	10/1/2004
-Carlson, Branden	32522	Adult Full	-18.81930	4/23/2027		NJ	1.19846	11/14/2026
+Carlson, Branden	32522	Adult Full	-18.81921	4/23/2027		NJ	1.19848	11/14/2026
 Carlson, Lucas	14825	Adult Full	-2.16000	2/28/2031	San Diego Go Club	CA	0.46000	11/1/2009
 Carlson, Sono	8391	Tournament Pass	-5.27000	1/28/1997		CA	0.98000	3/1/1997
 Carlson, Tom	11288	Adult Full	-12.27097	7/17/2022	Triangle Go Group	NC	0.68244	9/25/2021
@@ -1512,7 +1512,7 @@ Carr, Kevin	17827	Adult Full	-8.96518	10/16/2020		CA	0.66068	10/13/2018
 Carr, Robert	18721	Adult Full	-3.02022	3/24/2012		NY	0.72247	3/6/2011
 Carr, Robert	22866	Tournament Pass	-1.11083	8/12/2016		CA	0.69054	7/23/2016
 Carr, Scott	16860	Adult Full	-10.75000	4/24/2024		CA	0.62000	10/1/2008
-Carrafa, Noah	24872	Youth	-8.18495	10/12/2033	New York Go Association	NY	0.48591	12/5/2026
+Carrafa, Noah	24872	Youth	-8.18498	10/12/2033	New York Go Association	NY	0.48591	12/5/2026
 Carrara, Walter	3470	Adult Full	-8.40000	12/28/1989	Ann Arbor Go Club	MI	0.00000	1/23/1989
 Carrera, Andrew	23566	Adult Full	-13.68196	11/4/2020		NY	0.43089	11/9/2019
 Carrico, Michael	17900	Adult Full	-21.24998	8/6/2013		IL	0.42864	9/1/2012
@@ -1541,7 +1541,7 @@ Cartwright, Tony	17086	Adult Full	-2.77591	3/30/2011	Cleveland Go Club	IL	0.5704
 Caruthers, Bryant	32730	Adult Full		7/25/2027		ID		
 Carvalho, William	31952	Youth	-11.01770	7/28/2026	Santa Monica Go Club	OH	1.00514	8/2/2025
 Carver, Owen	12205	Adult Full	-5.20000	3/12/2024	Las Vegas Go Club	NV	0.75000	12/1/2007
-Cary, Jack	14901	Adult Full	-3.34757	8/14/2027	Vermont Go Club	VT	0.24196	11/21/2026
+Cary, Jack	14901	Adult Full	-3.34754	8/14/2027	Vermont Go Club	VT	0.24196	11/21/2026
 Casad, Marc	15402	Adult Full	-18.61000	2/8/2026	Bay Area Go Players Assoc.	CA	1.77000	10/1/2007
 Casadey, Devin	11382	Adult Full	-6.78000	11/7/2003		FL	0.86000	8/1/2003
 Casal, Andrew	16172	Adult Full	-8.08691	2/20/2011		NJ	0.84462	2/20/2010
@@ -1580,7 +1580,7 @@ Ceaser, Edward	23658	Adult Full	-6.81880	3/10/2023	San Francisco Go Club	CA	0.93
 Cecil, Matthew	13882	Adult Full	-9.65000	9/16/2006		CO	0.91000	2/1/2006
 Celestin, Joseph	30562	Adult Full	-19.43880	11/3/2024		WI	0.82484	11/4/2023
 Celmer, Mary Estelle	13115	Adult Full	-35.90000	8/4/2013	Triangle Go Group	NC	3.91000	9/1/2006
-Celmer, Paul	4910	Adult Full	-2.42276	5/18/2027	Triangle Go Group	NC	0.17851	12/12/2026
+Celmer, Paul	4910	Adult Full	-2.42274	5/18/2027	Triangle Go Group	NC	0.17851	12/12/2026
 Celmer, Penelope	12246	Adult Full	-35.90000	8/4/2013	Triangle Go Group	NC	3.91000	9/1/2006
 Celsi, Ben	16735	Adult Full	-18.47000	11/21/2009			0.58000	11/1/2008
 Cen, Jerry	25660	Youth	-3.08363	4/23/2024		CA	0.66863	4/15/2023
@@ -1632,14 +1632,14 @@ Chan, David	7431	Adult Full	-3.60000	12/28/1995		CA	0.57000	12/1/1994
 Chan, Dick	13365	Tournament Pass	-10.42000	3/20/2005			0.77000	11/1/2004
 Chan, Edric	26090	Youth	-17.60679	9/21/2023	San Diego Go Club	CA	0.56715	11/26/2022
 Chan, Fonda	14236	Tournament Pass	-16.18000	2/6/2006		MD	0.73000	2/1/2006
-Chan, Francis	32982	Youth	-5.87389	12/3/2027		NY	1.08779	12/5/2026
+Chan, Francis	32982	Youth	-5.87404	12/3/2027		NY	1.08782	12/5/2026
 Chan, George	17266	Adult Full	-4.88588	8/19/2027		NJ	0.27961	9/12/2026
 Chan, Gundi	7823	Adult Full	-9.39000	10/28/1996	Massachusetts Go Association	MA	0.62000	12/1/1995
 Chan, Hoi	11608	Adult Full	-21.08000	1/27/2004	Houston Go Club	TX	1.13000	5/1/2003
 Chan, Hon-Wah	1810	Adult Full	2.32000	3/1/2005	Seattle AGA Chapter		0.55000	2/1/2004
 Chan, Horace	8421	Tournament Pass	7.93000	2/28/1997		IL	0.68000	3/1/1997
 Chan, Ian	22860	Tournament Pass	-26.08554	8/9/2016		CA	2.26683	7/23/2016
-Chan, Jay	17466	Adult Full - Lifetime	1.73969	9/1/2064	Bay Area Go Players Assoc.	CA	0.44929	11/22/2026
+Chan, Jay	17466	Adult Full - Lifetime	1.73968	9/1/2064	Bay Area Go Players Assoc.	CA	0.44929	11/22/2026
 Chan, Jeff	11603	Adult Full	-24.21000	1/26/2004	Houston Go Club	TX	1.08000	5/1/2003
 Chan, Joe	32752	Adult Full	-18.81296	8/8/2027	Massachusetts Go Association	MA	0.87389	9/5/2026
 Chan, Joseph	21651	Youth	-15.51885	2/8/2016	Feng Yun Go School	NJ	1.35419	2/28/2015
@@ -1655,7 +1655,7 @@ Chan, Michael	14933	Adult Full	-19.18000	12/8/2007		NY	0.97000	1/1/2007
 Chan, Nathan	19395	Adult Full	1.00764	4/30/2027	Evanston Go Club	IL	0.21670	10/24/2026
 Chan, Po Chuan	10102	Adult Full	-7.56000	8/2/2001		CA	0.35000	9/1/2000
 Chan, Punkei	7512	Adult Full	6.48000	3/28/1996			0.55000	3/1/1995
-Chan, Raymond	10151	Adult Full	-7.67111	8/21/2027		CA	0.61472	10/1/2026
+Chan, Raymond	10151	Adult Full	-7.84053	8/21/2027		CA	0.57439	11/1/2026
 Chan, Shew	10240	Adult Full	-4.55000	11/20/2001		NY	0.74000	12/1/2000
 Chan, William	13573	Tournament Pass	-34.50000	5/14/2005			4.38000	5/1/2005
 Chan, Wren	12200	Adult Full	-5.68000	10/22/2006		NY	1.16000	5/1/2006
@@ -1665,7 +1665,7 @@ Chandra, Ajay	16298	Adult Full	-15.12000	2/15/2009		VA	0.67000	5/1/2008
 Chaney, Benjamin	19483	Adult Full	-2.48759	12/30/2023	Massachusetts Go Association	MA	0.37677	1/7/2018
 Chaney, Garnet	20917	Adult Full	-18.39534	12/16/2019	Bay Area Go Players Assoc.	CA	0.51462	12/15/2018
 Chang, Alan	18666	Adult Full	-6.63186	2/28/2012		NJ	0.80618	2/26/2011
-Chang, Albert	30495	Youth	-4.40316	4/10/2027		NY	0.44332	11/14/2026
+Chang, Albert	30495	Youth	-4.40319	4/10/2027		NY	0.44332	11/14/2026
 Chang, Alex	11828	Adult Full	2.10230	4/5/2014		MA	0.65581	2/16/2013
 Chang, Alex	32696	Adult Full	1.37675	7/7/2027		NJ	0.71842	7/11/2026
 Chang, Alice	16771	Adult Full	-1.30641	7/5/2011		TX	0.67275	6/13/2010
@@ -1697,7 +1697,7 @@ Chang, Hung-Ching	24679	Complimentary	-22.26832	8/20/2025			0.51420	7/14/2019
 Chang, Hung-yao	24680	Complimentary	-12.13387	8/20/2025			0.98724	7/14/2019
 Chang, Isabel	6535	Tournament Pass	-11.50000	5/28/1993			0.52000	9/1/1993
 Chang, Jae Ho	10382	Tournament Pass	3.74000	2/28/2001			0.62000	3/1/2001
-Chang, Jaylene	30809	Youth	-9.67601	3/10/2027	Arizona Go Club	AZ	0.47765	11/28/2026
+Chang, Jaylene	30809	Youth	-9.67602	3/10/2027	Arizona Go Club	AZ	0.47765	11/28/2026
 Chang, Jeffrey	11435	Adult Full	-23.43000	11/25/2005	Feng Yun Go School	NJ	0.36000	2/1/2005
 Chang, Jerry	15465	Adult Full	-21.33000	5/6/2008	Feng Yun Go School	NJ	1.01000	6/1/2007
 Chang, John	7502	Tournament Pass	-4.89000	5/28/1997		MI	0.56000	6/1/1997
@@ -1715,7 +1715,7 @@ Chang, Michael	15100	Tournament Pass	-24.05000	1/15/2007			1.88000	2/1/2007
 Chang, Peter	5366	Adult Full	7.22000	7/28/1994			0.66000	9/1/1993
 Chang, Ray	15349	Adult Full	7.23050	12/1/2031	Orlando Go Club	FL	0.54835	1/26/2014
 Chang, Roman	18239	Adult Full	-18.42528	6/23/2011		CA	0.76420	9/18/2010
-Chang, Ryan	32930	Youth	-16.88337	10/25/2027		TX	1.64470	11/7/2026
+Chang, Ryan	32930	Youth	-16.88391	10/25/2027		TX	1.64453	11/7/2026
 Chang, Selina	5396	Tournament Pass	4.06000	6/26/1991		ON	0.39000	9/1/1997
 Chang, Shih-wen	16125	Tournament Pass	-5.25000	1/3/2008			0.77000	1/1/2008
 Chang, Simon	13188	Adult Full	1.58336	12/4/2023	Seattle AGA Chapter	WA	0.53901	11/6/2022
@@ -1787,7 +1787,7 @@ Chatterjee, Sangit	906	Adult Full	1.41000	1/27/2004	Massachusetts Go Association
 Chatterson, Kip	16993	Adult Full	-7.49000	12/4/2009		VA	0.77000	12/1/2008
 Chatterton, Robert	31200	Tournament Pass	-11.55603	10/6/2024		PA	0.75742	9/7/2024
 Chau, Alex	16234	Tournament Pass	-3.26953	12/14/2024		CA	0.55545	11/9/2024
-Chau, Andrew	24813	Adult Full	2.06936	9/24/2027	Houston Go Club	TX	0.78041	11/7/2026
+Chau, Andrew	24813	Adult Full	2.06938	9/24/2027	Houston Go Club	TX	0.78041	11/7/2026
 Chau, David	20482	Adult Full	-5.27043	6/26/2018		CA	0.26577	10/14/2017
 Chau, Yuk Ki	18788	Adult Full	-14.16490	5/14/2012		NY	0.61863	11/19/2011
 Chaubet, Jean-baptiste	18353	Adult Full	1.83718	9/14/2011	Bay Area Go Players Assoc.	CA	0.61224	9/11/2010
@@ -1795,7 +1795,7 @@ Chaundhary, Himanshu	21505	Adult Full	-29.07270	11/13/2015		CA	1.14018	11/8/2014
 Chauveau, Frederic	7556	Tournament Pass	-2.03000	2/28/1995			1.18000	6/1/1995
 Chavali, Pramod	32338	Adult Full	-8.31235	1/30/2027		CA	0.77342	2/1/2026
 Chavda, Vivek	20063	Adult Full	1.38500	8/2/2013		NC	0.34034	8/5/2012
-Chaves, Joseph	18593	Adult Full	-8.12269	7/26/2027	Providence Go Club	RI	0.26780	12/5/2026
+Chaves, Joseph	18593	Adult Full	-8.12260	7/26/2027	Providence Go Club	RI	0.26781	12/5/2026
 Chavez, Andres	16587	Adult Full	-8.77000	5/4/2009		FL	0.63000	6/1/2008
 Chavez, Anthony	30996	Adult Full	-10.72391	5/19/2025		IA	0.73577	5/25/2024
 Chavez, Taylor	23262	Adult Full	-24.64978	4/8/2019	Albuquerque Go	NM	2.31041	12/2/2017
@@ -1998,7 +1998,7 @@ Chen, Nathan	24792	Youth	4.38568	8/30/2020		WA	0.74525	9/1/2019
 Chen, Neil	12342	Adult Full	-22.97000	1/5/2005		NJ	0.73000	6/1/2004
 Chen, Nicole	30738	Youth	4.73173	2/11/2026		CO	0.40323	2/1/2025
 Chen, Noah	30037	Youth	-2.49978	3/18/2026		MA	0.47993	8/31/2024
-Chen, Oscar	31642	Youth	-9.57071	3/21/2027	Austin Go Club	TX	0.49939	12/6/2026
+Chen, Oscar	31642	Youth	-9.57070	3/21/2027	Austin Go Club	TX	0.49939	12/6/2026
 Chen, Owen	12182	Adult Full	4.99934	8/12/2020		NC	0.30748	5/21/2017
 Chen, Pang	6463	Adult Full	-2.98000	6/28/1994		NM	0.53000	9/1/1993
 Chen, Paul	21441	Adult Full	1.50507	10/12/2015	San Diego Go Club	CA	0.39168	4/19/2015
@@ -2018,9 +2018,9 @@ Chen, Renyu	15850	Adult Full	4.70405	7/26/2027		WA	1.06992	10/4/2026
 Chen, RIBIN	22802	Tournament Pass	-22.17425	7/18/2016			1.47915	7/31/2016
 Chen, Richard	2020	Adult Full	5.14000	8/13/2005		CA	0.50000	9/1/2004
 Chen, Rong	8475	Adult Full	5.44000	3/31/1999		MI	0.50000	6/1/1999
-Chen, Ronghao	9319	Adult Full	-1.77690	5/4/2027		NJ	0.83286	11/14/2026
+Chen, Ronghao	9319	Adult Full	-1.77710	5/4/2027		NJ	0.83280	11/14/2026
 Chen, Royce	13662	Adult Full	-9.41000	12/24/2013		CA	0.59000	10/1/2008
-Chen, Rudi	25940	Adult Full - Lifetime	-1.13202	4/27/2068	Gotham Go Group	NY	0.21362	11/14/2026
+Chen, Rudi	25940	Adult Full - Lifetime	-1.13250	4/27/2068	Gotham Go Group	NY	0.21361	11/14/2026
 Chen, Selina	12675	Adult Full	-15.72000	5/26/2006	Evanston Go Club	CA	0.55000	9/1/2007
 Chen, Shan	8587	Adult Full	-3.16423	1/2/2020	Ann Arbor Go Club	MI	0.65401	1/5/2014
 Chen, Shan	30544	Adult Full		11/13/2027		NY		
@@ -2072,7 +2072,7 @@ Chen, Wen-Min	12361	Tournament Pass	1.91000	1/31/2006		CA	0.47000	2/1/2006
 Chen, Wenxin	22920	Adult Full	3.82741	9/25/2017	Ann Arbor Go Club	MI	0.65458	10/8/2016
 Chen, Wenyong	18881	Adult Full	3.65202	6/25/2012		CA	0.65676	6/11/2011
 Chen, William	9173	Adult Full	-1.01000	8/27/1999		CA	0.68000	9/1/2007
-Chen, William	25227	Youth	-10.31819	11/28/2027	Austin Go Club	TX	1.41046	12/6/2026
+Chen, William	25227	Youth	-10.31764	11/28/2027	Austin Go Club	TX	1.41032	12/6/2026
 Chen, Wyatt	19442	Adult Full	3.31507	12/15/2012	Bay Area Go Players Assoc.	CA	0.73989	12/10/2011
 Chen, Xiang	31966	Adult Full		8/7/2026		NY		
 Chen, Xiangnan	21850	Adult Full	5.31449	4/22/2016		CA	0.61600	10/3/2015
@@ -2159,7 +2159,7 @@ Cheng, Chin Jung	18053	Adult Full	5.11982	11/17/2021	Seattle AGA Chapter	WA	0.86
 Cheng, Chu-sen	7941	Adult Full	-3.50000	1/7/1999		CA	0.71000	3/1/1996
 Cheng, Daniel	20893	Adult Full	-5.03417	7/27/2021		CA	0.44131	3/24/2019
 Cheng, Daniel	25929	Youth	-13.16293	5/5/2024	Denton Go Club	TX	0.70193	2/18/2023
-Cheng, Daniel	26116	Youth	-17.05200	11/17/2027		CA	0.84377	11/28/2026
+Cheng, Daniel	26116	Youth	-17.05197	11/17/2027		CA	0.84376	11/28/2026
 Cheng, Eric	7600	Adult Full	1.63000	8/28/1996			0.50000	6/1/1995
 Cheng, Esther	21876	Adult Full	-9.38906	7/28/2022	Austin Go Club	TX	0.76968	4/14/2018
 Cheng, Geoffrey	32269	Adult Full	-11.23750	1/5/2027	Massachusetts Go Association	MA	0.87395	7/25/2026
@@ -2345,7 +2345,7 @@ Choe, Chae Kon	6570	Tournament Pass	-2.32000	5/28/1993			0.54000	9/1/1993
 Choe, Jeong Du	6114	Adult Full	-3.20000	7/28/1993		CA	0.00000	11/15/1992
 Choe, Jum Seok	10032	Tournament Pass	5.85000	7/26/2000			0.63000	9/1/2000
 Choe, Junhyun	23339	Adult Full	-3.78696	5/27/2018	NOVA Go Club	VA	0.76597	5/27/2017
-Choe, Nate	31578	Youth	-3.98499	2/11/2027		TX	0.31421	12/6/2026
+Choe, Nate	31578	Youth	-3.98498	2/11/2027		TX	0.31421	12/6/2026
 Choe, Solomon	13742	Adult Full	5.61102	8/26/2024	Seattle AGA Chapter	WA	0.32037	9/2/2018
 Choe, Steeve	19934	Tournament Pass	5.40308	5/25/2012		CA	0.57092	4/28/2012
 Choe, Sun Hyon	12949	Tournament Pass	4.55000	10/27/2008		CA	0.47000	10/1/2008
@@ -2459,14 +2459,14 @@ Chou, Ken	7324	Tournament Pass	3.33000	9/23/1997		CA	0.62000	1/1/1998
 Chou, Kevin	9136	Adult Full	4.01115	1/31/2020		CA	0.37945	2/10/2019
 Chou, Khi Hua	20437	Adult Full	-8.65765	1/26/2016		VT	0.54015	1/24/2015
 Chou, Kin Fung	30994	Tournament Pass	-22.37607	6/17/2024		NY	0.88151	5/25/2024
-Chou, Lawrence	25461	Youth	-10.06857	1/9/2027	Dallas Go Club	TX	0.53300	11/7/2026
+Chou, Lawrence	25461	Youth	-10.06860	1/9/2027	Dallas Go Club	TX	0.53301	11/7/2026
 Chou, Max	26284	Youth	-25.61561	1/20/2026	Dallas Go Club	TX	1.06040	2/17/2024
 Chou, Pallas	17723	Adult Full	-29.00943	8/25/2010		CA	0.59778	7/10/2010
 Chou, Phillip	21774	Adult Full	-1.46883	3/19/2016			0.44001	12/12/2015
 Choudhary, Sati	9264	Adult Full	-14.81000	9/29/1999		PA	0.89000	3/1/2000
 Choung, Stephen	15120	Adult Full	-3.62234	3/8/2015		IL	0.63757	3/1/2014
-Chow, Acadia	26327	Youth	-10.43088	1/18/2027	New York Go Association	NY	0.67832	11/14/2026
-Chow, Alina	26329	Youth	-12.14337	1/18/2027	New York Go Association	NY	0.50457	11/14/2026
+Chow, Acadia	26327	Youth	-10.43108	1/18/2027	New York Go Association	NY	0.67831	11/14/2026
+Chow, Alina	26329	Youth	-12.14339	1/18/2027	New York Go Association	NY	0.50457	11/14/2026
 Chow, Andrew	6529	Tournament Pass	-4.72000	5/28/1993			0.46000	9/1/1993
 Chow, David	16354	Adult Full	-6.56378	3/26/2025	San Francisco Go Club	CA	0.66394	3/2/2013
 Chow, Edwin	16385	Adult Full	-7.85000	3/1/2009		NJ	0.67000	3/1/2008
@@ -2714,14 +2714,14 @@ Converse, Dan	213	Adult Full	-6.20000	12/28/1983	Ann Arbor Go Club	MI	0.00000	6/
 Converse, Nate	25110	Adult Full	4.42470	1/7/2025	Western Mass. Go Club	MA	0.53675	1/7/2023
 Conway, David	30251	Adult Full	-8.77870	5/14/2027	Phoenixville Go Club	PA	0.32786	8/3/2026
 Conway, Edward	5156	Adult Full	-9.48000	2/28/1997	Twin Cities Go Club	MN	0.86000	6/1/1996
-Conyngham, Jim	6623	Adult Full - Lifetime	-5.43812	9/1/2064	Austin Go Club	TX	0.14866	12/6/2026
+Conyngham, Jim	6623	Adult Full - Lifetime	-5.43811	9/1/2064	Austin Go Club	TX	0.14866	12/6/2026
 Coo, Gus	11824	Adult Full	-3.66000	8/31/2004			0.58000	6/1/2003
 Cook, Chad	22706	Adult Full	-3.51486	4/29/2027	Evanston Go Club	IL	0.44424	7/25/2026
 Cook, Christopher	17910	Adult Full	-23.49000	1/14/2011		ME	2.02000	2/1/2010
 Cook, Ezra	13070	Adult Full	-8.01000	12/8/2005		TX	0.62000	11/1/2004
 Cook, Heather	11956	Adult Full	-28.96000	6/22/2004	Empty Sky Go Club	AZ	2.31000	6/1/2003
 Cook, Jeremy	8985	Adult Full	-9.46792	3/9/2023	Santa Monica Go Club	CA	0.53463	9/5/2015
-Cook, Jessica	25731	Adult Full	-12.74493	12/3/2027	Central Connecticut Go Club	CT	0.53905	12/5/2026
+Cook, Jessica	25731	Adult Full	-12.74490	12/3/2027	Central Connecticut Go Club	CT	0.53905	12/5/2026
 Cook, Kade	32380	Tournament Pass		3/25/2026		UT		
 Cook, Rhett	24747	Adult Full		7/28/2021		UT		
 Cook, Sarah	9407	Adult Full	-30.73000	6/5/2002	Ann Arbor Go Club	MI	0.81000	9/1/2000
@@ -2764,12 +2764,12 @@ Cornick, Matthew	12228	Adult Full	-3.82000	11/1/2005	Univ. of Maryland Go Club	M
 Cornuejols, Dominique	22717	Adult Full	4.42165	6/28/2018			0.56967	7/30/2016
 Correa, Colt	15149	Adult Full	-15.28000	1/24/2008		HI	0.90000	6/1/2007
 Correa, Daniel	24908	Youth	-11.81122	10/31/2020		VA	1.62372	9/28/2019
-Corsiglia, Alex	25092	Youth	-1.13736	5/16/2027	New York Go Association	NY	0.34081	11/14/2026
+Corsiglia, Alex	25092	Youth	-1.13740	5/16/2027	New York Go Association	NY	0.34080	11/14/2026
 Corsiglia, Alexander	30289	Youth	-1.96114	5/27/2025		NY	0.65824	5/3/2025
 Cortes, Cody	15099	Adult Full	-15.94000	8/6/2009		MA	0.72000	8/1/2008
 CORTES-LADINO, RAUL	32353	Adult Full		2/9/2027		FL		
 Cortez, Cristian	32951	Adult Full		11/7/2027	NoCo Go Club	CO		
-Cortez, Jeremiah	32879	Adult Full	-25.10325	10/6/2027	NoCo Go Club	CO	2.71201	11/28/2026
+Cortez, Jeremiah	32879	Adult Full	-25.10206	10/6/2027	NoCo Go Club	CO	2.71161	11/28/2026
 Corwin, Gabe	16702	Adult Full	-19.79000	7/14/2009		OR	1.10000	9/1/2008
 Corwin, Hannah	8065	Adult Full	-25.81000	5/28/1997	Seattle AGA Chapter	WA	1.04000	6/1/1996
 Cory, Michael	8054	Tournament Pass	-7.87000	5/28/1996		WA	0.47000	6/1/1996
@@ -2875,7 +2875,7 @@ Cuadra, Gilbert	31754	Adult Full		4/29/2026		FL
 Cuchanski, Amaris	8650	Adult Full	-23.50000	6/30/2002		PA	0.50000	9/1/1997
 Cuchanski, Mathieu	8649	Adult Full	-19.29000	6/30/2002		PA	0.54000	9/1/1997
 Cuchanski, Michael	2073	Adult Full	2.80000	3/14/2021		PA	0.56000	9/1/1997
-Cuervo, Esther	32957	Adult Full	-16.44347	11/11/2027		CA	0.62119	11/28/2026
+Cuervo, Esther	32957	Adult Full	-16.44344	11/11/2027		CA	0.62119	11/28/2026
 Cuffel, Stephen	6010	Adult Full	-4.50000	3/28/1993	Portland Go Club	OR	0.00000	11/15/1992
 Cugliari, Moniqe	15488	Adult Full	-15.00000	5/12/2008		FL	0.78000	6/1/2007
 Cui, Buyuan	32508	Adult Full	-27.26506	4/21/2027		CA	2.29536	5/23/2026
@@ -2893,7 +2893,7 @@ Cui, Wei	6518	Tournament Pass	5.19000	5/28/1993			0.80000	6/1/1995
 Cui, William	14029	Adult Full	-14.38000	11/13/2010	Feng Yun Go School	NJ	0.56000	12/1/2008
 CUI, YUE	30830	Complimentary		9/28/2025		HA		
 Culbertson, Carol	4933	Adult Full	-19.04000	6/30/1998		CO	1.59000	9/1/1996
-Culley, Robert	1482	Adult Full	-9.45488	7/2/2027	Bay Area Go Players Assoc.	CA	0.97483	11/22/2026
+Culley, Robert	1482	Adult Full	-9.45543	7/2/2027	Bay Area Go Players Assoc.	CA	0.97479	11/22/2026
 Culpan, Harry	8203	Adult Full	-16.90000	8/28/1997		NJ	0.53000	12/1/1996
 Cummings, Casey	15324	Adult Full	-17.58000	3/16/2008		HI	0.76000	6/1/2007
 Cummings, Ira	13533	Adult Full	-16.63000	5/3/2006	Vermont Go Club	VT	1.46000	5/1/2005
@@ -2930,7 +2930,7 @@ D'Acunto, Paul	20366	Tournament Pass	-14.90705	1/12/2013		NY	0.97298	1/12/2013
 Dagostino, Robert	15485	Adult Full	-3.10000	5/12/2008		FL	1.32000	6/1/2008
 Dahar, Wesley	23597	Adult Full	-9.94333	11/3/2023	Empty Sky Go Club	NY	0.62111	11/3/2018
 Dahl, Rob	19925	Adult Full	-7.51681	1/1/2023		PA	0.66601	5/12/2012
-Dahlin, Casey	21276	Adult Full - Lifetime	-3.40800	9/1/2064	San Francisco Go Club	CA	0.16004	11/22/2026
+Dahlin, Casey	21276	Adult Full - Lifetime	-3.40801	9/1/2064	San Francisco Go Club	CA	0.16004	11/22/2026
 Dahlin, Stephen	13550	Adult Full		1/24/2027		CA		
 Dahlquist, Todd	13339	Adult Full	3.96426	6/24/2021	Twin Cities Go Club	IL	0.51146	3/16/2013
 Dai, Anna	11530	Adult Full	-18.32000	1/14/2004	Feng Yun Go School	NJ	0.49000	8/1/2003
@@ -3072,7 +3072,7 @@ Deanhardt, William	25922	Adult Full	-18.33025	5/2/2026		IL	1.35899	5/14/2022
 DeAntonio, Jasper	20342	Adult Full	-11.26237	1/2/2014	Gotham Go Group	NY	0.85275	1/12/2013
 Deardorff, Douglas	32463	Adult Full	-6.12952	4/6/2027	Seattle AGA Chapter	WA	0.58554	6/7/2026
 Dearing Jr., Robert	30606	Adult Full		11/12/2024	Seattle AGA Chapter	WA		
-Deaubl, Jessa	32763	Adult Full	-27.20256	8/12/2027		MD	0.64756	12/12/2026
+Deaubl, Jessa	32763	Adult Full	-27.20261	8/12/2027		MD	0.64756	12/12/2026
 Deavers, Andrew	14502	Adult Full	-42.48000	5/12/2008	Houston Go Club	TX	0.68000	5/1/2007
 Debarre, Thomas	12550	Tournament Pass	8.82909	4/5/2004			0.69691	7/17/2015
 Debel, Alex	13798	Adult Full	-11.48000	8/19/2006		WA	1.29000	6/1/2006
@@ -3104,7 +3104,7 @@ Delery, Craig	9988	Adult Full	-7.57000	12/16/2005	Evanston Go Club	IL	0.35000	7/
 Delfs, Robert	31305	Adult Full		10/19/2026	Orange County Go Club	CA		
 Delgado, William	10945	Adult Full	-36.33000	3/4/2003		TX	3.79000	5/1/2002
 D'elia, Gregory	11417	Tournament Pass	-10.28000	11/21/2002			0.72000	12/1/2002
-Delight, Guy	32976	Adult Full	-21.83648	11/27/2027		CA	1.15367	11/28/2026
+Delight, Guy	32976	Adult Full	-21.83633	11/27/2027		CA	1.15370	11/28/2026
 DeLisle, Robert	5882	Adult Full	-4.80000	4/15/2029		MI	0.00000	1/15/1994
 Della Santina, Jonathan	25481	Youth	-5.58800	4/13/2022	Seattle AGA Chapter	WA	0.76287	8/1/2021
 Deller, Steven	1787	Adult Full	1.80000	3/18/2011	GWRM Baltimore Go Club	MD	0.00000	11/15/1992
@@ -3189,7 +3189,7 @@ dial, rohan	31776	Adult Full		5/5/2026		FL
 Diamond, Carl	7645	Adult Full	-19.77000	5/28/1996		CA	0.87000	3/1/1996
 Diamond, Jonathan	13029	Adult Full	-24.79000	10/28/2006		TN	0.96000	11/1/2004
 Diamond, Joseph Parker	13026	Tournament Pass	-27.21000	10/28/2004		TN	1.21000	11/1/2004
-Diamond, Justin	21129	Adult Full	-3.39475	9/30/2027		CA	0.73953	10/1/2026
+Diamond, Justin	21129	Adult Full	-3.77500	9/30/2027		CA	0.65941	11/1/2026
 Diamond, Martha	7926	Adult Full	-19.28000	1/28/1997		CA	0.84000	3/1/1996
 Diao, Tianning	22224	Adult Full	1.43241	4/23/2032		NY	0.71995	5/3/2025
 Diavatopoulos, Constantine	26073	Adult Full	-23.99870	9/8/2025	Seattle AGA Chapter	WA	2.13844	10/2/2022
@@ -3257,7 +3257,7 @@ Dobbins Jr., Michael	9047	Adult Full	-15.15000	3/30/2005		PA	0.72000	2/1/2004
 Dobbs, David	18482	Adult Full	-15.27653	11/5/2012		VA	0.76433	10/29/2011
 Dobbs, Jetmir	31215	Youth		9/8/2025	NOVA Go Club	VA		
 Dobias, Paul	7978	Adult Full	-20.08000	2/28/1998		NJ	0.52000	6/1/1997
-Dobkin, Yonasan	32848	Adult Full	-2.59249	9/23/2027		NJ	0.65815	11/14/2026
+Dobkin, Yonasan	32848	Adult Full	-2.59476	9/23/2027		NJ	0.65774	11/14/2026
 Dobos, Diana	14872	Adult Full	-13.19000	5/16/2009	Sarasota Go Club	FL	0.84000	6/1/2008
 Dobrescu, Bogdan	6270	Adult Full	5.16338	5/21/2027	Fox Valley Go Club	IL	0.71730	5/23/2026
 Dobrowlanski, Edward	7417	Adult Full	-25.68000	12/28/1995			0.57000	12/1/1994
@@ -3299,7 +3299,7 @@ Dong, Xinheng	22094	Adult Full	6.07873	9/27/2016		MA	0.62562	9/26/2015
 Dong, Yan	20513	Complimentary	-2.03732	1/1/2023			0.47613	2/16/2013
 Dong, Yuanjing	23442	Complimentary	4.69748	1/1/2023			0.53122	8/6/2017
 Dong, Yue	21344	Complimentary	7.95547	1/1/2023			0.42515	8/10/2014
-Dong, Zelong	6200	Adult Full	4.90601	2/8/2027		TX	0.24988	11/7/2026
+Dong, Zelong	6200	Adult Full	4.90605	2/8/2027		TX	0.24988	11/7/2026
 Dong, Zeyuan	31401	Youth		12/4/2025		NJ		
 Donker, Tyler	32138	Tournament Pass	-20.75720	11/22/2025		MI	1.97702	10/26/2025
 Donlan, Bryan	32486	Adult Full	-8.98160	4/15/2027		WA	0.80545	5/3/2026
@@ -3367,7 +3367,7 @@ Dreher, William	20719	Adult Full	-22.32417	7/15/2016	Davis/Sacramento Go Club	CA
 Dressel, Justin	18091	Adult Full	-12.37100	4/8/2011		NY	0.96929	3/20/2010
 Drew, Seth	22711	Adult Full	-12.48219	6/26/2018		MA	1.02731	4/21/2018
 Drillick, Hindy	23856	Adult Full	-32.71733	4/10/2019		NY	2.58119	4/7/2018
-Drinan, Nathan	32977	Adult Full	-12.63773	11/27/2027		CT	1.18494	12/5/2026
+Drinan, Nathan	32977	Adult Full	-12.63728	11/27/2027		CT	1.18504	12/5/2026
 Driver, Paul	19172	Adult Full	-9.54881	9/6/2013	Milwaukee Go Club	WI	1.06089	7/23/2011
 Droege, Aimee	18293	Adult Full	-10.72429	8/12/2011		WY	0.43954	8/4/2010
 Dror, David	16462	Tournament Pass	-11.07276	1/15/2011	Tucson Go Club	AZ	0.60013	1/8/2011
@@ -3400,8 +3400,8 @@ Duan, Lian	32289	Adult Full	3.17418	1/14/2027		CA	0.70038	9/5/2026
 Duan, Michael Junhao	12214	Adult Full	-21.63000	11/2/2005	Feng Yun Go School	NJ	0.90000	11/1/2004
 Duan, Ninghan	23232	Adult Full	7.84705	11/5/2026	Capital Go Club	FL	0.20259	2/1/2026
 Duan, Riannie	30324	Youth	3.87359	6/22/2027		CA	0.33339	11/28/2026
-Duan, Richard	25803	Youth	4.76129	3/18/2027	National Go Center	VA	0.19189	12/12/2026
-Duan, Ryan	32821	Youth	-17.43915	9/5/2027		VA	0.55604	12/12/2026
+Duan, Richard	25803	Youth	4.77171	3/18/2027	National Go Center	VA	0.19110	12/12/2026
+Duan, Ryan	32821	Youth	-17.43912	9/5/2027		VA	0.55604	12/12/2026
 Duan, Sicong	23189	Adult Full	1.46127	3/8/2018			0.87710	2/25/2017
 Duan, Xinyuan	24800	Youth	4.87179	9/1/2021		WA	0.63082	10/6/2019
 Duan, Zheng Daniel	14496	Adult Full	3.67000	11/15/2009	Houston Go Club	TX	0.51000	2/1/2009
@@ -3497,7 +3497,7 @@ Ecklund, Jodie	8502	Tournament Pass	-24.78000	3/28/1997			1.67000	6/1/1997
 Eclipse, Larry	7918	Adult Full	-6.67324	8/5/2018	Seattle AGA Chapter	WA	0.34131	1/7/2018
 Eddy, Tom	32327	Adult Full		1/28/2027		OH		
 Edelmann, Matthew	25762	Adult Full	-13.38412	3/10/2023	Stony Brook University Go Club	NY	1.47124	5/7/2022
-Edey, Marion	2482	Adult Full	-9.94578	5/24/2027	National Go Center	MD	0.32492	10/17/2026
+Edey, Marion	2482	Adult Full	-9.85531	5/24/2027	National Go Center	MD	0.31626	11/1/2026
 Edgar, David	21218	Adult Full	3.51592	6/11/2027		OH	0.49157	6/18/2026
 Edge, Jake	16430	Adult Full	-13.70118	1/2/2026		SD	0.35584	8/1/2010
 Edmonds, Joshua	20852	Adult Full	1.66470	1/4/2027		OH	0.32546	3/28/2026
@@ -3549,7 +3549,7 @@ Elkink, Jos	15445	Tournament Pass	-17.54000	5/4/2007		MA	0.89000	5/1/2007
 Ellentuck, Leonard	8380	Adult Full	-4.84000	1/31/2000		MD	0.83000	3/1/2004
 Eller, Eric	14838	Adult Full	-8.13000	11/3/2008		MD	0.81000	12/1/2009
 Ellerman, Scott	16741	Adult Full	-6.96867	2/3/2021	Dallas Go Club	TX	0.43853	8/6/2017
-Ellicott, Andrew	31976	Adult Full	-2.28847	10/23/2027		MI	0.57867	11/3/2026
+Ellicott, Andrew	31976	Adult Full	-2.28843	10/23/2027		MI	0.57867	11/3/2026
 Elliott, Kenneth	15906	Adult Full	-2.28303	1/20/2019		IA	0.63942	6/2/2018
 Ellis, John	18708	Adult Full	-1.54335	6/19/2022	Arizona Go Club	AZ	0.44268	3/15/2011
 Ellis, Mark	13927	Adult Full	-13.75000	10/16/2006	Louisville Go Club	KY	1.45000	12/1/2005
@@ -3557,7 +3557,7 @@ Ellis, Scott	10697	Adult Full	-12.37000	8/16/2006	Charlotte Go Club	NC	0.34000	4
 Ellison, Chris	10274	Adult Full	-21.08000	12/28/2001		MD	0.64000	12/1/2001
 Elliston, David	24945	Adult Full	-7.02518	11/18/2020			1.08088	11/9/2019
 Elliston, Kendra	30347	Adult Full	-24.82344	9/4/2027	Providence Go Club	MA	0.47490	9/19/2026
-Elmore, Gabriel	32946	Adult Full	-15.71352	11/6/2027	Empty Sky Go Club	NY	0.94617	11/14/2026
+Elmore, Gabriel	32946	Adult Full	-15.71321	11/6/2027	Empty Sky Go Club	NY	0.94610	11/14/2026
 Elroy, Ron	11378	Adult Full	-7.48000	8/15/2005		NY	0.52000	9/1/2004
 El-Sabrout, Omar	30581	Adult Full	-6.29222	4/29/2026		NY	0.47740	5/3/2025
 Elser, Jeff	25212	Adult Full		7/16/2021	Gallatin Valley Go Club	MT		
@@ -3701,7 +3701,7 @@ Fan, Junhao	25587	Adult Full	-4.44122	8/29/2026	National Go Center	DC	0.27562	1/
 Fan, Kenneth	4504	Adult Full	1.10000	2/28/1998		IL	0.64000	3/1/1997
 Fan, Kwang-Ya	3391	Adult Full	3.76000	12/18/2001		NY	0.47000	12/1/2000
 Fan, Mingcun	24720	Adult Full	3.37785	4/14/2023	Seattle AGA Chapter	WA	0.60397	1/5/2020
-Fan, Mingguo	31694	Youth	-9.03538	4/12/2027	Austin Go Club	TX	0.48842	12/6/2026
+Fan, Mingguo	31694	Youth	-9.03545	4/12/2027	Austin Go Club	TX	0.48842	12/6/2026
 Fan, Qing-Yuan	12272	Tournament Pass	1.83000	11/26/2003		MD	0.51000	12/1/2003
 Fan, Ruyan	24681	Complimentary	3.44138	1/1/2023			0.46157	7/14/2019
 Fan, Shiyu	31135	Adult Full	6.32377	11/11/2027		NY	0.41384	11/14/2026
@@ -3713,10 +3713,10 @@ Fan, yixuan	23681	Youth	-1.61747	1/12/2019	Seattle AGA Chapter	WA	0.82379	1/7/20
 Fan, Youqi	21779	Adult Full	2.07142	7/11/2018		CA	0.45674	8/6/2017
 Fan, Yuanchao	19397	Tournament Pass	-24.49077	10/29/2011		VA	1.08863	10/29/2011
 Fan, Yu-wei	22123	Adult Full	1.46997	9/27/2016		MA	0.68281	9/26/2015
-Fan, Yuyang	31795	Youth	-12.20849	5/12/2027	Austin Go Club	TX	0.57556	12/6/2026
+Fan, Yuyang	31795	Youth	-12.20837	5/12/2027	Austin Go Club	TX	0.57557	12/6/2026
 Fan, Zhongsheng	24682	Complimentary	5.46529	1/1/2023			0.43958	7/17/2019
 Fancher, Thomas	25612	Adult Full		9/21/2022		WA		
-Fan-Cui, Alex	23948	Youth	3.83254	7/27/2030	National Go Center	NJ	0.19604	11/14/2026
+Fan-Cui, Alex	23948	Youth	3.83253	7/27/2030	National Go Center	NJ	0.19604	11/14/2026
 Fang, Alex	15809	Adult Full	-1.06518	2/27/2015		CA	0.60397	7/31/2011
 Fang, Brya	18005	Adult Full	-28.74225	11/15/2018		MD	1.30964	10/29/2016
 fang, brya	32388	Adult Full	-15.55276	2/27/2027		MD	0.86294	2/28/2026
@@ -3732,7 +3732,7 @@ Fang, Hawren	17812	Tournament Pass	-1.68000	10/8/2009		IL	0.65000	10/1/2009
 Fang, Howard	14098	Adult Full	2.13000	12/19/2010	Feng Yun Go School	NJ	0.80000	12/1/2008
 Fang, Hui	13121	Adult Full	-4.34000	12/30/2005		MA	0.60000	5/1/2005
 Fang, Jason	11533	Adult Full	-19.24000	1/14/2004	Feng Yun Go School	NJ	1.06000	2/1/2003
-Fang, Jeff	32247	Adult Full	-9.63099	12/8/2027		NC	0.58552	12/12/2026
+Fang, Jeff	32247	Adult Full	-9.63097	12/8/2027		NC	0.58552	12/12/2026
 Fang, Jeffrey	6233	Adult Full	-8.30000	10/28/1993			0.00000	1/15/1994
 Fang, John	11557	Tournament Pass	3.58000	1/16/2003			0.76000	2/1/2003
 Fang, Justin	15810	Adult Full	2.68927	1/18/2016		CA	0.64048	3/19/2011
@@ -3786,7 +3786,7 @@ Fejes, Frank	25858	Adult Full		4/10/2023		CA
 Felcan, David	6746	Adult Full	1.49954	10/31/2024	Vermont Go Club	VT	0.55252	11/5/2022
 Feldkamp, Levi Benjamin	24255	Tournament Pass	-20.53761	11/4/2018		NM	2.47009	11/3/2018
 Feldman, Ian	5453	Adult Full	-2.67308	3/14/2018			0.35534	10/8/2016
-Feldman, Micah	1454	Adult Full - Lifetime	2.43110	4/11/2055	Western Mass. Go Club	MA	0.18812	12/5/2026
+Feldman, Micah	1454	Adult Full - Lifetime	2.43109	4/11/2055	Western Mass. Go Club	MA	0.18812	12/5/2026
 Feldman, Paul	30529	Tournament Pass	-7.50637	12/10/2024		OR	0.52973	11/16/2024
 Feldman, Stephen	24638	Adult Full		6/11/2021	Fargo Go Club	SD		
 Feldman, Steven	17281	Adult Full	-21.03000	3/8/2010		PA	1.61000	4/1/2009
@@ -4021,7 +4021,7 @@ Fraser, Mark	9092	Adult Full - Lifetime	-7.21976	9/1/2064	Santa Fe Go Club	NM	0.
 Fraser, Robert	9956	Adult Full	-3.89000	3/20/2006		WV	0.71000	2/1/2005
 Fraser, Tom	22298	Complimentary	-8.68839	1/1/2023		ON	0.99019	1/9/2016
 Fraser, William	7721	Adult Full	-5.61794	11/18/2012	Bay Area Go Players Assoc.	CA	0.21747	8/8/2012
-Fratianni, Joseph	22989	Tournament Pass	-9.23997	12/12/2026	Syracuse Go Club	NY	0.34223	11/14/2026
+Fratianni, Joseph	22989	Tournament Pass	-9.23998	12/12/2026	Syracuse Go Club	NY	0.34223	11/14/2026
 Frawley, Tim	15766	Adult Full	-3.17000	9/10/2008		NY	0.37000	7/1/2008
 Fraze, Devin	20133	Adult Full - Lifetime	1.75270	9/29/2064	Columbus Go Club	OH	0.42964	7/25/2026
 Frazier, Benjamin	20807	Adult Full	-8.75896	9/23/2014		WA	1.26475	9/15/2013
@@ -4036,7 +4036,7 @@ Fredrix, Paul Morgan	11830	Adult Full	-21.23000	11/22/2010	Santa Monica Go Club	
 Freedman, Peter	282	Adult Full	2.16664	3/13/2018			0.91880	6/14/2014
 Freeman, Austin	20864	Adult Full	2.11066	10/24/2016		WA	0.47134	10/15/2016
 Freeman, Carl	5959	Tournament Pass	-5.09000	4/30/2001	Houston Go Club	TX	0.41000	5/1/2001
-Freeman, Carl	30801	Adult Full	-9.32383	3/5/2027		TX	0.22846	12/6/2026
+Freeman, Carl	30801	Adult Full	-9.32382	3/5/2027		TX	0.22846	12/6/2026
 Freeman, Paul	6117	Adult Full	-7.21000	12/31/2000		CA	1.06000	3/1/1998
 Freeze, Sebastian	32938	Youth		11/1/2027		CA		
 Freilich, Daniel	10565	Adult Full	-29.02000	6/11/2002		OR	0.81000	6/1/2002
@@ -4151,9 +4151,9 @@ Fuselier, Aaron	20789	Adult Full		7/9/2027	Houston Go Club	TX
 FUSSELMAN, Jerry	3190	Tournament Pass	1.25979	8/17/2003	Evanston Go Club	IL	1.74354	6/23/2018
 GÃ³mez, David	24687	Adult Full	-16.12546	6/28/2021			0.64923	7/14/2019
 Gabbert, Adam	10771	Adult Full	5.23000	4/2/2008	Berkeley Go Club	CA	0.62000	4/1/2007
-Gabelman, Joel	11170	Adult Full	-3.56774	6/26/2027	Cleveland Go Club	OH	0.49640	11/3/2026
+Gabelman, Joel	11170	Adult Full	-3.56772	6/26/2027	Cleveland Go Club	OH	0.49640	11/3/2026
 Gabelman, Logan	32678	Youth	-19.12760	6/26/2027	Cleveland Go Club	OH	1.80401	6/28/2026
-Gabelman, Mason	32677	Youth	-12.66639	6/26/2027	Cleveland Go Club	OH	1.00905	11/3/2026
+Gabelman, Mason	32677	Youth	-12.66625	6/26/2027	Cleveland Go Club	OH	1.00905	11/3/2026
 Gabor, Szabo	7550	Tournament Pass	-2.54000	2/28/1995			1.32000	6/1/1995
 Gabriel, Patricia	30694	Complimentary		9/26/2024				
 Gaebler, Thomas	19245	Adult Full	-5.14287	8/7/2011			0.44527	8/3/2011
@@ -4190,7 +4190,7 @@ Gamble, Charles	11289	Tournament Pass	-25.85000	9/28/2002			1.09000	10/1/2002
 game, Jake	21838	Adult Full	4.90636	7/2/2027		TN	0.38237	7/29/2026
 Gan, Edward	21060	Adult Full	-11.82363	2/16/2015	Bay Area Go Players Assoc.	CA	0.85226	2/22/2014
 Gan, Jianing	17679	Complimentary	7.99409	1/1/2023			0.23994	8/10/2014
-Gan, Nianci	14403	Adult Full	2.60643	6/14/2027		NC	0.35610	12/12/2026
+Gan, Nianci	14403	Adult Full	2.60644	6/14/2027		NC	0.35610	12/12/2026
 Gan, Qiang	4964	Adult Full	6.83000	10/19/2004		NJ	0.41000	2/1/2004
 Gan, Siyu	30519	Adult Full	6.04665	5/14/2026	Evanston Go Club	NY	0.39878	9/13/2025
 Gan, Terri	20947	Youth	-23.99791	12/8/2015	Syracuse Go Club	NY	0.61300	11/21/2015
@@ -4214,7 +4214,7 @@ Gao, Hillary	15163	Adult Full	-24.96000	1/28/2009	Feng Yun Go School	NJ	0.72000	
 Gao, James	13270	Adult Full	-7.80000	7/26/2009		MD	0.54000	8/1/2008
 Gao, Jimin	8002	Tournament Pass	5.31000	2/5/2006		PA	0.48000	2/1/2006
 Gao, Jonathan Yiyuan	26322	Youth		1/16/2024				
-Gao, Logan	31904	Youth	-26.86398	9/4/2027		TX	0.86696	11/7/2026
+Gao, Logan	31904	Youth	-26.86412	9/4/2027		TX	0.86693	11/7/2026
 Gao, Mason	13574	Tournament Pass	-15.75000	5/14/2005			1.74000	5/1/2005
 Gao, Ming	12768	Tournament Pass	3.78000	6/21/2004	Evanston Go Club	IL	0.63000	7/1/2004
 Gao, Nolan	18607	Adult Full	-8.26422	2/6/2012		CO	0.77811	2/5/2011
@@ -4279,7 +4279,7 @@ Garza, Gilbert	18030	Adult Full	-5.42652	2/7/2027	Austin Go Club	TX	0.22071	11/7
 Garza, Giovanni	25291	Youth		8/6/2025		AL		
 Gascho, Joe	8202	Adult Full	-5.91000	8/28/1997	GWRM Baltimore Go Club	MD	0.44000	6/1/1997
 Gascon, Bobbie	15308	Adult Full	-16.62000	3/8/2008	Arizona Go Club	AZ	1.90000	4/1/2007
-Gaska, Shepherd	32961	Youth	-25.11064	11/13/2027	Syracuse Go Club	NY	2.71676	11/14/2026
+Gaska, Shepherd	32961	Youth	-25.11131	11/13/2027	Syracuse Go Club	NY	2.71699	11/14/2026
 Gasner, Samuel	17170	Adult Full	-10.40945	2/5/2010		CT	1.02836	10/31/2010
 Gasparini, Elena	25802	Adult Full	-17.90944	3/18/2024	San Francisco Go Club	CA	1.90022	1/21/2023
 Gasser, Katharine	21024	Adult Full	-14.70898	2/6/2015		MA	0.91393	1/12/2014
@@ -4293,7 +4293,7 @@ Gay, Joshua	18592	Adult Full	-5.80358	1/18/2012		MA	0.70323	1/16/2011
 Gazi, Kyle	18225	Tournament Pass	-20.90925	6/19/2010			1.66948	6/12/2010
 Gazunis, George	12274	Adult Full	-26.40000	11/26/2004		MD	0.97000	12/1/2003
 GCtesting, Test#1	30019	Complimentary		5/27/2023				
-Ge, Catherine	32862	Youth	3.32759	9/28/2027		CA	0.59588	11/28/2026
+Ge, Catherine	32862	Youth	3.32758	9/28/2027		CA	0.59588	11/28/2026
 Ge, Kevin	25651	Youth		11/19/2022		CA		
 Ge, Qingwen	18617	Adult Full	4.93040	2/13/2012	Atlanta Go Club	GA	0.67012	2/5/2011
 Ge, Yongfei	10617	Complimentary	7.34215	11/28/2024		ON	0.41266	7/14/2024
@@ -4481,7 +4481,7 @@ Gong, Fu Ming	13644	Tournament Pass	2.08725	11/14/2010		CA	0.53845	9/18/2010
 Gong, Qucheng	18452	Adult Full	8.36052	9/16/2015	Bay Area Go Players Assoc.	CA	0.61362	10/8/2011
 Gong, Yikai	26136	Tournament Pass	4.69180	1/13/2023	Gotham Go Group	NJ	0.64214	1/7/2023
 Gonnella, Ben	17267	Tournament Pass	-2.06400	12/11/2012	Syracuse Go Club	NY	0.79363	4/19/2014
-Gonnella, Jim	13098	Adult Full	-7.41702	4/17/2027	Syracuse Go Club	NY	0.31218	11/14/2026
+Gonnella, Jim	13098	Adult Full	-7.41695	4/17/2027	Syracuse Go Club	NY	0.31218	11/14/2026
 Gonzales, Philip	30491	Adult Full		10/13/2024	Twin Cities Go Club	MN		
 Gonzalez, Amari	23862	Youth	1.34881	5/1/2027	New York Go Association	NY	0.23296	11/14/2026
 Gonzalez, Antone	30262	Adult Full		8/14/2025	Treasure Coast Go	FL		
@@ -4561,7 +4561,7 @@ Graham, Chad	9421	Adult Full	-6.69000	3/21/2000		NJ	0.94000	3/1/1999
 Graham, Nathaniel	11065	Tournament Pass	-2.67000	6/23/2002		CA	0.46000	10/1/2002
 Graham, Phil	9422	Adult Full	-4.02000	3/21/2000		NJ	1.05000	3/1/1999
 Graham, Sharp	16523	Tournament Pass	-16.24000	4/12/2008			0.84000	5/1/2008
-Graham, Thomas	30584	Adult Full	-12.74796	11/6/2027	Brooklyn Go Club	NY	0.67715	11/14/2026
+Graham, Thomas	30584	Adult Full	-12.74803	11/6/2027	Brooklyn Go Club	NY	0.67714	11/14/2026
 Graham-Jones, Pierce	10843	Tournament Pass	-17.58000	12/22/2001	Vermont Go Club	VT	0.78000	1/1/2002
 Graman, Rory	32035	Adult Full	-15.36287	9/8/2026		IN	0.72852	11/1/2025
 Granaas, Paul	20831	Adult Full		10/2/2021		SD		
@@ -4688,7 +4688,7 @@ Gu, Eric	20368	Youth	-10.06225	1/12/2014		CA	0.77168	6/8/2013
 Gu, Hongkai	26159	Youth	4.70069	9/22/2027	Twin Cities Go Club	MN	0.45435	10/10/2026
 Gu, Jason	11548	Adult Full	6.29228	8/23/2017	Feng Yun Go School	NJ	0.66337	7/23/2016
 Gu, Jiangtao	11361	Adult Full	-1.39000	11/1/2008	Feng Yun Go School	NJ	0.26000	10/1/2008
-Gu, Jiaqi	32940	Adult Full	5.98777	12/1/2027		NM	0.64863	11/28/2026
+Gu, Jiaqi	32940	Adult Full	5.98776	12/1/2027		NM	0.64863	11/28/2026
 Gu, Jie	18696	Adult Full	-5.52754	3/6/2012		NH	0.86035	3/5/2011
 Gu, Jinzhong	23446	Adult Full	4.74005	8/15/2017			0.51232	8/6/2017
 Gu, Jun	24253	Adult Full	-1.13439	11/4/2019		CA	0.70365	10/13/2018
@@ -4710,7 +4710,7 @@ Guan, Yicheng	31075	Complimentary	-1.93391	12/26/2024			0.39866	7/23/2024
 Guan, Zhu Wei	23738	Tournament Pass	-11.98188	2/14/2018		MD	1.28739	2/10/2018
 Guan, Ziyi	30974	Adult Full	-12.38143	10/22/2025	Upstate SC Go Club	SC	0.46424	10/19/2025
 Guang, Yu	32063	Adult Full	4.15040	9/21/2026	New York Go Association	NY	0.67593	9/13/2025
-Guarino, Joshua	12197	Adult Full	2.16524	3/3/2027	Triangle Go Group	NC	0.20472	12/12/2026
+Guarino, Joshua	12197	Adult Full	2.16523	3/3/2027	Triangle Go Group	NC	0.20472	12/12/2026
 Guberinic, Vladislav	23897	Adult Full	-4.09160	9/4/2027	Bay Area Go Players Assoc.	CA	0.52006	9/5/2026
 Guerrero, Ahel	30189	Adult Full		4/27/2024		IL		
 Guerrero, Diego	32116	Adult Full	1.13466	10/14/2026		IL	0.33986	5/23/2026
@@ -4727,7 +4727,7 @@ Guimard, Romain	25252	Adult Full		7/26/2024		SC
 Gulkis, Adam	17780	Adult Full	-20.98000	10/21/2010	SiliValley Go Club	CA	0.82000	10/1/2009
 Gum, Josh	12298	Adult Full	-2.54878	10/4/2026	Corvallis Go Club	OR	0.32403	7/25/2026
 Gunatilake, Denis	22295	Adult Full	-18.78197	1/12/2017	Univ. of Maryland Go Club	MD	0.67914	4/9/2016
-Gunby-Mann, Benjamin	24023	Adult Full	2.73169	12/1/2027	Gotham Go Group	NJ	0.20067	12/6/2026
+Gunby-Mann, Benjamin	24023	Adult Full	2.73171	12/1/2027	Gotham Go Group	NJ	0.20068	12/6/2026
 Gundberg Jr., William	1314	Adult Full	-4.22074	9/30/2027	Arizona Go Club	AZ	0.28747	7/13/2025
 Gunton, Matthew	30156	Adult Full	-14.06789	4/16/2024	Austin Go Club	TX	0.99550	4/22/2023
 Guo, Albert	12591	Adult Full	2.43258	7/17/2021	Ann Arbor Go Club	MI	0.51708	8/6/2017
@@ -4814,7 +4814,7 @@ Ha, Gary	6060	Adult Full	3.50000	10/28/1993		CO	0.54000	9/1/1993
 Ha, Hunmin	20920	Adult Full	-27.59248	11/21/2014	Bay Area Go Players Assoc.	CA	2.21966	11/2/2013
 Ha, Jiyon	32027	Youth		9/6/2026		NY		
 Ha, Soo-ihl	20894	Adult Full	5.24987	11/2/2014		CA	0.68959	2/8/2014
-Haan, Altan	31366	Adult Full	-5.60028	8/30/2027	East Bay Go Players	CA	0.85445	10/1/2026
+Haan, Altan	31366	Adult Full	-5.27278	8/30/2027	East Bay Go Players	CA	0.75723	11/1/2026
 Haas, Paul	5551	Adult Full	-16.80000	12/28/1992	Ann Arbor Go Club	MI	0.00000	12/19/1991
 Haas, Peter	13344	Adult Full	-10.01719	4/24/2019	Shreveport-Bossier Go Club	LA	1.13987	2/17/2018
 Haas, Trevor	16843	Adult Full	-15.91000	9/28/2009	Empty Sky Go Club	NY	0.72000	11/1/2008
@@ -4914,7 +4914,7 @@ Hamrick, Allen	31961	Adult Full		8/2/2026	Massachusetts Go Association	MA
 Han, Adam	8592	Adult Full	-2.74000	5/31/1999		PA	0.83000	3/1/1999
 Han, Aiden	25698	Youth		1/20/2024		MA		
 Han, Anthony	25205	Youth		7/15/2021	Mason Go Club	OH		
-Han, Baotang	32658	Youth	6.06243	6/16/2027		TX	0.81501	12/6/2026
+Han, Baotang	32658	Youth	6.06247	6/16/2027		TX	0.81501	12/6/2026
 Han, Brian	6907	Adult Full	6.81000	3/28/1995		CA	0.56000	6/1/1994
 Han, Calvin	11059	Adult Full	3.49000	8/29/2004		CA	0.51000	6/1/2003
 Han, Calvin	31344	Tournament Pass	1.96791	12/7/2024		CA	0.66454	11/9/2024
@@ -5050,7 +5050,7 @@ Harp, Nancy	6953	Adult Full	-12.97000	6/28/1996		MD	0.91000	9/1/1995
 Harper, Denise	10276	Adult Full	-24.06000	12/28/2001		DC	1.16000	1/1/2001
 Harper, Jathan	21137	Adult Full	-22.78341	4/6/2015	Seattle AGA Chapter	WA	1.84783	4/6/2014
 Harper, Kyle	31167	Adult Full	-15.99606	9/21/2027	Massachusetts Go Association	MA	0.85749	1/25/2025
-Harper, Ricky	22150	Adult Full	-5.10264	10/27/2027		AZ	0.44872	11/28/2026
+Harper, Ricky	22150	Adult Full	-5.10265	10/27/2027		AZ	0.44872	11/28/2026
 Harper, Vanessa	22793	Youth	-17.45467	10/4/2018	Arizona Go Club	AZ	0.89540	10/21/2017
 Harriman, John	6360	Adult Full	1.98588	5/19/2026	Evanston Go Club	IL	0.50455	2/4/2017
 Harris, Braydon	16424	Tournament Pass	-18.81000	3/13/2008			1.30000	4/1/2008
@@ -5140,14 +5140,14 @@ Hauth, Chris	7975	Adult Full	-17.01000	2/28/1997		CA	0.91000	9/1/1996
 Havemann, Larry	11072	Tournament Pass	-22.21000	6/24/2002		CA	2.32000	5/1/2002
 Haverly, Christopher	23953	Adult Full	2.02076	12/28/2025	Atlanta Go Club	GA	0.24791	10/19/2025
 Haverly, Radomira	23954	Adult Full	-24.99337	6/8/2019	Atlanta Go Club	GA	1.38927	7/22/2018
-Hawk, Jacob	32133	Adult Full	-18.45615	1/14/2027		VT	0.94577	11/21/2026
+Hawk, Jacob	32133	Adult Full	-18.45693	1/14/2027		VT	0.94578	11/21/2026
 Hawkes, Nick	15868	Adult Full	-16.38000	10/13/2008		ME	0.91000	11/1/2007
 Hawley, David	12330	Adult Full	2.05000	10/15/2008		OH	0.60000	2/1/2005
 Hawley, Matthew	11257	Adult Full	-7.96000	6/8/2011		OH	0.42000	9/1/2009
 Hawrylycz, Michael	25521	Adult Full		6/29/2023		WA		
 Hawrylycz, Mike	10923	Adult Full	-18.45000	10/26/2003	Seattle AGA Chapter	WA	1.45000	4/1/2002
 Haws, Marlowe	19470	Adult Full	1.94120	10/27/2024	Salt Lake Go Club	UT	0.33530	10/4/2023
-Hay, Connor	32830	Adult Full	-6.14233	9/11/2027	NOVA Go Club	VA	0.63272	12/12/2026
+Hay, Connor	32830	Adult Full	-6.25891	9/11/2027	NOVA Go Club	VA	0.60195	12/12/2026
 Hayashi, Eiji	23995	Complimentary	3.91276	1/1/2023			0.43848	7/22/2018
 Hayashi, Fumitaka	11795	Adult Full	-12.96000	5/8/2004		MA	0.88000	8/1/2003
 Hayashi, Hidehiko	9236	Tournament Pass	-1.29000	8/22/1998			0.51000	9/1/1998
@@ -5249,7 +5249,7 @@ Heinich, Mike	5247	Adult Full	-8.04716	8/4/2011	Austin Go Club	TX	0.62060	7/17/2
 Heintz, Jackson	15615	Adult Full	-18.69000	12/26/2009		FL	0.91000	1/1/2009
 Heinzer, Neil	22426	Adult Full	-14.59434	3/11/2017		NY	1.18867	3/19/2016
 Heinzman, Anna	25056	Adult Full	-24.36975	1/19/2021	Cleveland Go Club	OH	0.65224	1/18/2020
-Heitmann, Ray	15932	Adult Full	-5.23884	8/25/2027	Austin Go Club	TX	0.16878	12/6/2026
+Heitmann, Ray	15932	Adult Full	-5.23885	8/25/2027	Austin Go Club	TX	0.16878	12/6/2026
 Helfgott, Craig	12206	Adult Full	-8.59000	5/26/2004		CA	0.63000	5/1/2004
 Helgeson, Christian	20255	Adult Full	-23.72137	10/25/2013		MA	1.65553	10/11/2012
 Heller, Henry	2502	Adult Full	-5.96000	8/13/2002		NM	0.32000	9/1/2000
@@ -5284,9 +5284,9 @@ Henn, Kathryn	18675	Adult Full	-21.03440	2/28/2012		NJ	1.43694	2/26/2011
 Henner, Jacob	9179	Tournament Pass	-4.71000	10/5/2008		OR	0.91000	9/1/2008
 Hennessy, James	24132	Adult Full		10/1/2021		NY		
 Henning, Cayanna	22505	Youth	-19.10070	3/31/2017	Seattle AGA Chapter	WA	0.91436	7/3/2016
-Henning, Heath	22037	Adult Full	-6.23297	9/30/2027	Seattle AGA Chapter	WA	0.34951	12/6/2026
+Henning, Heath	22037	Adult Full	-6.23301	9/30/2027	Seattle AGA Chapter	WA	0.34951	12/6/2026
 Henninger, Pete	17420	Adult Full	-16.77988	5/3/2015		TX	1.02765	6/29/2013
-Henrie, Liam	31357	Adult Full	-7.45121	11/9/2027		NY	0.69504	12/5/2026
+Henrie, Liam	31357	Adult Full	-7.45129	11/9/2027		NY	0.69504	12/5/2026
 Henrikson, Jeff	12436	Adult Full	-15.66000	11/6/2006	Seattle AGA Chapter	WA	0.75000	12/1/2005
 Henriod, Joseph	32698	Youth		7/9/2027		UT		
 Henry, JR	10849	Adult Full	-35.89000	12/23/2002	GWRM Baltimore Go Club	LA	1.17000	1/1/2002
@@ -5419,7 +5419,7 @@ Hlavka, Eileen	7806	Adult Full	-8.59528	6/23/2026	Davis/Sacramento Go Club	CA	0.
 Hlavka, Jim	354	Adult Full - Lifetime	-2.37112	1/1/2025		CA	0.45547	8/1/2022
 Ho, Alfred	6802	Adult Full	1.89000	8/18/2007		CA	0.34000	11/1/2003
 Ho, Allen	13491	Adult Full	-11.16000	4/23/2006		TX	0.79000	5/1/2005
-Ho, Brandon	21294	Adult Full	4.69374	7/26/2027	San Diego Go Club	CA	0.26984	11/28/2026
+Ho, Brandon	21294	Adult Full	4.69375	7/26/2027	San Diego Go Club	CA	0.26984	11/28/2026
 Ho, Brian	18398	Adult Full	-35.29816	11/16/2021		CA	3.57518	9/18/2010
 Ho, Bryan	6999	Adult Full	-2.79000	8/28/1996	Houston Go Club	TX	0.58000	6/1/1996
 Ho, Darren	13189	Adult Full	-14.30000	2/6/2006	Seattle AGA Chapter	WA	2.11000	2/1/2005
@@ -5515,7 +5515,7 @@ Honcharov, Danylo	30891	Tournament Pass	-7.57897	5/7/2026	Syracuse Go Club	NY	0.
 Honda, Kyoji	6960	Tournament Pass	-2.99000	4/28/1994			0.56000	6/1/1994
 Honda, Mitsunori	6760	Adult Full	-5.71000	2/1/2009		NY	0.57000	12/1/1995
 Honda, Toshio	7797	Tournament Pass	-1.52000	8/28/1995			0.59000	8/1/2001
-Hong, Aaron	25033	Youth	-16.41420	11/9/2027		CA	0.32823	11/28/2026
+Hong, Aaron	25033	Youth	-16.41421	11/9/2027		CA	0.32823	11/28/2026
 Hong, Andrew	17318	Adult Full	1.17307	10/4/2015	Orange County Go Club		0.35730	8/2/2015
 Hong, Benjamin	18328	Adult Full	-3.68624	11/18/2018	XYZ Private Go Group	MD	0.48539	10/25/2014
 Hong, Beom Sik	10073	Tournament Pass	3.02000	7/27/2000			0.44000	3/1/2001
@@ -5691,7 +5691,7 @@ Hsu, Joy	12880	Adult Full	-34.12000	8/11/2005		MD	3.78000	9/1/2004
 Hsu, Justin	16066	Adult Full	-11.09650	12/16/2010		VA	0.72016	5/29/2010
 Hsu, Lance	13659	Adult Full	-10.52000	6/20/2010		CA	0.94000	7/1/2009
 Hsu, Lun-Kai	25937	Adult Full	3.82097	5/7/2023	San Francisco Go Club	CA	0.68846	5/21/2022
-Hsu, Madeleine	31220	Youth	-8.36542	9/11/2027		NY	0.86585	12/5/2026
+Hsu, Madeleine	31220	Youth	-8.36564	9/11/2027		NY	0.86587	12/5/2026
 Hsu, Nathan	20636	Adult Full	-3.63515	6/3/2014		MD	0.82608	5/25/2013
 Hsu, Oliver	9495	Tournament Pass	-7.79000	8/25/1999		WA	0.69000	6/1/1999
 Hsu, Sheehan	12954	Adult Full	-3.93000	6/20/2010		CA	0.59000	7/1/2009
@@ -5806,7 +5806,7 @@ Huang, Davy	20814	Adult Full	-21.42405	9/24/2014	Stony Brook University Go Club	
 Huang, Derek	24410	Youth	-30.99026	1/15/2020			0.98267	1/5/2019
 Huang, Diana	14150	Adult Full	-18.96684	3/9/2011	Feng Yun Go School	NY	0.60058	5/5/2012
 Huang, Dong	24937	Adult Full	5.64608	3/28/2024		CA	0.49214	4/15/2023
-Huang, Dylan	26426	Youth	-18.53795	4/2/2027	New York Go Association	NY	0.80378	12/5/2026
+Huang, Dylan	26426	Youth	-18.53799	4/2/2027	New York Go Association	NY	0.80378	12/5/2026
 Huang, Eason	24411	Youth	-30.72972	1/15/2020			1.07821	1/5/2019
 Huang, Eddy	7939	Tournament Pass	1.36000	1/28/1996		CA	0.57000	3/1/1996
 Huang, Edison	23861	Youth	-19.96281	4/11/2019	New York Go Association	NY	0.85807	4/21/2018
@@ -6088,7 +6088,7 @@ Hyungsun, Choi	23439	Adult Full	-27.41026	8/15/2018			1.24536	8/6/2017
 I, Thomas	21743	Youth	-2.13269	3/16/2016		CA	0.75999	2/14/2015
 Ibata, Atsuhiro	13835	Tournament Pass	5.54677	9/7/2005			0.51869	7/31/2011
 Iboa, Jonathan	32592	Adult Full	-19.70944	5/13/2027	NoCo Go Club	CO	1.01925	9/1/2026
-Ibrahim, Yasser	31675	Adult Full	-9.94711	4/5/2027	Seattle AGA Chapter	WA	0.33913	12/6/2026
+Ibrahim, Yasser	31675	Adult Full	-9.94714	4/5/2027	Seattle AGA Chapter	WA	0.33913	12/6/2026
 Ichihashi, Mai	31485	Youth	-26.50307	1/13/2027	Atlanta Go Club	GA	0.94266	10/4/2026
 Ichihashi, Yuji	31480	Youth	-22.49405	1/12/2027	Atlanta Go Club	GA	0.80571	10/4/2026
 Idan, Elad	16106	Adult Full	-7.22428	10/22/2017	San Diego Go Club	CA	0.31135	8/6/2017
@@ -6214,7 +6214,7 @@ Jackson, J.T.	16602	Adult Full	-7.81422	11/16/2018	Austin Go Club	TX	0.64491	10/
 Jackson, Jacob Bernard Fraser	22933	Adult Full	-2.53337	9/28/2017	San Francisco Go Club	CA	0.59433	10/8/2016
 Jackson, Jeremy	26272	Adult Full	-28.49533	12/3/2023	Salt Lake Go Club	UT	3.59110	12/3/2022
 Jackson, Phil	12185	Adult Full	-8.19000	10/14/2004	Triangle Go Group	NC	0.73000	10/1/2003
-Jacob, Bart	3979	Adult Full - Lifetime	-4.50940	9/1/2064	Austin Go Club	TX	0.15203	12/6/2026
+Jacob, Bart	3979	Adult Full - Lifetime	-4.50941	9/1/2064	Austin Go Club	TX	0.15203	12/6/2026
 Jacob, Hugo	32771	Complimentary		8/16/2027		BFC		
 Jacob, John	20803	Adult Full	-4.88094	1/28/2027	Austin Go Club	TX	0.39723	4/25/2026
 Jacobs, Bruce	4675	Adult Full	-12.97000	1/31/2010		MD	0.99000	12/15/1998
@@ -6240,7 +6240,7 @@ Jaekel, Richard	12145	Adult Full	-13.17000	9/22/2009		AE	0.88000	8/1/2005
 Jaffe, Harris	7595	Adult Full	-3.52000	8/28/1996			0.51000	6/1/1995
 Jaffe, Jay	1149	Adult Full	-15.36000	7/9/1998		CA	0.64000	1/1/1998
 Jaffe, Jerry	16016	Adult Full	1.77059	2/1/2027	Cleveland Go Club	OH	0.20658	11/3/2026
-Jaffe, Soren	19705	Adult Full	6.11891	3/25/2027	Cleveland Go Club	OH	0.21854	11/3/2026
+Jaffe, Soren	19705	Adult Full	6.11889	3/25/2027	Cleveland Go Club	OH	0.21854	11/3/2026
 Jaffee, Harris	6598	Tournament Pass	-3.18000	7/28/1993	Seattle AGA Chapter		0.50000	12/1/1995
 Jailall, Robert	13890	Adult Full	-9.68000	10/4/2007	Triangle Go Group	MD	0.36000	9/1/2006
 Jain, Amber	22240	Adult Full	-3.82544	11/12/2016	Penn Go Society	PA	1.01807	10/25/2015
@@ -6428,7 +6428,7 @@ Jin, Daniel	6918	Adult Full	-1.54000	3/28/1995		CA	0.46000	3/1/1995
 Jin, David	9356	Tournament Pass	-1.14000	1/9/1999			0.63000	3/1/1999
 Jin, Elliott	12617	Adult Full	-1.14000	4/20/2008	Santa Monica Go Club	CA	0.54000	6/1/2005
 Jin, Eunha	12420	Tournament Pass	-21.15000	2/27/2004		NY	0.65000	2/1/2004
-Jin, Henry	25031	Youth	-17.98187	4/27/2027	Yorba Linda Go Club	CA	0.49417	11/28/2026
+Jin, Henry	25031	Youth	-17.98188	4/27/2027	Yorba Linda Go Club	CA	0.49417	11/28/2026
 Jin, HYUN YONG	22662	Adult Full	-5.43349	3/28/2023	San Francisco Go Club	CA	0.50250	5/21/2022
 Jin, James	22551	Tournament Pass	-6.11164	4/16/2016			0.91987	3/5/2016
 Jin, Jason	15007	Adult Full	-13.47000	6/25/2009	Feng Yun Go School	NJ	0.57000	7/1/2009
@@ -6453,7 +6453,7 @@ Jing, Tailai	32751	Adult Full	-4.04410	8/8/2027	Tech Time Go Club	CA	0.41411	10/
 Jinn, Jann-Huei	7503	Adult Full	-1.49000	3/28/1997		MI	0.56000	3/1/1995
 Jinno, Shohei	17255	Tournament Pass	6.53318	3/17/2009		OR	0.44481	1/13/2018
 Jiran, Miloslav	1133	Adult Full	-4.10000	6/28/1991		MI	0.00000	11/15/1992
-Jo, Hoon	19931	Adult Full	5.77378	3/20/2027		CA	0.56042	11/28/2026
+Jo, Hoon	19931	Adult Full	5.77379	3/20/2027		CA	0.56042	11/28/2026
 Jo, Hoon	24369	Adult Full		12/16/2019		CA		
 Jo, Jung	32194	Tournament Pass	3.72277	12/16/2026		NY	0.56139	11/14/2026
 Jo, Jung	32960	Tournament Pass		12/12/2026		NY		
@@ -6480,7 +6480,7 @@ Johnson, Eric	17346	Adult Full	-4.56000	3/30/2010	Ann Arbor Go Club	MI	0.65000	4
 Johnson, Evan	7627	Adult Full	4.90794	8/10/2013		MA	0.46759	8/27/2011
 Johnson, Hajo	30157	Tournament Pass	-10.36217	9/17/2023		TX	0.57951	8/19/2023
 Johnson, Hayden	31335	Adult Full	-11.47175	11/2/2027	Corvallis Go Club	OR	0.44872	3/7/2026
-Johnson, Ian	31280	Adult Full	-10.67004	10/5/2027	Houston Go Club	TX	0.41706	11/7/2026
+Johnson, Ian	31280	Adult Full	-10.67008	10/5/2027	Houston Go Club	TX	0.41706	11/7/2026
 Johnson, James	15937	Adult Full	-8.00983	11/7/2018	Portland Go Club	OR	0.58031	1/13/2018
 Johnson, James	31506	Adult Full		1/21/2026		SC		
 Johnson, Joe	10249	Adult Full	-14.90000	4/30/2008	Wings Across Calm Water	NJ	0.45000	6/1/2002
@@ -6804,7 +6804,7 @@ Keener, Robert	1341	Adult Full	3.26430	6/26/2027	Ann Arbor Go Club	MI	0.75735	10
 Keese, Bill	8960	Adult Full	-6.61000	8/17/2001	Wings Across Calm Water	CA	0.63000	9/1/1999
 Keiser, Ted	3183	Adult Full	-8.72000	8/31/2004		FL	0.54000	6/1/1997
 Keith, Eric	30201	Adult Full		5/1/2025	Southwest Missouri Go Club	MO		
-Keith, Mike	26283	Adult Full	-5.58196	12/10/2027	Triangle Go Group	NC	0.26211	12/12/2026
+Keith, Mike	26283	Adult Full	-5.58194	12/10/2027	Triangle Go Group	NC	0.26211	12/12/2026
 Keithley, Tyler	17863	Adult Full		4/30/2025	Southwest Missouri Go Club	MO		
 Kelleher, Joanne	9247	Adult Full	-18.17000	3/27/2004	Santa Monica Go Club	CA	0.41000	7/1/2002
 Keller, Mark	22796	Adult Full	-17.43987	9/14/2024	Pasadena Go Club	CA	0.78067	10/22/2016
@@ -6881,7 +6881,7 @@ Keutzer, Volker	6093	Tournament Pass	-7.20000	12/28/1999			0.00000	11/15/1992
 Key, Rachel	17804	Adult Full	-6.80000	10/1/2010		CO	0.57000	11/1/2009
 Key, Tyler	17761	Adult Full	-2.01803	3/24/2024		CO	1.16585	4/1/2023
 Khadiwala, Ravi	24246	Adult Full	-11.44297	11/4/2020		IL	0.72398	11/10/2018
-Khalsa, Gurujeet	15784	Adult Full	-7.51325	11/1/2027	National Go Center	MD	0.17970	12/12/2026
+Khalsa, Gurujeet	15784	Adult Full	-7.54246	11/1/2027	National Go Center	MD	0.17789	12/12/2026
 Khan, Tariq Kaffey	14532	Adult Full	-17.41756	2/14/2013		VA	0.68323	3/31/2012
 Khan, Xenos	4467	Tournament Pass	6.16000	8/14/2004		QC	0.33000	9/1/2007
 Khashimkhodjaev, Rustam	16327	Adult Full	-15.96000	2/18/2010		CO	0.93000	6/1/2008
@@ -7301,7 +7301,7 @@ Kline, Karl	4607	Adult Full	-16.20000	12/28/1992		FL	0.00000	11/15/1992
 Kline, Roger	12820	Adult Full	-20.23000	7/26/2005		CA	1.01000	8/1/2004
 Kline, Starr	26388	Adult Full		2/14/2025		MI		
 Kling, Fred	3656	Adult Full	-5.13000	2/23/2003	Princeton Go Club	NJ	0.39000	6/1/2002
-Klingbeil, Elias	23026	Adult Full	4.20628	10/22/2027	San Diego Go Club	CA	0.46078	11/28/2026
+Klingbeil, Elias	23026	Adult Full	4.20627	10/22/2027	San Diego Go Club	CA	0.46078	11/28/2026
 Klinger, Tim	6654	Tournament Pass	-3.74000	8/28/1993			0.48000	9/1/1993
 Klinkenberg, Bowman	20443	Adult Full	-7.35322	7/30/2026	Twin Cities Go Club	MN	0.62408	10/18/2025
 Klinkenberg, Dan	2394	Adult Full	-10.21000	5/12/1999		NY	0.69000	6/1/1998
@@ -7596,7 +7596,7 @@ Kwan, Bensen	11785	Tournament Pass	-33.51000	5/4/2003		TX	2.80000	5/1/2003
 Kwan, Daniel	17440	Adult Full	2.17206	11/3/2024		NY	0.68501	11/12/2022
 Kwan, Isabel	12676	Adult Full	-14.94000	5/26/2006		CA	0.90000	10/1/2005
 Kwan, Juelz	26001	Adult Full	-2.87362	7/24/2027	Gotham Go Group	NY	0.43795	5/16/2026
-Kwan, Jurn	20836	Adult Full	4.72049	12/24/2027	Houston Go Club	TX	0.53072	12/6/2026
+Kwan, Jurn	20836	Adult Full	4.72050	12/24/2027	Houston Go Club	TX	0.53072	12/6/2026
 Kwan, Melissa	22183	Adult Full	-7.04664	10/25/2023		NY	0.71292	11/12/2022
 Kwan, Weyman	8916	Adult Full	-15.88000	6/29/2001	San Francisco Go Club	CA	0.63000	9/1/2000
 Kwei, John	7957	Tournament Pass	-1.50342	1/28/1997		CA	0.91340	1/7/2012
@@ -7648,7 +7648,7 @@ Laflin, Tom	20453	Adult Full	-4.13827	10/3/2016	Seattle AGA Chapter	WA	0.73370	9
 LaFreniere, Jeremy	10499	Adult Full	-24.31000	4/15/2002		VA	2.18000	4/1/2001
 Lagunas Pinacho, Sergio	32755	Adult Full	-12.23014	8/8/2027	Silicon Valley Go Club	CA	0.68717	9/5/2026
 Lahey, Christopher	8812	Adult Full	-11.97050	4/7/2018		MA	0.45503	7/31/2016
-Lahiri, Subhaneil	32107	Adult Full	-21.05707	10/9/2027	Silicon Valley Go Club	CA	0.62018	11/22/2026
+Lahiri, Subhaneil	32107	Adult Full	-21.05713	10/9/2027	Silicon Valley Go Club	CA	0.62018	11/22/2026
 Lahut, Matt	13367	Tournament Pass	-8.87000	3/20/2005		NY	0.75000	2/1/2005
 Lai, Anthony	17249	Adult Full	-10.87000	2/27/2010	Bay Area Go Players Assoc.	CA	0.99000	4/1/2009
 Lai, Austin	13580	Tournament Pass	-37.71000	5/17/2005			1.71000	5/1/2005
@@ -7738,9 +7738,9 @@ Lanningham, Damian	21097	Adult Full	-12.54533	3/8/2015		NY	0.38441	8/10/2014
 Lanouette, Timothy	15682	Adult Full	-5.33000	7/22/2008		NH	0.59000	8/1/2007
 Lanphear III, Lester	439	Adult Full	-2.91473	1/30/2027	San Diego Go Club	CA	0.22515	9/6/2026
 Lanzetta, Karen	13103	Adult Full - Lifetime	-1.11745	9/1/2064		NH	0.53244	4/9/2017
-Lao, Ethan	32828	Youth	-28.85991	9/9/2027		NY	1.65822	12/5/2026
+Lao, Ethan	32828	Youth	-28.86057	9/9/2027		NY	1.65804	12/5/2026
 Lao, Jason Dwight	31388	Adult Full	-19.26472	11/27/2025		CA	2.06532	11/30/2024
-Lao, Sebastian	32797	Youth	-26.63995	8/27/2027		NY	0.91422	12/5/2026
+Lao, Sebastian	32797	Youth	-26.64002	8/27/2027		NY	0.91426	12/5/2026
 Lapham, William	5186	Adult Full	-3.00000	4/28/1993	Portland Go Club	OR	0.00000	11/15/1992
 Lapidus, Carrie	10828	Adult Full	-6.86341	9/8/2018	Fox Valley Go Club	IL	0.46689	9/9/2017
 Lapidus, Saul	10587	Adult Full	2.55376	4/7/2012	Empty Sky Go Club	IL	0.33352	2/25/2012
@@ -7854,7 +7854,7 @@ Lee, Bochun	25654	Youth	-8.55931	11/20/2022		CA	0.72748	11/27/2021
 Lee, Bongha	22114	Adult Full	-7.97441	9/27/2017		NY	0.72609	9/26/2015
 Lee, Brian	18255	Adult Full	3.39812	3/2/2022	Massachusetts Go Association	MA	0.41774	12/2/2017
 Lee, Brian	18383	Adult Full	-11.34279	11/15/2011		CA	0.72459	9/18/2010
-Lee, Brian	31855	Adult Full	1.65695	6/3/2027	Houston Go Club	TX	0.22387	12/6/2026
+Lee, Brian	31855	Adult Full	1.65694	6/3/2027	Houston Go Club	TX	0.22387	12/6/2026
 Lee, Byeong Ha	6442	Adult Full	2.90000	5/28/1994		CO	0.57000	9/1/1993
 Lee, Byung	24137	Tournament Pass		10/2/2018		NM		
 Lee, Calvin	14584	Adult Full	6.37000	6/15/2012	Princeton Go Club	CA	0.30000	10/1/2009
@@ -7898,7 +7898,7 @@ Lee, Edward	24935	Youth	-15.31160	2/8/2024	New York Go Association	NY	0.63837	2/
 Lee, Elton	6910	Adult Full	5.11000	8/29/2004		CA	0.53000	6/1/2003
 Lee, Eric	3571	Adult Full	5.42000	5/28/1990	Dallas Go Club	TX	0.48000	9/1/1993
 Lee, Eric	11352	Adult Full	6.36315	5/25/2027	Feng Yun Go School	NJ	0.19243	8/3/2026
-Lee, Eric	14250	Adult Full	4.04380	2/1/2027		AZ	0.53057	11/28/2026
+Lee, Eric	14250	Adult Full	4.04382	2/1/2027		AZ	0.53057	11/28/2026
 Lee, Eugene	18405	Youth	-11.34545	10/4/2012	Austin Go Club	TX	1.00179	10/30/2010
 Lee, Eui Yun	7255	Adult Full	3.88000	5/28/1995		PA	0.67000	6/1/1994
 Lee, Euihyun	32255	Adult Full	-26.13415	12/22/2026		MA	1.56511	1/31/2026
@@ -8112,7 +8112,7 @@ Lee, Young	11416	Adult Full	-11.41000	11/24/2003		NJ	0.49000	6/1/2003
 Lee, Young Youn	4240	Adult Full	3.90000	9/30/2005		NY	0.00000	11/15/1992
 Lee, Young-joo	19933	Tournament Pass	4.82556	5/25/2012		CA	0.59664	4/28/2012
 Lee, Yun	20743	Tournament Pass	-1.91823	8/3/2013		TX	0.70288	6/29/2013
-Lee, Yunyen	18111	Adult Full - Lifetime	-1.86766	11/14/2065	Bay Area Go Players Assoc.	CA	0.38622	11/22/2026
+Lee, Yunyen	18111	Adult Full - Lifetime	-1.86764	11/14/2065	Bay Area Go Players Assoc.	CA	0.38622	11/22/2026
 Lee, Zac	32491	Youth	-23.03388	4/16/2027		VA	1.74795	4/18/2026
 Leeds, Adam	10882	Tournament Pass	2.69000	12/16/2003		IL	0.49000	1/1/2004
 Leekeumjin, John	32359	Youth	-7.38082	2/12/2027			1.24525	2/1/2026
@@ -8161,8 +8161,8 @@ Lengyel, John	19412	Adult Full	-1.33964	7/9/2018	Bay Area Go Players Assoc.	CA	0
 Lennon, Elyse	30229	Tournament Pass	-11.50317	6/8/2023		WI	0.49999	5/27/2023
 Lentczner, Mark	6378	Adult Full	-9.22000	5/16/2010	SiliValley Go Club	CA	0.43000	9/1/2009
 Lenzen, Matt	30345	Adult Full	-7.81150	7/9/2025	College Station Go Club	TX	0.79887	8/19/2023
-Leo, Jason	31546	Youth	-11.79842	2/4/2027	New York Go Association	NY	0.61141	12/5/2026
-Leo, John	32979	Adult Full	-21.19513	12/1/2027	Seattle AGA Chapter	WA	2.25066	12/6/2026
+Leo, Jason	31546	Youth	-11.79848	2/4/2027	New York Go Association	NY	0.61141	12/5/2026
+Leo, John	32979	Adult Full	-21.19684	12/1/2027	Seattle AGA Chapter	WA	2.25019	12/6/2026
 Leon, Christopher	22088	Adult Full	-15.73390	9/27/2016		MA	0.57936	7/31/2016
 Leon, Mackenzie	21545	Adult Full	-17.24598	12/7/2015	Seattle AGA Chapter	ID	1.55254	12/7/2014
 Leonard, Jim	7193	Adult Full	-14.99000	12/28/1993		OH	0.56000	9/1/1993
@@ -8170,7 +8170,7 @@ Leonard, Matthew	16237	Tournament Pass	-25.81000	1/24/2008			0.79000	2/1/2008
 Leonard, Peregrine	23220	Adult Full	-5.87891	10/11/2026	Seattle AGA Chapter	WA	0.78038	4/19/2026
 Leonardo, Gino	21071	Adult Full	2.15291	3/19/2018		NY	0.36437	11/18/2017
 Leonas, Andrew	11594	Adult Full	-14.98000	1/30/2004		MA	1.12000	2/1/2003
-Leone, Stephen	23306	Adult Full	-2.78340	5/28/2027	Providence Go Club	RI	0.30900	12/5/2026
+Leone, Stephen	23306	Adult Full	-2.78131	5/28/2027	Providence Go Club	RI	0.30870	12/5/2026
 Leong, Daniel	15137	Adult Full	-16.31000	1/24/2008		HI	1.21000	6/1/2007
 Leong, Isabella	23023	Youth	-9.08565	3/23/2022		CA	0.57923	10/26/2019
 Leong, Matthew	23494	Adult Full	-8.29388	8/31/2018	St. Louis Go Club	WA	0.70115	9/9/2017
@@ -8238,20 +8238,20 @@ Lewis, Parker	14830	Tournament Pass	-32.68000	11/1/2006			3.00000	11/1/2006
 Lewis, Philip	17710	Adult Full	-8.53000	8/16/2010		SC	0.57000	9/1/2009
 Lewis, Phillipe	12075	Adult Full	-2.91000	8/24/2004	Dallas Go Club	TX	0.43000	9/1/2003
 Lewis, Sam	14081	Tournament Pass	-15.59000	12/29/2005			0.93000	12/1/2005
-Lewis, V	25471	Adult Full	4.92621	1/19/2027	Massachusetts Go Association	MA	0.51844	12/5/2026
+Lewis, V	25471	Adult Full	4.93079	1/19/2027	Massachusetts Go Association	MA	0.51333	12/5/2026
 Lewis, Wallace	25267	Adult Full		7/28/2021	Berkeley Go Club	CA		
 Lewis, Warren	12340	Adult Full	-17.64222	1/2/2012		NC	0.57851	3/28/2010
 Ley, Diego	20674	Adult Full	-10.12157	6/28/2014		TX	0.75343	6/29/2013
 Ley, Esteban	20650	Adult Full	-3.67586	7/11/2026	Dallas Go Club	CA	0.29293	2/14/2026
 Lezenby, Noah	17968	Tournament Pass	-26.38191	2/26/2010			0.90516	2/20/2010
 LeZotte, Nathan	16669	Adult Full	-15.07962	6/19/2013	Santa Monica Go Club	CA	0.69340	6/16/2012
-Li, Aiden	31717	Youth	-20.22428	4/19/2027	California Go Association	CA	0.55263	11/28/2026
+Li, Aiden	31717	Youth	-20.22425	4/19/2027	California Go Association	CA	0.55263	11/28/2026
 Li, Alan	30725	Youth	-11.28798	2/5/2027		CA	1.02088	9/5/2026
 Li, Albert	12251	Adult Full	-9.06000	7/18/2010	Feng Yun Go School	NJ	0.63000	8/1/2009
 Li, Alex	20804	Adult Full	-4.59898	9/23/2015		CA	0.77436	1/18/2014
 Li, Alvin	15914	Adult Full	-4.25000	11/1/2008		PA	0.86000	10/1/2008
 Li, Amanda	24968	Youth	-27.32626	4/15/2025	San Diego Go Club	CA	1.34183	11/9/2024
-Li, Andi	30437	Adult Full	-7.32371	11/3/2027	Gotham Go Group	NY	0.29815	11/14/2026
+Li, Andi	30437	Adult Full	-7.32508	11/3/2027	Gotham Go Group	NY	0.29823	11/14/2026
 Li, Andrew	9298	Tournament Pass	-6.73000	11/17/1998		TX	0.59000	12/15/1998
 Li, Andrew	26138	Adult Full	1.04386	7/9/2027	San Francisco Go Club	CA	0.43204	8/3/2026
 Li, Andy	25432	Youth		2/14/2025	Mason Go Club	OH		
@@ -8278,7 +8278,7 @@ Li, Chisheng	16198	Adult Full	-32.62000	1/19/2009		MI	3.06000	2/1/2008
 Li, Chloe	24274	Youth	-20.26515	12/19/2022	San Diego Go Club	CA	0.97139	11/30/2019
 Li, Christopher	20606	Youth	-28.45855	5/12/2014	Syracuse Go Club	NY	1.22958	4/20/2013
 Li, Clarence	23491	Youth	-14.02466	8/30/2018	Seattle AGA Chapter	WA	1.39502	10/1/2017
-Li, Colin Si Miao	32825	Youth	-16.22654	9/8/2027		NY	0.71497	12/5/2026
+Li, Colin Si Miao	32825	Youth	-16.22655	9/8/2027		NY	0.71497	12/5/2026
 Li, Cong	20729	Tournament Pass	9.35179	7/23/2013			0.57475	8/4/2013
 Li, Conner	21346	Adult Full	9.48144	8/24/2014			0.48221	8/10/2014
 Li, Curtis	14142	Adult Full	-21.34000	3/28/2008	Feng Yun Go School	NJ	0.48000	7/1/2007
@@ -8329,7 +8329,7 @@ Li, Jaron	11551	Adult Full	-3.16000	1/28/2008	Feng Yun Go School	NJ	0.70000	1/1/
 Li, Jason	16093	Adult Full	2.10000	12/23/2008	Feng Yun Go School	NJ	0.64000	4/1/2009
 Li, Jason	25214	Youth	-2.62805	4/12/2024	Austin Go Club	TX	0.63159	4/22/2023
 Li, Jason	31835	Youth	-20.79157	5/29/2027	Centre County Go	PA	0.88730	9/12/2026
-Li, Jason Siyi	25286	Youth	2.47919	7/31/2037	Feng Yun Go School	NJ	0.20594	11/14/2026
+Li, Jason Siyi	25286	Youth	2.47918	7/31/2037	Feng Yun Go School	NJ	0.20594	11/14/2026
 Li, Jayden	31836	Youth	-17.87965	5/29/2027	Centre County Go	PA	0.67539	9/12/2026
 Li, Jeff	11165	Adult Full	-7.90000	6/26/2004		MD	0.77000	8/1/2002
 Li, Jenny	23814	Youth	3.49616	12/1/2026		MA	0.28853	5/23/2026
@@ -8379,10 +8379,10 @@ Li, Lucy	21200	Youth	-9.06766	5/12/2015		IL	0.55716	3/5/2016
 Li, LU-TZU	22921	Adult Full	-15.82116	9/29/2017	Empty Sky Go Club	NY	1.20272	10/8/2016
 Li, Lyric	26260	Adult Full	1.05766	7/5/2027	Massachusetts Go Association	MA	0.34412	12/5/2026
 Li, Maria	25428	Youth	-5.50730	2/14/2038	Tech Time Go Club	CA	0.70269	4/20/2025
-Li, Matthew	31930	Youth	-13.33293	9/26/2027		TX	1.15677	12/6/2026
+Li, Matthew	31930	Youth	-13.33276	9/26/2027		TX	1.15679	12/6/2026
 Li, Max	21715	Youth	-12.44409	3/9/2016		PA	0.82874	2/28/2015
 Li, Meng	32250	Adult Full		12/10/2026		CA		
-Li, Mike Yunxuan	15726	Adult Full	6.48992	8/15/2031		CA	0.54956	11/7/2026
+Li, Mike Yunxuan	15726	Adult Full	6.48993	8/15/2031		CA	0.54955	11/7/2026
 Li, Min Yong	12360	Tournament Pass	3.64000	1/30/2010		CA	0.43000	2/1/2010
 Li, Ming	20000	Adult Full	5.51087	8/8/2024	Massachusetts Go Association	MA	0.59734	9/3/2022
 Li, Ming Yuan	5961	Adult Full	3.73000	5/28/1994	Houston Go Club	TX	0.90000	1/1/1998
@@ -8412,7 +8412,7 @@ Li, Shi	17284	Adult Full	1.52861	2/28/2012		NJ	0.46398	2/26/2011
 Li, Shixiong	24763	Complimentary	5.49889	1/1/2023			0.53299	7/14/2019
 Li, Shuyu	32687	Youth		7/3/2027		WA		
 Li, Si Roger	17574	Youth	-23.66000	6/24/2010	Evanston Go Club	IL	0.93000	7/1/2009
-Li, Sigrid	31729	Youth	-17.43018	4/22/2027	New York Go Association	NY	1.01297	12/5/2026
+Li, Sigrid	31729	Youth	-17.43022	4/22/2027	New York Go Association	NY	1.01298	12/5/2026
 Li, Sihao	16907	Adult Full	3.32000	10/14/2009		VA	0.44000	8/1/2009
 Li, Siqi	21839	Youth	-8.27289	8/6/2019	Syracuse Go Club	NY	0.42602	7/14/2019
 Li, Siyuan	20520	Adult Full	7.95333	4/3/2015		VA	0.48363	4/26/2014
@@ -8548,7 +8548,7 @@ Liang, Wenhua	23914	Youth	-7.12754	12/27/2022	San Diego Go Club	CA	1.41462	2/16/
 Liang, Xing Ming	16299	Adult Full	2.97000	2/15/2009		MD	0.63000	3/1/2008
 Liang, Yuehang	12821	Adult Full	-18.30000	7/26/2005		CA	0.96000	8/1/2004
 Liang, Zeyu	30612	Adult Full	6.29742	1/6/2027		CA	0.37143	7/25/2026
-Liang, Zixuan	30454	Youth	2.43348	10/4/2027	Katy Go Club	TX	0.39950	12/6/2026
+Liang, Zixuan	30454	Youth	2.43349	10/4/2027	Katy Go Club	TX	0.39950	12/6/2026
 Liao, Andrew	18209	Tournament Pass	-8.26272	11/15/2010		CA	0.61628	9/18/2010
 Liao, Austen	16715	Youth	3.26167	2/11/2020	Bay Area Go Players Assoc.	CA	0.38420	2/10/2019
 Liao, Cathy	23713	Youth	-3.21036	7/30/2023	New York Go Association	NY	0.76103	8/1/2022
@@ -8616,7 +8616,7 @@ Lim, Sejoon	22323	Adult Full	6.26735	4/20/2024		MA	0.64809	2/14/2016
 Lim, Se-Joon	10857	Adult Full	6.64000	11/3/2006		NY	0.43000	2/1/2006
 Lim, Seojin	32489	Youth	-9.23143	4/16/2027		TX	0.55142	4/25/2026
 Lim, Seung Dal	12947	Tournament Pass	4.49153	9/29/2005		CA	0.53317	10/27/2013
-Lim, Thomas	32933	Adult Full	-24.61068	10/30/2027		NY	0.98231	11/14/2026
+Lim, Thomas	32933	Adult Full	-24.61064	10/30/2027		NY	0.98230	11/14/2026
 Lim, Won Soon	7103	Adult Full	4.52000	11/28/1996		WA	0.42000	12/1/1995
 Lim, Young Hak	7603	Adult Full	4.63000	8/28/1996	Seattle AGA Chapter		0.65000	9/1/1995
 Lim, Yuan Kevin	18071	Adult Full	-3.95614	3/10/2011	Ann Arbor Go Club	MI	0.68936	3/14/2010
@@ -8718,7 +8718,7 @@ Lin, Mu	24422	Adult Full	-2.79206	1/19/2021		CA	0.73494	1/19/2019
 Lin, Olivia	25707	Youth	-1.51668	10/10/2027	Twin Cities Go Club	MN	0.58323	10/10/2026
 Lin, Patrick	14771	Youth	-9.15000	1/14/2009	Feng Yun Go School	NJ	0.49000	10/1/2008
 Lin, Peter	22884	Adult Full	-10.54425	9/5/2017	Seattle AGA Chapter	WA	0.80006	10/2/2016
-Lin, Peter	30480	Adult Full	-9.98391	1/4/2028		NJ	0.25765	11/14/2026
+Lin, Peter	30480	Adult Full	-9.98393	1/4/2028		NJ	0.25765	11/14/2026
 Lin, Poyu	31716	Complimentary	7.67085	10/19/2025			0.48044	7/13/2025
 Lin, Ray Ho	6548	Tournament Pass	5.78000	5/28/1993			0.53000	9/1/1993
 Lin, Richard	13885	Adult Full	2.22000	9/18/2006		MA	0.55000	2/1/2006
@@ -8753,7 +8753,7 @@ lin, yanxi	32574	Youth		5/6/2027		NY
 Lin, Yen-Chun	16601	Adult Full	-1.50000	5/10/2009	Seattle AGA Chapter	WA	0.34000	2/1/2009
 Lin, Yuang	23029	Adult Full	7.94779	12/25/2017		MD	0.65102	2/11/2017
 Lin, Yu-Chen	32973	Youth		11/27/2027		AZ		
-Lin, Yu-Ching	32974	Youth	-13.30042	11/27/2027		AZ	0.78292	11/28/2026
+Lin, Yu-Ching	32974	Youth	-13.30035	11/27/2027		AZ	0.78291	11/28/2026
 Lin, Yuru	22427	Youth	-8.17137	3/11/2017	Feng Yun Go School	NJ	0.79213	3/19/2016
 Lin, Yuzhang	18730	Adult Full	2.92993	3/29/2013	Stony Brook University Go Club	NY	0.39371	2/25/2012
 Lin, Zequn	31826	Adult Full	2.15280	5/23/2026		WI	0.60121	5/24/2025
@@ -8787,7 +8787,7 @@ Ling, Yi	31522	Complimentary	-9.74764	8/4/2025			0.51872	7/13/2025
 Linger, Tyson	19860	Tournament Pass	-5.21331	4/24/2012		FL	0.77426	4/10/2012
 Lingle, Lucas	31867	Adult Full	-5.71096	6/7/2026	Santa Monica Go Club	CA	0.70340	8/2/2025
 Link, Aubyn	14503	Adult Full	-38.21000	5/12/2008	Houston Go Club	TX	3.43000	5/1/2007
-Link, Barry	32980	Tournament Pass	-10.27327	1/1/2027		TX	1.10994	12/6/2026
+Link, Barry	32980	Tournament Pass	-10.27323	1/1/2027		TX	1.10995	12/6/2026
 Link, Luke	18489	Tournament Pass	1.22559	11/3/2012		CO	0.68711	12/3/2014
 Link, Schuyler	14504	Adult Full	-36.97000	5/12/2008	Houston Go Club	TX	0.51000	5/1/2008
 Linkey, Ryan	8577	Adult Full	-12.91000	5/31/1998		OH	1.26000	6/1/1999
@@ -8820,7 +8820,7 @@ Liu, Allen	30920	Complimentary	4.75409	4/17/2025		BC	0.63867	7/23/2024
 Liu, Amy	19307	Adult Full	-19.48976	9/13/2012		IL	0.80438	9/3/2011
 Liu, Anatol	32187	Adult Full	-1.88970	11/6/2026		NY	0.65423	4/11/2026
 Liu, Andrew	20637	Adult Full	-4.57862	6/3/2014		MD	0.98059	5/25/2013
-Liu, Andrew	26147	Youth	1.10644	4/30/2027	National Go Center	VA	0.72542	12/12/2026
+Liu, Andrew	26147	Youth	1.10764	4/30/2027	National Go Center	VA	0.72567	12/12/2026
 Liu, Andy	8278	Adult Full	-7.22000	11/28/1997		WA	0.61000	12/1/1996
 Liu, Andy	22347	Youth	-17.16340	2/12/2032	Feng Yun Go School	NJ	0.73081	3/19/2016
 Liu, Andy	24224	Youth	1.40730	11/2/2020	New York Go Association	NY	0.55703	8/31/2019
@@ -8831,7 +8831,7 @@ Liu, Bellamy	6925	Adult Full	3.04000	9/28/1996		CA	0.60000	9/1/1996
 Liu, Bing	15355	Tournament Pass	4.38978	4/18/2010		NC	0.46004	3/28/2010
 Liu, Bing	26402	Tournament Pass	4.23005	2/23/2023			0.65575	2/18/2023
 Liu, Bing	30739	Tournament Pass		3/11/2024		TX		
-Liu, Bing	32346	Adult Full	3.33336	2/7/2027		TX	0.48236	11/7/2026
+Liu, Bing	32346	Adult Full	3.33339	2/7/2027		TX	0.48236	11/7/2026
 Liu, Bob	19727	Youth	-13.88729	2/14/2029		OR	0.50190	8/4/2013
 Liu, Boen	25261	Youth		7/27/2021	Seattle AGA Chapter	WA		
 Liu, Borui	20465	Adult Full	-1.42008	3/6/2014		NJ	0.87127	3/2/2013
@@ -8891,7 +8891,7 @@ Liu, Jasper	23519	Adult Full	7.09890	8/8/2027	San Diego Go Club	CA	0.19739	9/19/
 Liu, Jen-Tien	4103	Adult Full	-4.74000	3/28/1993	Arizona Go Club	AZ	0.44000	9/1/1993
 Liu, Jiajing	32532	Youth		4/27/2027		MA		
 Liu, Jian	16316	Adult Full	1.71949	5/10/2015		VA	0.49428	4/26/2014
-Liu, Jian	32983	Adult Full	-15.23542	12/7/2027		NC	1.59777	12/12/2026
+Liu, Jian	32983	Adult Full	-15.23517	12/7/2027		NC	1.59769	12/12/2026
 Liu, Jianbo	14834	Adult Full	3.97000	10/29/2008		MD	0.37000	12/1/2009
 Liu, Jiangning	8313	Adult Full	5.77000	5/31/2001		KS	0.35000	9/1/2000
 Liu, Jianhua	23047	Tournament Pass	-15.65920	12/31/2016			0.56216	10/21/2017
@@ -9021,7 +9021,7 @@ Liu, Yu-Chin	11821	Adult Full	-1.99000	8/30/2004			0.60000	6/1/2003
 Liu, Yuhan	31483	Adult Full	3.00610	1/12/2026		RI	0.61624	1/25/2025
 Liu, yuhan	32628	Complimentary		12/20/2026		SN		
 Liu, Yuhang	23171	Tournament Pass	-1.85381	3/5/2018	Penn Go Society	PA	0.60668	4/28/2018
-Liu, Yuhang	31962	Adult Full	4.07621	8/2/2027	Massachusetts Go Association	MA	0.26913	12/5/2026
+Liu, Yuhang	31962	Adult Full	4.07635	8/2/2027	Massachusetts Go Association	MA	0.26914	12/5/2026
 Liu, Yuhe	25756	Youth	-3.43081	2/28/2024	San Francisco Go Club	CA	0.59095	2/25/2023
 Liu, Yujie	25843	Adult Full	4.05372	5/1/2023		NY	0.51094	8/1/2022
 Liu, Yuke	23089	Youth	1.69053	1/17/2018	San Diego Go Club	CA	0.67321	1/14/2017
@@ -9045,7 +9045,7 @@ Lloyd, Jared	17016	Adult Full	-34.17000	12/11/2009		FL	2.65000	1/1/2009
 Lloyd, Steven	15106	Adult Full	-14.90743	11/3/2019	Empty Sky Go Club	NY	0.94760	10/12/2019
 Lo, Alain	9955	Adult Full	-1.38000	5/7/2002		CA	0.46000	9/1/2000
 Lo, Alexander	25302	Youth	-1.92966	11/27/2026	San Francisco Go Club	CA	0.23673	1/11/2025
-Lo, Benjamin	25303	Youth	-4.68163	11/27/2027	San Francisco Go Club	CA	0.45473	11/28/2026
+Lo, Benjamin	25303	Youth	-4.68164	11/27/2027	San Francisco Go Club	CA	0.45473	11/28/2026
 Lo, Charles	11767	Tournament Pass	4.97000	8/31/2006		CA	0.58000	8/1/2006
 Lo, Chi-Chang	7342	Adult Full	-6.93000	7/28/1995		FL	0.44000	9/1/1994
 Lo, Edison	16864	Adult Full	-18.26000	9/30/2009		CA	0.86000	10/1/2008
@@ -9099,7 +9099,7 @@ Loop, Nathan	22508	Adult Full	-10.73262	4/1/2017		VA	0.70936	4/9/2016
 Lopata, Thomas	15449	Adult Full	-4.46231	3/28/2023	San Francisco Go Club	CA	0.56690	3/18/2023
 Lopes, Matthew	15839	Adult Full	-16.52000	10/4/2008	Penn Go Society	RI	0.90000	12/1/2007
 Lopes, Robert	16475	Adult Full	-15.52000	3/29/2010		PA	0.70000	5/1/2009
-Lopez, Adam	24464	Adult Full	-8.18029	10/29/2027	Dallas Go Club	TX	0.65552	11/7/2026
+Lopez, Adam	24464	Adult Full	-8.18030	10/29/2027	Dallas Go Club	TX	0.65552	11/7/2026
 Lopez, Alex	18850	Adult Full	-8.86749	6/5/2012		WA	0.75181	3/4/2012
 Lopez, Bruci	14984	Adult Full	-5.50000	12/29/2007		FL	0.72000	4/1/2007
 Lopez, Frank	6864	Adult Full	-17.87000	6/28/2003	Austin Go Club	TX	1.65000	7/1/2002
@@ -9120,7 +9120,7 @@ Loria, Gavriel	17034	Adult Full	-7.86116	9/25/2020	Gotham Go Group	NY	0.61807	11
 Lorrain, Francois	21636	Adult Full	-1.58000	2/7/2027		QC	0.42000	8/1/2001
 Losapio, Jeffrey	23905	Adult Full - Lifetime	1.69638	9/1/2064	Gotham Go Group	NJ	0.36422	5/7/2023
 Lott, Joseph	22982	Adult Full	-6.19024	11/6/2017		WA	0.84371	12/4/2016
-Lou, James	20899	Adult Full	3.97853	4/27/2027	San Francisco Go Club	CA	0.11356	11/28/2026
+Lou, James	20899	Adult Full	3.97852	4/27/2027	San Francisco Go Club	CA	0.11356	11/28/2026
 Lou, Jingbo	17646	Tournament Pass	-6.94720	11/15/2010	Orange County Go Club	CA	0.64852	9/18/2010
 Lou, Zhixiang	23503	Youth	5.38015	9/6/2027	Seattle AGA Chapter	WA	0.35556	1/5/2020
 Louchez, Eric	17434	Adult Full	-15.94000	4/13/2010		WA	0.82000	11/1/2009
@@ -9438,7 +9438,7 @@ Maharaj, Atri	21717	Adult Full	-20.95280	4/2/2020		NY	0.67442	3/30/2019
 Maher, Zack	13524	Adult Full	-19.26486	4/14/2012		NY	0.75834	4/16/2011
 Mahoney, Dennis	11974	Adult Full	-7.63674	6/23/2026	Danger Monkey Go Club	CO	0.31106	10/22/2022
 Mai, Barry	14782	Adult Full	-21.02000	10/14/2007	Evanston Go Club	IL	0.96000	10/1/2006
-Mai, Cat	22937	Adult Full	-2.76341	3/24/2027	Massachusetts Go Association	NY	0.68746	11/14/2026
+Mai, Cat	22937	Adult Full	-2.76345	3/24/2027	Massachusetts Go Association	NY	0.68747	11/14/2026
 Maia, Joe	3856	Adult Full	-2.97070	2/20/2027	GWRM Baltimore Go Club	MD	0.33214	5/25/2019
 Maier, Billy	16731	Adult Full	-2.41998	12/30/2026	Albuquerque Go	NM	0.31528	10/24/2026
 Maier, Henry	17259	Tournament Pass	-18.02000	3/17/2009	Portland Go Club		1.90000	3/1/2009
@@ -9456,7 +9456,7 @@ Making, Motoyoshi	23457	Complimentary	4.24600	1/1/2023			0.52636	8/6/2017
 Makino, Isako	7375	Tournament Pass	-4.27000	8/17/1999			1.70000	9/1/1999
 Makino, Motoyoshi	23996	Complimentary	4.38558	1/1/2023			0.49401	7/22/2018
 Makino, Tomoki	15720	Tournament Pass	-25.86000	8/13/2007			0.66000	9/1/2007
-Makoviichuk, Viktor	24042	Adult Full	-7.18600	8/26/2027		CA	0.29904	11/28/2026
+Makoviichuk, Viktor	24042	Adult Full	-7.18601	8/26/2027		CA	0.29904	11/28/2026
 Malay, Allison	17586	Adult Full	-23.84000	6/24/2010		FL	0.99000	7/1/2009
 Malcolm, Richard	18688	Adult Full - Lifetime	5.75526	9/1/2064	Upstate SC Go Club	SC	0.52165	6/13/2026
 Maldonado, Christopher	21007	Adult Full	-14.96926	4/22/2018	Austin Go Club	TX	0.88086	4/22/2017
@@ -9508,14 +9508,14 @@ Manning, Christopher	16711	Adult Full	-6.15978	8/13/2013	Bay Area Go Players Ass
 Manning, David	11077	Tournament Pass	-27.95000	6/24/2002			1.09000	5/1/2002
 Manning, Jane	17046	Adult Full	-10.51241	7/13/2011	Bay Area Go Players Assoc.	CA	1.48880	7/10/2010
 Manning, Joel	17655	Youth	-19.18846	8/22/2011	Bay Area Go Players Assoc.	CA	0.75033	8/14/2010
-Manning, Steven	9085	Adult Full	-13.48315	12/11/2027	Triangle Go Group	NC	0.73561	12/12/2026
+Manning, Steven	9085	Adult Full	-13.48312	12/11/2027	Triangle Go Group	NC	0.73561	12/12/2026
 Manning, Toby	13809	Tournament Pass	3.22000	8/20/2005			0.53000	9/1/2005
 Mannix, Jake	10524	Adult Full	-11.40000	5/4/2002	Seattle AGA Chapter	WA	0.69000	6/1/2001
 Mansell, Lucas	6738	Adult Full	-3.47505	9/26/2014	Gotham Go Group	NY	0.71958	10/12/2013
 Mansen, Derek	30737	Adult Full	-5.02971	2/11/2027	Syracuse Go Club	NY	0.36228	4/11/2026
 Mansripattanakal, Scott	20895	Adult Full	-24.94016	11/2/2014		CA	1.01625	10/27/2013
 Manthei, Gregory	6209	Adult Full	-16.04000	11/28/1997		TX	0.37000	6/1/1996
-Mantica, Heather	32835	Adult Full	-20.37485	9/13/2027		NC	0.82391	12/12/2026
+Mantica, Heather	32835	Adult Full	-20.37478	9/13/2027		NC	0.82390	12/12/2026
 Mantle, Ben	30049	Complimentary	5.80346	9/24/2027		ON	0.33543	7/14/2024
 Mantsch, Kai	30772	Adult Full	-12.22394	2/23/2025		OR	0.63774	7/23/2024
 Mantz, Melissa	30587	Adult Full	-14.05993	10/5/2027	St. Louis Go Club	MO	0.67707	3/2/2024
@@ -9529,7 +9529,7 @@ Mao, Eric	25188	Youth		7/13/2022		NC
 Mao, Ethan	25189	Youth		7/13/2022		NC		
 Mao, Guoping	6647	Adult Full	3.29000	11/28/1996		NY	0.63000	12/1/1995
 Mao, Jerry	17537	Tournament Pass	7.16091	6/8/2009			0.68705	10/1/2011
-Mao, Ryan	32969	Youth	1.58414	11/20/2027		CT	0.82725	12/5/2026
+Mao, Ryan	32969	Youth	1.58416	11/20/2027		CT	0.82725	12/5/2026
 Mao, Wei	13748	Adult Full	2.72000	7/19/2008	Santa Monica Go Club	MD	0.45000	10/1/2007
 Mao, Yu-Feng	10496	Adult Full	-14.23000	4/15/2002		VA	0.78000	4/1/2001
 Mao, Yunfei	17489	Tournament Pass	2.49000	5/5/2009			0.96000	5/1/2009
@@ -9563,14 +9563,14 @@ Marinic, Jamie	24698	Adult Full	-2.56053	6/28/2021		ON	0.51404	7/14/2019
 Marino, Joseph	23828	Adult Full	-12.62257	3/3/2027		PA	0.74811	3/19/2022
 Marinov, Darko	7744	Adult Full	1.19000	7/28/1996			0.55000	9/1/1995
 Marker, Stuart	24967	Adult Full	-4.78272	12/4/2027		NJ	0.69695	3/26/2022
-Markland, Bobbie	23646	Tournament Pass	-31.22928	1/3/2027	Central Connecticut Go Club	CT	1.42568	12/5/2026
+Markland, Bobbie	23646	Tournament Pass	-31.22903	1/3/2027	Central Connecticut Go Club	CT	1.42573	12/5/2026
 Markowitz, Jonathan	12344	Adult Full	1.92000	4/11/2009		PA	0.49000	5/1/2005
 Marks, Matthew	22367	Adult Full	-16.38066	2/19/2017	Univ. of Maryland Go Club	MD	0.85593	4/9/2016
 Marlow, Simon	7558	Tournament Pass	-4.85000	2/28/1995			1.26000	6/1/1995
 Marmer, Daniel	31174	Adult Full	-19.78914	8/26/2025		OH	1.23556	9/7/2024
 Maron, Jason	7446	Adult Full	-6.49000	12/28/1995		CA	0.69000	6/1/1995
-Maroon, Monica	13846	Adult Full	-12.72097	9/18/2027	Providence Go Club	RI	0.63926	12/5/2026
-Márquez, Eva	32889	Complimentary	-14.59479	4/11/2027		JAL	1.09427	11/28/2026
+Maroon, Monica	13846	Adult Full	-12.72084	9/18/2027	Providence Go Club	RI	0.63925	12/5/2026
+Márquez, Eva	32889	Complimentary	-14.59475	4/11/2027		JAL	1.09428	11/28/2026
 Marquis, Adam	11968	Adult Full	-6.35000	1/25/2006	Western Mass. Go Club		0.58000	2/1/2005
 Marquis, Greg	12134	Adult Full	-16.91000	9/16/2004		CO	0.97000	5/1/2005
 Marrero, Zaida	14648	Adult Full	-26.01000	8/3/2007	Ames Go Club	PR	0.97000	8/1/2006
@@ -9719,7 +9719,7 @@ May, Jason	31443	Adult Full	-11.09961	1/5/2027	Danger Monkey Go Club	CO	1.18458	
 May, T.J.	12510	Adult Full	-23.26000	11/8/2007	Triangle Go Group	VA	3.86000	1/1/2007
 Mayer, Matt	5668	Adult Full	-4.89554	4/26/2015	Twin Cities Go Club	MN	0.52060	12/10/2016
 Mayers, Cory	12308	Adult Full	-15.63000	12/13/2004		CO	0.77000	4/1/2004
-Mayne, Trevor	32859	Adult Full	-18.05587	9/27/2027	Houston Go Club	TX	1.40894	11/7/2026
+Mayne, Trevor	32859	Adult Full	-18.05570	9/27/2027	Houston Go Club	TX	1.40900	11/7/2026
 Mayorga, Robin	30027	Adult Full	-12.15668	3/16/2024	Ann Arbor Go Club	MI	0.88900	2/3/2024
 Mayrand, Lars	22147	Adult Full	-9.81509	10/7/2016		CA	0.69082	10/3/2015
 Mays, Steven J.C.	3051	Adult Full	2.30000	9/30/2003		QC	0.23000	9/1/1993
@@ -9743,7 +9743,7 @@ McCafferty, Ronan	31616	Youth		3/2/2027	Bainbridge Island Go Club	WA
 McCain, James	11013	Adult Full	-25.49000	4/30/2007	Houston Go Club	TX	3.95000	6/1/2005
 McCall, Greg	9875	Adult Full - Lifetime	-11.28178	9/1/2064	Charlotte Go Club	NC	0.41115	9/30/2017
 McCandless, George	30758	Adult Full		2/20/2026		VA		
-McCann, H. Gilman	6041	Adult Full	-8.15957	10/26/2027	Vermont Go Club	VT	0.34220	11/21/2026
+McCann, H. Gilman	6041	Adult Full	-8.15961	10/26/2027	Vermont Go Club	VT	0.34220	11/21/2026
 McCants, Edward	10707	Adult Full	-8.87713	5/4/2026	Houston Go Club	TX	0.45428	7/13/2025
 McCarl, Jaeden	32883	Youth	-13.21632	10/9/2027		MN	1.14421	10/10/2026
 McCarthy, Lauren	12638	Tournament Pass	-29.89000	5/17/2004			1.03000	6/1/2004
@@ -9787,13 +9787,13 @@ McGill, Ira	13168	Adult Full	-38.23000	1/16/2006		CO	3.22000	2/1/2005
 McGillivary, Craig	21690	Adult Full	-2.78186	3/31/2022	Cincinnati Go Club	OH	0.32214	1/18/2020
 Mcglohan, Eric	5552	Tournament Pass	-17.10000	12/28/1979			0.00000	11/15/1992
 McGovern, Terry	3203	Adult Full	-10.25000	12/7/2002		TX	0.69000	5/1/2002
-McGowan, Andrew	20837	Adult Full	1.04319	2/15/2027	Crane's Nest Go Club	NY	0.14034	12/6/2026
+McGowan, Andrew	20837	Adult Full	1.04311	2/15/2027	Crane's Nest Go Club	NY	0.14034	12/6/2026
 McGranahan, Mark	23392	Tournament Pass	-15.11004	7/16/2017		CA	0.93916	7/8/2017
 McGrath, Arthur	6141	Adult Full	-5.28000	4/15/2000		NH	0.64000	6/1/1999
 Mcgregor, Matt	23679	Adult Full	-5.85720	1/7/2019	Central Connecticut Go Club	CT	0.79302	1/7/2018
 McGuigan, Robert	1215	Adult Full	2.40000	8/8/2027	Western Mass. Go Club	MA	0.00000	11/15/1992
 McHenry, Rory	26229	Adult Full	-5.44397	11/13/2024	Syracuse Go Club	NY	0.72282	11/9/2024
-McIlhargey, James	11434	Adult Full - Lifetime	-8.93110	9/1/2064	GWRM Baltimore Go Club	NY	0.27660	11/14/2026
+McIlhargey, James	11434	Adult Full - Lifetime	-8.93117	9/1/2064	GWRM Baltimore Go Club	NY	0.27660	11/14/2026
 McIlvride, Evan	26380	Adult Full	-7.07581	2/10/2025	Cleveland Go Club	OH	0.44399	2/3/2024
 McIntire, Ian	12885	Tournament Pass	-20.04000	8/11/2004			1.51000	8/1/2004
 McIntosh, Travis	22998	Adult Full	-6.71602	6/25/2024		CA	0.59871	2/4/2017
@@ -9857,7 +9857,7 @@ Meadows, Jared	25146	Adult Full	-10.79645	4/17/2026	Atlanta Go Club	GA	0.46765	2
 Means, Jacob	32342	Adult Full		2/5/2027	Idaho Go Club	AE		
 Means, Leonard	4761	Adult Full	-9.20000	7/28/1993	Portland Go Club	OR	0.00000	11/15/1992
 Meares, Wes	10655	Tournament Pass	-16.87000	7/17/2001		VA	1.31000	7/1/2001
-Mears, Sophia	25640	Youth	-9.89564	2/1/2027	Providence Go Club	RI	0.52161	12/5/2026
+Mears, Sophia	25640	Youth	-9.89562	2/1/2027	Providence Go Club	RI	0.52160	12/5/2026
 Mease, Brad	8687	Adult Full	-28.66000	8/31/1998		PA	1.45000	9/1/1997
 Measure, Ed	25406	Adult Full		1/29/2022		NM		
 Mechner, David	3053	Adult Full	7.06000	12/29/2002		NY	0.57000	1/1/2002
@@ -9884,7 +9884,7 @@ Mei, Jia Ying	13465	Adult Full	-15.08000	4/13/2007	Springs Go Club	NY	0.89000	7/
 Mei, Joseph	6057	Adult Full	-18.90000	5/28/1993		IL	0.00000	11/15/1992
 Mei, Kairui	31447	Youth		1/7/2026		CA		
 Mei, Lena	13464	Adult Full	-14.44000	4/13/2007		NY	0.89000	7/1/2005
-Mei, Lena	32880	Adult Full	-10.50544	10/7/2027		NY	0.77632	11/14/2026
+Mei, Lena	32880	Adult Full	-10.50560	10/7/2027		NY	0.77631	11/14/2026
 Mei, Michael	24300	Youth	-2.33840	2/22/2024		CA	0.31423	10/26/2019
 Mei, Tao	24742	Adult Full		7/20/2021		TX		
 Mei, Zheyuan	32337	Youth	1.02143	1/30/2027		TX	0.97173	2/14/2026
@@ -9919,7 +9919,7 @@ Mendoza, Andrew	21371	Adult Full	-5.39510	9/18/2015	Triangle Go Group	NC	0.69729
 Mendoza, Claudio	25932	Adult Full	-14.75691	5/7/2025	Kalamazoo Go Club	MI	0.40061	11/12/2022
 Mendoza, James	20906	Adult Full	-22.32871	11/3/2014	Seattle AGA Chapter	WA	0.91176	10/5/2014
 Mendoza, Jasper	22265	Adult Full	-12.08723	2/4/2019		AR	0.60713	2/17/2018
-Mendoza, Patricia	30578	Adult Full	-19.18784	11/5/2027	Gotham Go Group	NJ	0.35985	11/14/2026
+Mendoza, Patricia	30578	Adult Full	-19.18783	11/5/2027	Gotham Go Group	NJ	0.35985	11/14/2026
 Menegay, James	1985	Adult Full	3.50000	9/5/1998	Cleveland Go Club	OH	0.46000	9/1/1997
 Meng, Emil	25997	Adult Full	-7.62814	7/10/2023	Boulder Kids and Teens Go Club	CO	0.66829	8/1/2022
 Meng, Francis	6824	Tournament Pass	2.17000	12/28/1993			0.91000	3/1/2000
@@ -10022,7 +10022,7 @@ Milano, Patrick	31594	Adult Full	-17.42590	2/17/2026	Syracuse Go Club	NY	1.50990
 Miles, Adam	18758	Adult Full	-32.76807	4/17/2012	Salt Lake Go Club	UT	2.57384	4/15/2011
 Millar, Issac	15159	Youth	-18.20000	1/24/2008		HI	2.46000	6/1/2007
 Millburg, Jarek	30081	Adult Full	-2.56001	3/28/2026	St. Louis Go Club	MO	0.42749	5/24/2025
-Miller, Adam	10213	Adult Full - Lifetime	3.66798	9/1/2064		CA	0.25666	11/22/2026
+Miller, Adam	10213	Adult Full - Lifetime	3.66797	9/1/2064		CA	0.25666	11/22/2026
 Miller, Amanda	14594	Adult Full	-7.97296	6/29/2027	Providence Go Club	MA	0.28113	9/19/2026
 Miller, Andrea	11860	Adult Full	-29.59000	5/19/2004		MI	1.02000	6/1/2003
 Miller, Benjamin	11051	Adult Full	-11.91000	5/28/2003	Empty Sky Go Club	PA	0.87000	4/1/2003
@@ -10047,7 +10047,7 @@ Miller, Joshua	7332	Adult Full	1.58000	7/9/1998		CA	0.58000	9/1/1997
 Miller, Matt	3206	Adult Full	-16.35000	7/18/2006		OH	0.74000	1/1/2007
 Miller, Matt	20499	Adult Full	-10.50060	3/23/2014		CT	1.92936	3/2/2013
 Miller, Matthew	15023	Adult Full	-3.38000	12/4/2010		MA	0.65000	1/1/2009
-Miller, Michael	20954	Adult Full	-12.68093	11/1/2027	Syracuse Go Club	NY	0.32560	11/14/2026
+Miller, Michael	20954	Adult Full	-12.68095	11/1/2027	Syracuse Go Club	NY	0.32560	11/14/2026
 Miller, Michael Brian	26410	Adult Full		2/19/2024	Fresno Go Club	CA		
 Miller, Nathan	32770	Tournament Pass	-12.92291	9/14/2026		OH	0.73954	8/15/2026
 Miller, Paul	12465	Adult Full	-7.96000	5/4/2014		MI	0.54000	4/1/2009
@@ -10074,7 +10074,7 @@ Milojkovic, Dan	8216	Tournament Pass	-1.02000	9/8/1996			0.71000	12/1/1996
 Milojkovic, Dejan	8829	Adult Full	-1.40000	10/8/1998		IL	0.67000	1/1/1998
 mimiza, Benjamin	26030	Complimentary	-5.23317	1/1/2023			0.51830	8/1/2022
 Min, Colin	23880	Youth	-17.97011	3/29/2027		CA	0.93758	5/23/2026
-Min, Hongyu	32796	Adult Full	3.78259	8/26/2027	Berkeley Go Club	CA	0.59326	11/22/2026
+Min, Hongyu	32796	Adult Full	3.78263	8/26/2027	Berkeley Go Club	CA	0.59326	11/22/2026
 Min, Hong-yu	8723	Adult Full	5.98535	2/11/2020	Berkeley Go Club	CA	0.91318	2/10/2019
 Min, Kyung Suk	7859	Adult Full	2.79000	1/8/1999	Seattle AGA Chapter	WA	0.59000	1/1/1998
 Min, Seun Guy	17916	Tournament Pass	-6.84801	1/16/2010			0.66267	3/27/2010
@@ -10167,13 +10167,13 @@ Monfort, A. A.	6193	Adult Full	-16.56000	10/28/1993		IL	0.54000	9/1/1993
 Monhead, Lisa	15559	Adult Full	-26.36000	6/12/2008		FL	0.71000	12/1/2007
 Monin, Benoit	14770	Tournament Pass	-9.15000	10/12/2006		NJ	0.71000	11/1/2006
 Monks, Franklyn	531	Adult Full	-2.28000	3/9/2009	Charlotte Go Club	ON	0.28000	11/1/2007
-Monroe, Timothy	32731	Adult Full	-20.85081	7/27/2027		MA	0.85306	12/5/2026
+Monroe, Timothy	32731	Adult Full	-20.85075	7/27/2027		MA	0.85305	12/5/2026
 Monroy, Maria	17018	Adult Full	-20.71000	12/11/2009		FL	1.14000	1/1/2009
 Mont, Alexander	22263	Adult Full	-29.05012	12/11/2016	Kastle Go Club	CA	2.90826	12/12/2015
 Montague, Dakota	32403	Adult Full	1.36983	3/5/2027		PA	0.49519	3/14/2026
 Montalvo, Moises	30676	Adult Full		1/6/2025		NE		
 Montegut, Adam	13914	Adult Full	-4.63000	10/7/2008	Crane's Nest Go Club	LA	0.54000	6/1/2006
-Monteleone, Nathan	26395	Adult Full	-9.39016	4/24/2027		TX	0.49117	11/7/2026
+Monteleone, Nathan	26395	Adult Full	-9.39017	4/24/2027		TX	0.49117	11/7/2026
 Montemora, Mike	4276	Adult Full	-5.39000	2/24/2008		NY	0.45000	6/1/2007
 Monterosso, Lee	31910	Youth	-27.48685	6/30/2026	Seattle AGA Chapter	WA	2.24189	8/3/2025
 Monterosso, Warren	31909	Youth	-25.92885	6/30/2026	Seattle AGA Chapter	WA	1.37794	8/3/2025
@@ -10217,7 +10217,7 @@ Moore, Michael	11519	Adult Full	-21.61000	5/29/2004	Univ. of Maryland Go Club		0
 Moore, Nathaniel	32542	Youth		4/29/2027		NC		
 Moore, Oliver	32541	Youth	-29.82005	4/29/2027	Charlotte Go Club	NC	0.90270	7/25/2026
 Moore, Robert	25448	Adult Full		2/20/2022		IN		
-Moore, Robert	32204	Adult Full	-13.69150	11/14/2026	Buffalo Go Club	NY	0.94971	11/14/2026
+Moore, Robert	32204	Adult Full	-13.69155	11/14/2026	Buffalo Go Club	NY	0.94971	11/14/2026
 Moore, Scott	13052	Adult Full	-20.56000	11/17/2005	Univ. of Maryland Go Club	MD	2.84000	12/1/2004
 Moore, Shawn	22478	Adult Full	-6.59735	3/18/2021	Massachusetts Go Association	MA	0.25142	10/13/2018
 Moore, Thomas	1552	Adult Full	3.71000	6/12/2027		KS	0.50000	6/1/1995
@@ -10280,7 +10280,7 @@ Morrison, Michael	6871	Adult Full	-6.89489	8/1/2011		IL	0.57397	7/24/2010
 Morrison, Roberto	16847	Tournament Pass	1.93000	9/28/2008			0.65000	10/1/2008
 Morrison, Zahn	31067	Adult Full	-3.34759	6/21/2025	Triangle Go Group	MO	0.59218	6/20/2024
 Morrow, Will	8420	Adult Full	-3.96000	11/30/2010	Evanston Go Club	CO	0.50000	10/1/2008
-Morse, Chris	20310	Adult Full	-4.68785	12/2/2027	Western Mass. Go Club	MA	0.33279	12/5/2026
+Morse, Chris	20310	Adult Full	-4.60561	12/2/2027	Western Mass. Go Club	MA	0.31702	12/5/2026
 Morse, Evan	11276	Adult Full	-4.23000	9/24/2005		CT	0.38000	7/1/2005
 Morse, Geordie	15477	Adult Full	-13.58000	12/14/2009			0.54000	12/1/2008
 Morse, Nate	23952	Adult Full	6.09385	7/17/2027		NY	0.38286	7/25/2026
@@ -10380,7 +10380,7 @@ Murase, Shintaro	23824	Youth	-12.20484	3/24/2019		NY	0.75619	4/21/2018
 Murg, Aaron	20288	Adult Full	-15.22515	10/24/2016	San Diego Go Club	CA	1.17454	10/24/2015
 Muriel, Damian	15492	Tournament Pass	-31.05762	5/3/2011			3.56875	10/26/2014
 Murphy, Alexander	26091	Adult Full		9/21/2023		NY		
-Murphy, Dylan	32134	Adult Full	-11.92301	10/30/2027	Gotham Go Group	NY	0.77872	11/14/2026
+Murphy, Dylan	32134	Adult Full	-11.92316	10/30/2027	Gotham Go Group	NY	0.77871	11/14/2026
 Murphy, Jeff	6358	Adult Full	-4.73565	7/10/2025	Davis/Sacramento Go Club	CA	0.23800	12/6/2014
 Murphy, Kyle	25398	Adult Full		1/23/2025		CA		
 Murphy, Micah David	22382	Adult Full	-5.85824	6/19/2025	Portland Go Club	OR	0.59315	10/28/2023
@@ -10448,7 +10448,7 @@ Nakayama, Yoshitaka	11208	Adult Full	2.87196	8/23/2023			0.34872	7/25/2018
 Nam, Chris	8345	Tournament Pass	4.87000	12/28/1996		CA	0.55000	9/1/1998
 Nam, Dong-eun	8958	Adult Full	5.36000	1/13/1999		CA	0.52000	9/1/1998
 Nam, Gunwoo	15798	Tournament Pass	7.89000	9/23/2007			0.82000	1/1/2008
-Nam, Hong W	32587	Tournament Pass	2.87072	11/25/2026		NJ	0.52703	11/14/2026
+Nam, Hong W	32587	Tournament Pass	2.87033	11/25/2026		NJ	0.52708	11/14/2026
 Nam, Hoon	20389	Tournament Pass	6.11047	1/31/2013			0.63775	1/12/2013
 Nam, Hyeongseung	26126	Adult Full	-4.48745	9/24/2024	Santa Monica Go Club	CA	0.90829	9/24/2022
 Nam, James	10564	Adult Full	3.64000	6/11/2002	Corvallis Go Club	OR	0.70000	6/1/2001
@@ -10508,7 +10508,7 @@ Nelson, Garrett	11961	Adult Full	-17.35000	6/22/2004		OR	1.06000	2/1/2004
 Nelson, Genevieve	32877	Adult Full	-17.15099	10/3/2027	Twin Cities Go Club	MN	1.10918	10/10/2026
 Nelson, George	23381	Adult Full	-11.32362	7/15/2018	National Go Center	MD	1.13721	7/15/2017
 Nelson, Heber	13911	Adult Full	-20.63000	10/5/2006		WA	1.20000	2/1/2006
-Nelson, Iraj	30398	Youth	-9.82136	8/11/2027		CT	0.51307	11/3/2026
+Nelson, Iraj	30398	Youth	-9.82135	8/11/2027		CT	0.51307	11/3/2026
 Nelson, Jeremy	16969	Adult Full	1.48263	6/20/2014	Portland Go Club	OR	0.49487	8/4/2013
 Nelson, Jonathan	17894	Adult Full	-17.17927	12/15/2010	Bay Area Go Players Assoc.	CA	0.48204	6/5/2010
 Nelson, Peter	20551	Adult Full	4.39311	10/8/2027	Twin Cities Go Club	MN	0.86869	10/10/2026
@@ -10570,7 +10570,7 @@ Ngo, Richard	30832	Tournament Pass	1.29306	4/21/2024		CA	0.62238	3/23/2024
 Ngoy, Ryan	16161	Adult Full	-6.79000	1/11/2009		CA	0.55000	1/1/2009
 Nguy, Andrew	21019	Adult Full	-15.50000	1/25/2015	Portland Go Club	OR	2.34046	6/14/2014
 Nguyen, Alexandra	13710	Adult Full	-26.72000	6/24/2006		VA	0.82000	11/1/2006
-Nguyen, Anh	24817	Adult Full	4.34722	10/23/2027	Dallas Go Club	TX	0.60523	11/7/2026
+Nguyen, Anh	24817	Adult Full	4.34724	10/23/2027	Dallas Go Club	TX	0.60523	11/7/2026
 Nguyen, Bryan	30355	Adult Full		7/16/2024		CA		
 Nguyen, Charles	12386	Adult Full		4/29/2022		MN		
 Nguyen, Danny	20665	Adult Full	-21.73829	6/28/2014		CA	2.04592	6/15/2013
@@ -10622,7 +10622,7 @@ Nijhuis, Casper	7542	Tournament Pass	5.49000	2/28/1995			0.86000	6/1/1995
 Nikaido, George	23275	Adult Full	-10.97380	3/29/2025		CA	0.46425	8/18/2018
 Nikaido, Kento	13856	Tournament Pass	6.40436	9/9/2005			0.46398	8/3/2011
 Nikaido, Shikiko	13869	Tournament Pass	-29.36000	9/9/2005			0.88000	9/1/2005
-Niland, Emilio	32886	Adult Full	-15.20506	10/10/2027		TX	0.87980	11/7/2026
+Niland, Emilio	32886	Adult Full	-15.20521	10/10/2027		TX	0.87983	11/7/2026
 Nimsrinuan, Phansit	30445	Youth		9/27/2024		SC		
 Nimsrinuan, Phansit	32294	Youth	-4.99584	1/15/2027		SC	1.16496	1/17/2026
 Ning, Alvin	25278	Youth		7/30/2021		GA		
@@ -10763,7 +10763,7 @@ O'Dell, Thomas	6937	Adult Full	-3.01000	2/24/2000	Corvallis Go Club	OR	0.57000	3
 Odesky, Andrew	22955	Adult Full	1.07407	5/14/2027		NJ	0.28737	9/1/2026
 Odhner, Josiah	17845	Adult Full	-9.75244	5/25/2012		PA	0.43573	4/9/2011
 O'Donnel, Jerramen	11958	Adult Full	-24.77000	6/22/2004		OR	1.14000	6/1/2004
-O'Donnell, Benjamin	32953	Adult Full	-11.37499	11/9/2027	Gotham Go Group	NY	0.75213	11/14/2026
+O'Donnell, Benjamin	32953	Adult Full	-11.37513	11/9/2027	Gotham Go Group	NY	0.75212	11/14/2026
 O'Donnell, Devon	12379	Tournament Pass	-33.76000	1/16/2004			2.75000	2/1/2004
 O'Donnell, Jason	30416	Adult Full	-7.16127	9/7/2024	Atlanta Go Club	GA	0.86782	9/16/2023
 O'Donnell, John	7552	Tournament Pass	-4.14000	2/28/1995			1.05000	6/1/1995
@@ -10791,7 +10791,7 @@ Oh, Jung Nam	8568	Adult Full	-3.29000	6/16/1998		MD	0.39000	9/1/1998
 Oh, Jungil	14816	Adult Full	4.41000	10/29/2012	Tacoma Go Club	WA	0.34000	9/1/2008
 Oh, Justin	16206	Tournament Pass	-6.42632	5/15/2024	Syracuse Go Club	NY	0.31542	3/31/2012
 Oh, Justin	26127	Tournament Pass	-3.04234	5/16/2024	Mission Viejo Go Club	CA	0.65966	4/13/2024
-Oh, Katie	30222	Adult Full	-3.79621	1/30/2027	Gotham Go Group	NY	0.41843	11/14/2026
+Oh, Katie	30222	Adult Full	-3.79622	1/30/2027	Gotham Go Group	NY	0.41843	11/14/2026
 Oh, Moonhun	22904	Adult Full	3.24650	10/22/2025		VA	0.33898	7/17/2019
 oh, sammy	32400	Adult Full	2.28936	3/5/2027		GA	0.54880	7/31/2026
 Oh, Sang	2844	Adult Full	4.48000	8/28/1996	Seattle AGA Chapter	WA	0.59000	9/1/1995
@@ -10907,10 +10907,10 @@ Osborne, Keoni	25892	Youth	-14.55526	4/24/2025		IL	1.38069	11/12/2022
 Osgood, Ian	7049	Adult Full	-10.31000	9/28/1996		OR	0.73000	9/1/1995
 Oshel, David	15431	Adult Full	-20.13000	4/5/2011		IA	1.83000	5/1/2009
 Oshima, Hisashi	13834	Tournament Pass	5.10000	9/7/2005			0.50000	9/1/2005
-Oshima, Mari	24882	Adult Full	-18.99332	10/17/2027	Brooklyn Go Club	NY	0.53402	11/14/2026
+Oshima, Mari	24882	Adult Full	-18.99331	10/17/2027	Brooklyn Go Club	NY	0.53402	11/14/2026
 Oshin, Wayne	31824	Adult Full		5/22/2027		NJ		
 Oshiro, Scott	14640	Adult Full	-1.91055	8/28/2027		MD	0.74680	8/29/2026
-Osman, Eric	573	Adult Full	-1.39596	6/3/2027	Western Mass. Go Club	MA	0.14905	12/5/2026
+Osman, Eric	573	Adult Full	-1.41225	6/3/2027	Western Mass. Go Club	MA	0.14749	12/5/2026
 Osoba, Dammy	14740	Tournament Pass	-8.67621	11/15/2010	Santa Monica Go Club	CA	0.43670	9/18/2010
 Osoegawa, Takeru	24154	Adult Full	-11.94153	10/12/2020		MA	1.30083	12/1/2018
 Osorio, Thomas	19731	Adult Full	-17.13190	2/16/2014	SiliValley Go Club	CA	1.58057	4/14/2012
@@ -11011,7 +11011,7 @@ Pan, Alaric	31559	Youth	-16.26101	2/6/2026	Atlanta Go Club	NC	0.96580	10/19/2025
 Pan, Chao-Hao	22563	Adult Full	7.10637	7/18/2017			0.46039	6/11/2016
 Pan, Chelsea	31359	Youth	-16.97571	11/13/2025	Orange County Go Club	CA	1.81208	11/9/2024
 Pan, Darian	24279	Youth	-26.58852	11/11/2019	New York Go Association	NY	1.06851	11/17/2018
-Pan, Difei	30933	Adult Full	7.49330	8/27/2027		WA	0.43052	11/28/2026
+Pan, Difei	30933	Adult Full	7.49331	8/27/2027		WA	0.43052	11/28/2026
 Pan, George	30865	Adult Full	-16.23415	3/29/2025		CA	0.73887	1/19/2025
 Pan, Hao	21306	Adult Full	-1.79679	8/9/2015		NC	0.78367	8/10/2014
 Pan, Hongkai	32335	Adult Full	2.10735	1/29/2028	San Francisco Go Club	CA	0.31187	11/22/2026
@@ -11047,7 +11047,7 @@ Panicucci, Ted	9724	Adult Full	-6.53112	1/26/2027	Vermont Go Club	VT	0.55921	7/1
 Pankratz, Mark	17457	Adult Full	-5.89322	1/12/2012	Empty Sky Go Club	NY	0.48884	10/29/2011
 Pantel, Adam	23921	Adult Full	-13.00730	5/16/2019		NY	0.74842	10/30/2018
 Pantke, Stefan	7562	Tournament Pass	-19.59000	2/28/1995			1.38000	6/1/1995
-Pantoja Granillo, Axel	32105	Adult Full	-6.33076	11/27/2027	Arizona Go Club	AZ	0.47182	11/28/2026
+Pantoja Granillo, Axel	32105	Adult Full	-6.33077	11/27/2027	Arizona Go Club	AZ	0.47182	11/28/2026
 Pao, Jason	9137	Tournament Pass		6/18/1998				
 Pao, Kai Ching	8944	Adult Full		1/7/1999		CA		
 Pao, Michael	9140	Tournament Pass	-8.73000	6/18/1998			0.64000	3/1/1999
@@ -11135,7 +11135,7 @@ Park, Namkey	8082	Adult Full	7.46000	6/28/1997		CO	0.64000	9/1/1996
 Park, Nathan	16835	Adult Full	-4.51331	9/27/2010		CO	0.44752	8/1/2010
 Park, Rachel	16747	Adult Full	-9.82000	8/14/2009			0.62000	9/1/2008
 Park, Ross	7764	Adult Full	5.71000	8/28/1996		CA	0.65000	12/1/1995
-Park, Ryan	32972	Adult Full	-23.74266	11/26/2027	San Diego Go Club	CA	2.35081	11/28/2026
+Park, Ryan	32972	Adult Full	-23.74289	11/26/2027	San Diego Go Club	CA	2.35088	11/28/2026
 Park, Sang	6301	Adult Full	3.42000	3/28/1995		NY	0.42000	3/1/1996
 Park, Sang Don	10403	Tournament Pass	-1.55000	2/28/2001			0.54000	3/1/2001
 Park, Sang Soo	3196	Adult Full	6.90000	11/30/2005	Greater Kansas City Go Club	NY	0.48000	9/1/2002
@@ -11165,7 +11165,7 @@ Parr, Shane	25787	Adult Full	-10.07149	3/12/2023		MD	1.39937	3/12/2022
 Parreiras, Sergio	12986	Adult Full	-3.71490	8/5/2026	Triangle Go Group	NC	0.82793	12/10/2022
 Parrish, Mark	9300	Adult Full	-29.87000	11/18/2000		TX	1.19000	9/1/1999
 Parrott, Alexander	22903	Adult Full	1.69459	5/20/2027	Knoxville Go Club	TN	0.35304	9/26/2026
-Parrott, Benjamin	22897	Adult Full	-4.62635	9/18/2027	Triangle Go Group	NC	0.21954	12/12/2026
+Parrott, Benjamin	22897	Adult Full	-4.62638	9/18/2027	Triangle Go Group	NC	0.21954	12/12/2026
 Parrott, John	24386	Adult Full		1/3/2028	Memphis Go Club	TN		
 Parrott, Stephen	1264	Adult Full	4.62000	9/2/2002	Massachusetts Go Association	MA	0.58000	5/1/2002
 Parry-Hill, Jeremiah	11871	Adult Full	-9.36340	11/9/2028	Empty Sky Go Club	NY	0.55975	4/15/2023
@@ -11251,7 +11251,7 @@ Pemberton, Robert	6934	Tournament Pass	-8.48000	3/28/1994		FL	0.55000	6/1/1994
 Pendell, Velthur	13521	Adult Full	-19.52000	11/28/2007		NY	0.66000	4/1/2007
 Pendergrast, Joseph	26250	Adult Full	-7.08426	11/22/2023	Atlanta Go Club	GA	0.77800	9/16/2023
 Peng, Benjamin	20464	Youth	-1.12879	6/1/2025	Feng Yun Go School	NJ	0.33795	3/19/2016
-Peng, Bing	32936	Adult Full	2.17210	10/31/2027		TX	0.82746	12/6/2026
+Peng, Bing	32936	Adult Full	2.17199	10/31/2027		TX	0.82746	12/6/2026
 Peng, Bingsheng	30171	Youth	-8.61661	4/23/2024		NS	0.57655	7/12/2023
 Peng, Bruce	25743	Youth	-7.55148	3/3/2024	New York Go Association	NY	0.78139	4/1/2023
 Peng, Dajin	6897	Adult Full	-3.58000	3/28/1995		FL	1.27000	3/1/1994
@@ -11310,7 +11310,7 @@ Perng, Charles	10016	Adult Full	-15.50000	7/13/2001	Houston Go Club	TX	1.80000	1
 Perrin, Alan	8232	Adult Full	1.35000	4/25/2027		FL	0.23000	9/1/2007
 Perrin, Doug	12010	Adult Full	-9.14149	3/9/2027	Massachusetts Go Association	MA	0.85481	1/7/2023
 Perrin, Triton	23941	Adult Full	5.62824	2/13/2026		OR	0.42251	7/23/2024
-Perry, Andrew	24642	Adult Full - Lifetime	-16.67674	12/8/2067	Western Mass. Go Club	MA	0.35480	12/5/2026
+Perry, Andrew	24642	Adult Full - Lifetime	-16.67673	12/8/2067	Western Mass. Go Club	MA	0.35480	12/5/2026
 Perry, Diane	3313	Adult Full	-14.00000	9/28/1995	Cleveland Go Club	OH	0.00000	11/15/1992
 Perry, Lynne	7448	Adult Full	-16.20000	12/28/1995		NY	1.14000	6/1/1995
 Perry, Paul	15174	Adult Full	-9.85000	1/30/2008		CO	0.56000	3/1/2007
@@ -11391,7 +11391,7 @@ Pi, Keyu	18552	Adult Full	-2.46572	12/15/2011	Bay Area Go Players Assoc.	CA	0.62
 Piaget, Gerry	13668	Adult Full		8/25/2022		CA		
 Piatt, May	32554	Adult Full		5/1/2027		OH		
 Pichpongsa, Vinyoo	11753	Adult Full	-10.88000	4/7/2004	SiliValley Go Club	CA	0.78000	5/1/2003
-Pickard, Matthew	31537	Adult Full	-2.36158	2/2/2027	Hill City Go Club	VA	0.34439	12/12/2026
+Pickard, Matthew	31537	Adult Full	-2.36159	2/2/2027	Hill City Go Club	VA	0.34439	12/12/2026
 Pickard, Sid	5911	Adult Full	-9.76000	4/28/1995	Dallas Go Club	TX	0.48000	6/1/1994
 Pickering, Jeremy	13341	Adult Full	-20.50000	7/31/2007		WI	2.04000	3/1/2007
 Pickett, James	598	Adult Full	-7.48988	10/26/2027	GWRM Baltimore Go Club	MD	0.41299	5/24/2025
@@ -11525,7 +11525,7 @@ Powell, Stephen	15018	Adult Full	-16.66000	12/29/2007	Vermont Go Club	VT	0.90000
 Powell, Tyler	18705	Tournament Pass	-15.64091	3/12/2011			0.92678	3/5/2011
 Powell, Tyler	32649	Adult Full		6/12/2027		OR		
 Powell-Cohen, Jessica	16540	Adult Full	-22.53000	4/25/2009	Penn Go Society	PA	0.64000	8/1/2008
-POWER, BORIS	30835	Adult Full	4.05213	11/27/2027		CA	0.45728	11/28/2026
+POWER, BORIS	30835	Adult Full	4.05212	11/27/2027		CA	0.45728	11/28/2026
 Powers, Mark	31062	Adult Full	-5.29701	9/7/2027	Twin Cities Go Club	MN	0.60990	10/10/2026
 Powers, Mary	18078	Adult Full	-23.39508	4/2/2012		MA	1.43141	8/29/2010
 Powers, Stuart	14083	Tournament Pass	-4.06000	12/5/2005			0.39000	11/1/2006
@@ -11593,12 +11593,12 @@ Puttkammer, Hildegard	12072	Tournament Pass	1.46461	8/20/2003			0.28737	8/7/2013
 Puzan, Daniel	18130	Adult Full	2.54918	11/2/2025	Evanston Go Club	IL	0.38126	11/2/2024
 Pyrtle, Bryan	25311	Adult Full	-12.91307	9/22/2023	Triangle Go Group	NC	0.72948	9/25/2021
 Qandil, Maher	18277	Adult Full	-6.30342	7/28/2011	Evanston Go Club	IL	0.87289	7/24/2010
-Qi, Alexander	23560	Adult Full - Lifetime	7.82909	9/2/2064	Feng Yun Go School	NJ	0.58713	11/28/2026
+Qi, Alexander	23560	Adult Full - Lifetime	7.82912	9/2/2064	Feng Yun Go School	NJ	0.58713	11/28/2026
 Qi, Amy	30839	Youth	-9.74592	9/25/2024		NS	0.49108	7/23/2024
 Qi, Ashley	24053	Youth	-11.10716	9/19/2029	Feng Yun Go School	NJ	0.42509	5/27/2023
 Qi, Byron	17137	Youth	-19.63729	5/28/2014		NC	0.78265	5/18/2013
 Qi, Dewei	23800	Adult Full	-3.22927	5/20/2027	Ann Arbor Go Club	MI	0.38217	7/13/2025
-Qi, Jason	26330	Youth	-2.40176	1/19/2027	Gotham Go Group	NY	0.52872	9/12/2026
+Qi, Jason	26330	Youth	-2.40176	1/19/2028	Gotham Go Group	NY	0.52872	9/12/2026
 Qi, Mai	23700	Tournament Pass	4.27449	12/14/2024	San Diego Go Club	CA	0.42174	11/9/2024
 Qi, Matthew	26349	Youth	-5.72541	1/24/2027	New York Go Association	NY	0.62840	11/14/2026
 Qi, Pan	26024	Adult Full	-13.81750	12/30/2025	Albuquerque Go	NM	1.06277	2/18/2023
@@ -11759,7 +11759,7 @@ Rappaport, Lou	2425	Adult Full	-15.30000	9/20/2021		CA	1.82000	9/1/1998
 Rappaport, Melvin	3287	Adult Full	-6.85000	2/24/2008		NY	0.40000	5/1/2007
 Raqib, Muhammad	30590	Adult Full	-8.54366	11/7/2024		NY	0.88926	11/11/2023
 Rasanen, Mathew	5068	Adult Full	-6.35000	8/28/1994	Western Mass. Go Club	MA	0.42000	9/1/1993
-Rascoe, John	32179	Adult Full	-10.61463	11/3/2027	Houston Go Club	TX	0.56529	11/7/2026
+Rascoe, John	32179	Adult Full	-10.61472	11/3/2027	Houston Go Club	TX	0.56529	11/7/2026
 Rasmus, Alexander	23556	Adult Full	-10.97810	10/5/2018		NM	0.80284	9/30/2017
 Rasmussen, Jannik	21991	Complimentary	6.19652	1/1/2023			0.53256	8/2/2015
 Rasmussen, Wayne	5119	Adult Full	-6.13000	9/28/1997		CA	0.48000	9/1/1993
@@ -11849,7 +11849,7 @@ Ren, Stephanie	14477	Adult Full	-27.36000	5/7/2007		NJ	1.26000	7/1/2006
 Ren, Xuetao	23810	Adult Full	3.23901	3/19/2020		CA	0.70049	3/3/2018
 Ren, Yi	16939	Adult Full	-2.45000	11/2/2009		NY	0.69000	11/1/2008
 Ren, Yitao	7176	Adult Full	6.37000	3/28/1996	Houston Go Club	TX	0.60000	12/1/1995
-Rendradjaja, Pandu	32513	Adult Full	-8.75721	4/22/2027	East Bay Go Players	CA	0.37342	11/22/2026
+Rendradjaja, Pandu	32513	Adult Full	-8.75725	4/22/2027	East Bay Go Players	CA	0.37343	11/22/2026
 Renner, Hailey	26264	Adult Full		11/29/2025	Gallatin Valley Go Club	MT		
 Renteria-Garcia, Sandro	21231	Adult Full		6/2/2015		CA		
 Rentz, Regina	4131	Adult Full	-20.49000	9/28/1996		CT	1.08000	9/1/1995
@@ -11928,7 +11928,7 @@ Rickhoff, Kevin	16186	Adult Full	-4.71000	1/17/2009		CA	0.72000	2/1/2008
 Ricotti, Noemi	32166	Youth		10/27/2026	Univ. of Maryland Go Club			
 Rida, Ziad	9866	Adult Full	-2.22000	3/13/2005	Princeton Go Club	NJ	0.87000	3/1/2004
 Ridgeway, Nathan	32285	Tournament Pass	-8.43611	2/12/2026		SC	1.34638	1/17/2026
-Ridley, Evan	32912	Adult Full	-8.87361	10/19/2027		AZ	0.64506	11/28/2026
+Ridley, Evan	32912	Adult Full	-8.87363	10/19/2027		AZ	0.64506	11/28/2026
 Riedeman, Dirk Evert Jan	21412	Complimentary	3.99482	1/1/2023			0.53120	8/10/2014
 Riedeman, Emil	21415	Complimentary	-17.43515	1/1/2023			0.80821	8/10/2014
 Riedeman, Marcel	21414	Complimentary	-9.72835	1/1/2023			0.58202	8/10/2014
@@ -11969,13 +11969,13 @@ Ritter, Stephan	14091	Adult Full	-7.77000	12/12/2006		CA	0.61000	2/1/2006
 Rivard, Paul	5685	Adult Full	-6.10000	1/28/1997		CA	0.00000	11/15/1992
 Rivera, Fernando	13897	Adult Full	-4.07000	8/16/2007		OH	0.80000	7/1/2007
 Rivera, Francisco	14239	Tournament Pass	-16.59000	2/6/2006		NY	1.42000	2/1/2006
-Rivera, Lawrence	32779	Adult Full	-33.54452	8/17/2027		TX	1.93495	11/7/2026
+Rivera, Lawrence	32779	Adult Full	-33.54394	8/17/2027		TX	1.93517	11/7/2026
 Rivera Jr., Fernando	15710	Adult Full	-1.38344	4/29/2027		OH	1.71857	7/25/2026
 Rivera Rios, Zaid	31800	Complimentary	-10.41152	11/13/2025		CDM	0.61704	7/13/2025
 Rivers, Ryan	32581	Adult Full - Lifetime		1/7/2068		SD		
 Rivers, William	6710	Adult Full	-4.68000	11/14/2010		CA	0.49000	9/1/2007
 Rizika, Noah	30967	Tournament Pass	-5.27967	11/14/2026		CA	0.55690	11/14/2026
-Rizvi, Adam	32947	Adult Full	-23.64125	11/6/2027		CA	2.32794	11/28/2026
+Rizvi, Adam	32947	Adult Full	-23.64150	11/6/2027		CA	2.32801	11/28/2026
 Roach, Jared	4197	Adult Full - Lifetime	3.55000	9/1/2064	Seattle AGA Chapter	WA	0.36000	5/1/2005
 Roads, Francis	638	Adult Full	3.31112	7/19/2025			0.33874	8/1/2016
 Robart, Tanner	21863	Adult Full	-13.30436	10/2/2017	Sarasota Go Club	FL	0.63772	11/5/2016
@@ -11985,7 +11985,7 @@ Robbins, Dylan	20746	Tournament Pass	-6.15884	8/3/2013			0.60847	6/29/2013
 Roberson, Mario	640	Adult Full	4.27000	10/28/1993		NY	0.49000	9/1/1993
 Robert, Charles	7297	Adult Full	-7.93000	7/28/1995		CO	0.63000	9/1/1994
 Robert, Kerby	17503	Adult Full	-9.88000	5/14/2010		FL	0.63000	6/1/2009
-Roberts, Alex	32956	Youth	-18.95767	11/10/2027		NY	1.79921	11/14/2026
+Roberts, Alex	32956	Youth	-18.95652	11/10/2027		NY	1.79953	11/14/2026
 Roberts, Alexandre	13083	Adult Full	-16.77000	12/14/2005	Princeton Go Club	NJ	1.24000	1/1/2005
 Roberts, Christopher	17635	Adult Full	-19.92000	3/27/2015		VA	0.86000	1/1/2010
 Roberts, Don	6329	Adult Full	-17.09000	3/28/1995		IL	0.51000	12/1/1994
@@ -12003,7 +12003,7 @@ Robertson, Kat	20643	Adult Full		8/24/2023		TX
 Robertson, Michael	31936	Adult Full		7/20/2026		TN		
 Robie, John	24088	Adult Full	-21.44856	9/9/2019		VA	1.02511	9/8/2018
 Robinson, Allen	30342	Adult Full		7/8/2024		ON		
-Robinson, Austin	15343	Adult Full - Lifetime	1.56389	9/1/2064	Gotham Go Group	SD	0.19643	12/6/2026
+Robinson, Austin	15343	Adult Full - Lifetime	1.56388	9/1/2064	Gotham Go Group	SD	0.19643	12/6/2026
 Robinson, Christopher	16936	Adult Full	-21.97000	11/2/2009	Empty Sky Go Club	IL	2.34000	11/1/2008
 Robinson, Colin	15158	Adult Full	-19.03000	1/24/2008		HI	2.40000	5/1/2007
 Robinson, Curtis	15103	Tournament Pass	-9.09000	1/15/2007			0.78000	5/1/2007
@@ -12269,7 +12269,7 @@ Saffell, Matt	8529	Adult Full	-4.35000	11/26/2006		OR	0.37000	2/1/2004
 Safley, Stephen	31246	Adult Full		9/19/2025	Maine Go	NH		
 Sagan, Colin	16344	Adult Full	-13.77000	2/20/2009	Bay Area Go Players Assoc.	CA	1.19000	3/1/2008
 Sage, Michael	16683	Adult Full	-4.57826	10/2/2027	Bay Area Go Players Assoc.	CA	0.62118	4/1/2017
-Saggi, Monisha	32354	Adult Full	-21.54016	2/9/2027		TX	1.18324	11/7/2026
+Saggi, Monisha	32354	Adult Full	-21.54019	2/9/2027		TX	1.18338	11/7/2026
 Sagioka, Reiko	16518	Adult Full	-27.50000	4/8/2009		MA	3.81000	5/1/2008
 Sagner, Christopher	18077	Adult Full	5.31521	7/24/2027	Massachusetts Go Association	RI	0.42678	9/2/2023
 Sahara, Koji	12849	Tournament Pass	-1.31000	8/20/2004			0.61000	9/1/2004
@@ -12300,7 +12300,7 @@ Sakurai, Fred	1441	Adult Full	5.71000	7/28/1994		CA	0.46000	9/1/1993
 Sakurai, Yuko	20685	Complimentary	-4.45430	1/1/2023			0.63094	8/4/2013
 Saladino, Tony	18636	Adult Full	-19.81693	2/24/2013	Atlanta Go Club	GA	1.13932	12/1/2012
 Salaets, Paul	30949	Adult Full		4/25/2027		MD		
-Salamon, Gayle	26328	Adult Full	-13.38197	1/18/2028		NJ	0.54686	11/14/2026
+Salamon, Gayle	26328	Adult Full	-13.38199	1/18/2028		NJ	0.54686	11/14/2026
 Salantrie, Frank	2014	Adult Full	2.09324	9/24/2026	Triangle Go Group	NC	0.32070	6/18/2026
 Salas, Reymundo	31488	Adult Full		1/14/2026		CA		
 Salazar, Alan	666	Adult Full	2.22000	1/22/2006		CA	0.66000	2/1/2005
@@ -12342,9 +12342,9 @@ Sancak, Yasin	17644	Tournament Pass	-10.49000	7/23/2009			0.77000	8/1/2009
 Sanchez, Alvin	15290	Adult Full	-7.20000	3/1/2008		NH	0.77000	8/1/2007
 Sanchez, Cesar	7614	Tournament Pass	5.36000	4/28/1995			0.58000	6/1/1995
 Sanchez, Cynthia	32017	Adult Full	-17.81772	10/1/2027	Albuquerque Go	NM	0.64208	10/24/2026
-Sanchez, Larry	32345	Adult Full	-17.82253	2/6/2027		TX	0.70041	12/6/2026
+Sanchez, Larry	32345	Adult Full	-17.82253	2/6/2027		TX	0.70040	12/6/2026
 Sanchez, Mike	6009	Adult Full	-29.90000	3/28/1993	Portland Go Club	OR	0.00000	11/15/1992
-Sanchez-Wu, Luna	32344	Youth	-15.99180	2/6/2027		TX	1.09391	12/6/2026
+Sanchez-Wu, Luna	32344	Youth	-15.99181	2/6/2027		TX	1.09395	12/6/2026
 Sanchez-Wu, MYLA	32521	Youth	-33.01620	4/23/2027		TX	2.50776	4/25/2026
 Sandalow-Ash, Nathaniel William	21268	Adult Full	-6.81430	7/2/2015		MA	0.80258	3/28/2015
 Sandberg, Eric	5723	Adult Full	-21.30000	12/28/1992		MI	0.00000	11/15/1992
@@ -12511,8 +12511,8 @@ Schooley, Benjamin	32492	Adult Full	-3.46598	4/16/2027		NC	1.59372	4/18/2026
 Schorfheide, Paul	30641	Adult Full		12/11/2024	Houston Go Club	TX		
 Schrade, Richard	12723	Adult Full	-31.56000	3/12/2007	Feng Yun Go School	NJ	2.64000	11/1/2004
 Schrader, Robert	13645	Adult Full	-1.44176	3/13/2024	San Diego Go Club	CA	0.24510	6/16/2012
-Schrag, Roger	12898	Adult Full	-3.70762	9/8/2027	East Bay Go Players	CA	0.28023	10/1/2026
-Schreiber, Eric	32955	Adult Full	-4.14819	11/10/2027		NY	0.73528	11/14/2026
+Schrag, Roger	12898	Adult Full	-3.70210	9/8/2027	East Bay Go Players	CA	0.27921	11/1/2026
+Schreiber, Eric	32955	Adult Full	-4.14841	11/10/2027		NY	0.73537	11/14/2026
 Schreiber, Raphael	21818	Adult Full	1.82613	4/14/2017		FL	0.38384	8/3/2016
 Schroeder, Erin	18757	Adult Full	-22.42074	4/17/2012	Salt Lake Go Club	NV	1.88560	4/15/2011
 Schroeder, John	30888	Adult Full	-9.75116	4/7/2025		OR	0.56842	7/23/2024
@@ -12524,7 +12524,7 @@ Schulz, Earl	13226	Adult Full	-7.55000	4/2/2011		CT	0.38000	6/1/2007
 Schulz, Steven	16565	Adult Full	-24.34000	4/27/2009		TX	0.78000	5/1/2008
 Schulzgen, Axel	9915	Adult Full	-7.91000	4/12/2001	Tucson Go Club	AZ	0.58000	6/1/2000
 Schum, Joshua	18224	Adult Full	-29.79859	6/16/2011		CO	3.06659	6/12/2010
-Schumacher, Brett	31124	Adult Full	-5.96972	8/16/2027		CA	0.54846	10/1/2026
+Schumacher, Brett	31124	Adult Full	-5.76056	8/16/2027		CA	0.51286	11/1/2026
 Schumacher, Lee	2900	Adult Full - Lifetime	1.14512	9/1/2064	San Francisco Go Club	CA	0.20261	10/23/2026
 Schumer, Peter	3105	Adult Full - Lifetime	-3.60998	9/1/2064	Vermont Go Club	VT	0.15878	10/24/2026
 Schumm, Thomas	17522	Adult Full	-5.84000	5/28/2015		FL	0.62000	7/1/2009
@@ -12544,7 +12544,7 @@ Schwartz, Ben	25304	Adult Full	-11.24903	7/2/2024	Cleveland Go Club	OH	0.38446	7
 Schwartz, Binna	31002	Youth	-19.71569	5/22/2026		IL	0.89495	5/24/2025
 Schwartz, Binna	31758	Youth		4/29/2026		IL		
 Schwartz, Evan	16656	Adult Full	-18.37000	7/28/2021		FL	1.37000	6/1/2008
-Schwartz, Gabe	24996	Adult Full	-1.17780	11/28/2027	Providence Go Club	RI	0.30474	12/5/2026
+Schwartz, Gabe	24996	Adult Full	-1.17857	11/28/2027	Providence Go Club	RI	0.30478	12/5/2026
 Schwartz, John	24371	Tournament Pass	-5.11446	12/16/2018		CA	0.74955	9/29/2018
 Schwartz, Michael	682	Adult Full - Lifetime	-3.36000	9/1/2064	Evanston Go Club	IL	0.19000	10/1/2009
 Schwarz, Klaus	16942	Adult Full	-4.10000	11/3/2013		NY	0.86000	5/1/2009
@@ -12568,7 +12568,7 @@ Scott, Stephen	32054	Adult Full	-20.62827	9/17/2026	Silicon Valley Go Club	CA	0.
 Scott, Susan	11598	Adult Full	-14.12000	2/27/2020		NY	0.96000	11/1/2004
 Scoville, Richard	5819	Adult Full	-2.58000	3/14/2018			0.31000	10/1/2003
 Scribner, Chris	24989	Adult Full	2.94589	4/4/2026	Seattle AGA Chapter	WA	0.50164	4/6/2025
-Scudder, Michael	18288	Adult Full	-2.73233	3/10/2027	Central Connecticut Go Club	CT	0.22666	12/5/2026
+Scudder, Michael	18288	Adult Full	-2.73256	3/10/2027	Central Connecticut Go Club	CT	0.22664	12/5/2026
 Scull, Aaron	11908	Adult Full	-12.80000	7/3/2004	Seattle AGA Chapter	WA	1.38000	5/1/2004
 Seabury, J. Bradford	4999	Adult Full	-12.07000	12/28/1993		NH	0.53000	9/1/1993
 Seal, Peter	9633	Tournament Pass	-1.38000	8/19/1999			0.92000	9/1/1999
@@ -12685,7 +12685,7 @@ Shao, Mingyuan	26333	Youth	5.10353	4/17/2027		NY	0.35012	5/1/2026
 Shao, Ning	24060	Tournament Pass	4.85869	10/13/2023	Mason Go Club	OH	0.58565	8/26/2023
 Shao, Yihui	25699	Youth	-6.34398	1/15/2027		NC	0.32081	8/3/2026
 Shao, Yongzhao	25906	Tournament Pass	2.36716	5/13/2022	Gotham Go Group	NY	0.69268	5/7/2022
-Shao, Yutong	26244	Adult Full	6.14779	2/6/2027	San Diego Go Club	CA	0.14890	11/28/2026
+Shao, Yutong	26244	Adult Full	6.14780	2/6/2027	San Diego Go Club	CA	0.14890	11/28/2026
 Shao, Zhixuan	24061	Adult Full	-1.27878	8/23/2019	Seattle AGA Chapter	WA	0.71017	9/2/2018
 Shao, zixi	23229	Youth	-3.33308	3/25/2018	Massachusetts Go Association	MA	0.66915	3/25/2017
 Shapiro, Erik	9492	Adult Full	-11.17000	4/26/2000		OR	0.65000	6/1/1999
@@ -12806,7 +12806,7 @@ Shi, ERIC	31981	Youth		8/16/2026		OH
 Shi, Ethan	26249	Youth		11/22/2023		NJ		
 Shi, Ethan	30040	Youth	-6.36877	3/27/2027	Mason Go Club	OH	0.62682	3/28/2026
 Shi, Evan	26140	Youth	-5.00955	11/23/2025		CA	0.28608	1/19/2025
-Shi, Fuqian	20492	Adult Full	2.94842	12/13/2027	Princeton Go Club	NJ	0.44756	11/14/2026
+Shi, Fuqian	20492	Adult Full	2.94837	12/13/2027	Princeton Go Club	NJ	0.44757	11/14/2026
 Shi, Gansheng	16746	Complimentary	8.33759	9/1/2064			0.34451	8/6/2017
 Shi, Gina	8721	Adult Full	3.38011	5/19/2019	San Francisco Go Club	CA	0.84965	4/28/2018
 Shi, Harry	32766	Adult Full	-15.13593	8/13/2027		CA	1.21071	9/5/2026
@@ -12935,7 +12935,7 @@ Shottland, Indra	15933	Tournament Pass	-2.63000	11/7/2007			0.70000	12/1/2007
 Shotwell, Peter	1668	Adult Full	-1.63000	5/25/2024	Brooklyn Go Club	NM	0.58000	3/1/1997
 Shou, Guo Xiang	17971	Tournament Pass	6.55487	3/9/2010			0.44831	3/2/2013
 Shou, Minshan	12479	Adult Full	6.28992	12/23/2025		NJ	1.02467	10/18/2025
-Shou, Yiwei	32722	Adult Full	-18.12596	7/24/2027		ZJ	0.70790	11/14/2026
+Shou, Yiwei	32722	Adult Full	-18.12594	7/24/2027		ZJ	0.70790	11/14/2026
 Shou, Yuan	18581	Tournament Pass	-8.86700	1/9/2011			0.71987	1/8/2011
 Shou, Yuqi	21388	Tournament Pass	-4.30840	9/27/2014			0.68353	8/10/2014
 Shrader, Rachel	22066	Adult Full	-22.12661	9/16/2016		NC	0.77911	9/19/2015
@@ -12983,7 +12983,7 @@ Siekierski, Neal	25939	Adult Full	-5.00042	6/1/2027	Triangle Go Group	NC	0.40481
 Siemon, Debbie	3076	Adult Full	-1.77794	10/3/2027	Atlanta Go Club	GA	0.28371	10/4/2026
 Sies, Timothy	15367	Adult Full	-7.50000	3/25/2009		MD	0.90000	11/1/2008
 Sievert, Nicholas	25821	Adult Full	-9.14255	2/7/2026	National Go Center	VA	0.73009	4/18/2026
-Sigal, Lisa	25721	Adult Full	-13.63143	8/9/2027	San Diego Go Club	NY	0.38895	11/14/2026
+Sigal, Lisa	25721	Adult Full	-13.63144	8/9/2027	San Diego Go Club	NY	0.38895	11/14/2026
 Sigmond, Laurence	2926	Adult Full	2.60000	3/13/2018			0.58000	3/1/1998
 Siivola, Sinikka	11213	Tournament Pass	-9.28000	8/15/2002			0.63000	9/1/2002
 Sik, Nam	20937	Tournament Pass	-1.56716	11/28/2013			0.75081	10/27/2013
@@ -13020,10 +13020,10 @@ Simmons, Jeffry	5214	Adult Full	-11.50000	12/20/2026	Princeton Go Club	NJ	0.6300
 Simmons, Joshua	11419	Adult Full	2.26839	3/14/2011	Empty Sky Go Club	AZ	0.48153	1/5/2013
 Simms, Michael	31645	Adult Full	-1.14627	3/22/2027		TN	0.33255	9/26/2026
 Simon, Burt	701	Tournament Pass	3.15000	11/1/2009		CO	0.44000	11/1/2009
-Simon, Dan	32900	Adult Full	-8.63439	10/15/2027		OH	0.84170	11/3/2026
+Simon, Dan	32900	Adult Full	-8.63421	10/15/2027		OH	0.84170	11/3/2026
 Simon, Jordan	30330	Adult Full	-12.75672	7/25/2027		TN	1.52921	7/25/2026
 Simon, Michael	2875	Adult Full	5.11000	11/20/2007		NY	0.84000	12/1/2006
-Simon, Richard	1784	Adult Full	-5.82623	11/1/2027	Brooklyn Go Club	NY	0.31892	11/14/2026
+Simon, Richard	1784	Adult Full	-5.82628	11/1/2027	Brooklyn Go Club	NY	0.31893	11/14/2026
 Simonson, Shai	2934	Adult Full	3.15538	12/10/2024		MA	0.67334	7/12/2023
 Simonson, Yair	16208	Adult Full	-12.74000	7/22/2009		MA	0.49000	9/1/2008
 Simpson, Joel	11876	Adult Full - Lifetime	-8.01299	9/1/2064	North Puget Sound Go Club	WA	0.86870	5/20/2018
@@ -13121,7 +13121,7 @@ Smith, Dylan	20944	Adult Full	-8.08198	12/5/2016	Las Vegas Go Club	NV	1.05415	12
 Smith, Edward	25382	Adult Full		1/3/2023		OK		
 Smith, Emma	25911	Tournament Pass	-10.72746	5/6/2022		IN	1.13607	5/14/2022
 Smith, Eric	8282	Tournament Pass	-10.66000	11/3/1996		ID	0.57000	6/1/1997
-Smith, Garrett	10261	Adult Full - Lifetime	-9.33646	12/4/2064	NOVA Go Club	VA	0.18388	12/12/2026
+Smith, Garrett	10261	Adult Full - Lifetime	-9.33837	12/4/2064	NOVA Go Club	VA	0.18393	12/12/2026
 Smith, Gary	12059	Adult Full	-24.07323	9/1/2025	Houston Go Club	TX	0.53326	9/21/2019
 Smith, Gerald	21531	Tournament Pass	-7.15408	11/25/2015			0.96299	10/21/2017
 Smith, Graham	32209	Tournament Pass	-32.14905	12/14/2025		CA	2.74958	11/15/2025
@@ -13331,7 +13331,7 @@ Spencer, Tom	3630	Tournament Pass	-3.49498	10/27/2022		CO	3.20950	10/1/2022
 Spennicchia, Joseph	30755	Adult Full	-7.17733	3/1/2027	Tidewater Go Club	VA	0.43183	8/3/2026
 Speno, Andrew	25196	Adult Full	-11.20431	7/14/2027	Cincinnati Go Club	OH	0.40996	8/13/2025
 Spevakov, Eugene	5240	Adult Full	1.90000	6/28/1994	Davis/Sacramento Go Club	CA	0.54000	9/1/1994
-Spiers, Graham	23485	Adult Full	-6.00865	10/29/2027	Gotham Go Group	NY	0.37148	11/14/2026
+Spiers, Graham	23485	Adult Full	-6.01136	10/29/2027	Gotham Go Group	NY	0.37143	11/14/2026
 Spies, David	16128	Adult Full	-13.17000	1/6/2009		CA	0.78000	8/1/2008
 Spies, Richard	4633	Adult Full	-5.14000	4/30/2009		FL	0.31000	9/1/1999
 Spiker, Kelly	25147	Adult Full		4/23/2021		OH		
@@ -13373,7 +13373,7 @@ Stafford, Bill	8933	Adult Full	-12.02000	1/13/2000		PA	0.89000	12/1/1999
 Stafford, James	23195	Adult Full		7/26/2022		MS		
 Stafurik, John	722	Adult Full	-5.70000	3/16/2013	Santa Fe Go Club	NM	0.00000	11/15/1992
 Stahl, Cody	14483	Adult Full	-9.07000	5/7/2007		WA	1.02000	6/1/2006
-Stahl, Ezekiel	32175	Youth	-19.96620	11/1/2027	Cleveland Go Club	OH	0.91611	11/3/2026
+Stahl, Ezekiel	32175	Youth	-19.96599	11/1/2027	Cleveland Go Club	OH	0.91612	11/3/2026
 Staisloff, Zachary	15517	Adult Full	-23.98000	5/29/2008		MD	1.90000	6/1/2007
 Stampfel, Cameron	30515	Adult Full	-7.32593	10/22/2025	Greater Kansas City Go Club	KS	0.62911	5/25/2024
 Stan, Clark	13327	Adult Full	-34.85000	3/4/2006	Princeton Go Club	CT	1.08000	5/1/2005
@@ -13418,7 +13418,7 @@ Stein, Chase	16577	Adult Full	-27.74000	5/2/2009			2.60000	5/1/2008
 Stein, Martin	8433	Adult Full	-2.07000	6/29/2001	Davis/Sacramento Go Club	CA	0.68000	9/1/2000
 Steinberg, Daniel	24382	Adult Full	-28.25517	12/27/2021	Cleveland Go Club	OH	2.07059	12/15/2018
 Steinberg, David	14764	Adult Full	-12.59000	10/9/2007		MA	0.89000	11/1/2006
-Steinberg, Micah	30588	Adult Full	-3.81376	3/14/2027	Gotham Go Group	NY	0.18574	11/14/2026
+Steinberg, Micah	30588	Adult Full	-3.81377	3/14/2027	Gotham Go Group	NY	0.18574	11/14/2026
 Steinberger, Adam	32260	Adult Full		12/26/2026	Upstate SC Go Club	SC		
 Steinbrook, Daniel	20581	Adult Full	1.18372	1/29/2019	Massachusetts Go Association	MA	0.35292	12/31/2017
 Steindler, Zach	17936	Adult Full	-16.36930	2/10/2011	SiliValley Go Club	CA	1.77397	2/6/2010
@@ -13456,7 +13456,7 @@ Stevens, Russell	6198	Adult Full	-6.30000	5/28/1996		IL	0.50000	9/1/1995
 Stevenson, Alex	19425	Adult Full	-21.00588	11/18/2012		CA	1.93679	11/12/2011
 Stevenson, Cooper	19402	Adult Full	-30.15931	11/1/2012	Portland Go Club	WA	1.26603	11/12/2011
 Stevenson, David	10720	Complimentary	-4.34000	9/13/2023	Cleveland Go Club	OH	0.64000	1/1/2009
-Stevenson, Michael	10721	Adult Full	2.80064	6/21/2027	Cleveland Go Club	OH	0.32059	11/3/2026
+Stevenson, Michael	10721	Adult Full	2.80063	6/21/2027	Cleveland Go Club	OH	0.32059	11/3/2026
 Steveson, Christopher	17879	Adult Full	-10.96623	11/16/2010	Arizona Go Club	AZ	0.50877	3/15/2011
 Stewart, Clayton	13452	Adult Full	-11.59000	5/17/2018		TX	0.62000	11/1/2007
 Stewart, Darin	13017	Adult Full	-21.48000	4/1/2011		OR	2.47000	6/1/2005
@@ -13607,7 +13607,7 @@ Sui, Vincent	31126	Tournament Pass	-10.34602	8/28/2024		CA	1.11136	7/6/2024
 Sui, Zexiang	21974	Adult Full	9.24535	7/19/2016			0.44469	8/2/2015
 Suk, Ahn	14125	Adult Full	1.69000	12/28/2006		PA	0.63000	1/1/2006
 Sullivan, Don	6086	Adult Full	-20.30000	1/31/1999		WA	0.00000	11/15/1992
-Sullivan, Eric	9266	Adult Full	-8.42926	8/3/2027		NC	0.29731	12/12/2026
+Sullivan, Eric	9266	Adult Full	-8.43389	8/3/2027		NC	0.29706	12/12/2026
 Sullivan, Glenn	25958	Adult Full		5/24/2023	Louisville Go Club	KY		
 Sullivan, John	32038	Adult Full		9/9/2026	Twin Cities Go Club	MN		
 Sullivan, Kyle	21299	Adult Full	-27.02762	8/9/2015		MI	2.29697	8/10/2014
@@ -13617,7 +13617,7 @@ Sullivan, Robert	9067	Adult Full	-16.79000	5/13/1999		NY	0.93000	6/1/1998
 Sullivan, Shaun	15562	Adult Full	2.83000	6/6/2008		FL	0.37000	6/1/2009
 Sullivan, Tommy	14618	Adult Full	-24.97000	8/25/2007		IL	2.43000	5/1/2007
 Sullivan, William	25480	Adult Full		4/7/2022	Orlando Go Club	FL		
-Sullivan Jr., Thomas	25849	Adult Full	-21.38729	4/6/2027	Central Connecticut Go Club	CT	0.59398	12/5/2026
+Sullivan Jr., Thomas	25849	Adult Full	-21.38725	4/6/2027	Central Connecticut Go Club	CT	0.59397	12/5/2026
 Summerlot, Xander	31658	Adult Full	-17.73074	3/27/2026	National Go Center	MD	0.77802	3/29/2025
 Sumner, Doug	15109	Adult Full	-7.20467	11/6/2011	Empty Sky Go Club	NY	0.59884	10/29/2011
 Sumner, Eric	17757	Adult Full - Lifetime	-17.21452	9/1/2064	Bay Area Go Players Assoc.	CA	0.30282	11/13/2010
@@ -13658,7 +13658,7 @@ Sun, Max	25874	Youth	-11.56030	4/17/2032		IL	0.53893	5/27/2023
 Sun, Michael	13694	Adult Full	-6.00085	7/19/2009	Tacoma Go Club	CA	0.59561	6/4/2011
 Sun, Michael	20582	Adult Full	5.06318	4/25/2016		MA	0.61363	4/14/2013
 Sun, Ning	14336	Adult Full	1.35000	3/5/2007	Ames Go Club	IA	0.51000	10/1/2006
-Sun, Patrick	22211	Adult Full	-3.33459	10/25/2028	National Go Center	DC	0.16026	12/12/2026
+Sun, Patrick	22211	Adult Full	-3.33449	10/25/2028	National Go Center	DC	0.16026	12/12/2026
 Sun, Qinhang	20481	Adult Full	-1.01479	3/8/2015		PA	0.59957	3/1/2014
 Sun, Quan	22089	Complimentary	7.53933	11/22/2023		ON	0.40447	8/6/2017
 Sun, Roy	25891	Youth	-7.34568	4/23/2025	New York Go Association	NY	0.59124	8/31/2024
@@ -13669,6 +13669,7 @@ Sun, Shih Pen	17771	Tournament Pass	-7.50648	11/1/2010		CA	0.60001	4/28/2012
 Sun, Shubo	32504	Adult Full		5/18/2027		FL		
 Sun, Shunming	31127	Adult Full	-7.26420	7/28/2026	Elevation Go Club	CO	0.35991	6/20/2026
 Sun, Shuo	22617	Adult Full	8.28372	4/29/2017			0.43522	7/31/2016
+Sun, Siming	32992	Adult Full		12/16/2027	Houston Go Club	TX		
 Sun, Siyang	13185	Adult Full	-30.72000	1/25/2006		CO	0.68000	9/1/2005
 Sun, Stanley	10774	Adult Full	-9.58000	5/22/2009	Houston Go Club	TX	0.52000	5/1/2009
 Sun, Stephen	9081	Adult Full	3.64000	5/25/2009	Houston Go Club	TX	0.30000	2/1/2009
@@ -13715,7 +13716,7 @@ Sutliff, James	22985	Adult Full	-25.21720	11/8/2018	Syracuse Go Club	NY	0.99277	
 Sutter, Christian	11112	Adult Full	-28.31000	6/11/2004	Houston Go Club	TX	1.40000	9/1/2003
 Sutton, Charles	10740	Adult Full	-3.81874	5/3/2019	Western Mass. Go Club	NY	0.59803	9/22/2018
 Sutton, Steven	5527	Adult Full	-7.00000	12/28/1997		NY	0.00000	1/15/1994
-Sutton, Taylor	26406	Adult Full	-2.81856	2/18/2027		NY	0.27155	12/5/2026
+Sutton, Taylor	26406	Adult Full	-2.81867	2/18/2027		NY	0.27155	12/5/2026
 Suvaca, Gabriel	30268	Tournament Pass		6/19/2023		IL		
 Suzman, Ted	26143	Adult Full		10/18/2023	San Francisco Go Club	CA		
 Suzuki, Enjiro	12873	Tournament Pass	4.22000	8/21/2004			0.53000	9/1/2004
@@ -13864,7 +13865,7 @@ Tan, David	31539	Youth		2/3/2026		BC
 Tan, Diane	31622	Youth	-2.46707	3/8/2026		CA	0.70165	4/20/2025
 Tan, Edmond	6473	Tournament Pass	2.00000	5/28/1993			0.70000	9/1/1993
 Tan, Eric	11056	Adult Full	5.15000	2/4/2010	Orange County Go Club	CA	0.69000	2/1/2009
-Tan, Evan	24235	Youth	6.77544	11/1/2027	San Diego Go Club	CA	0.18913	11/28/2026
+Tan, Evan	24235	Youth	6.77545	11/1/2027	San Diego Go Club	CA	0.18913	11/28/2026
 Tan, Frank	14230	Adult Full	-4.61000	2/3/2008		NY	0.52000	3/1/2007
 Tan, Huan	18620	Adult Full	4.41053	2/28/2013		GA	0.35343	12/1/2012
 Tan, Jeng	23802	Adult Full	-6.00305	10/7/2020	Gotham Go Group	NY	0.47792	10/30/2018
@@ -13973,7 +13974,7 @@ Tao, Maisie	31935	Youth	-3.83915	7/20/2027	Massachusetts Go Association	MA	0.359
 Tao, Qingan	11708	Tournament Pass	3.24000	3/11/2003	Princeton Go Club	NJ	0.65000	4/1/2003
 Tao, Robert	23899	Youth	-14.32604	6/18/2020		MA	1.92011	6/22/2019
 Tao, Ryan	31018	Youth	-14.22900	8/19/2026		MA	1.37855	5/25/2026
-Tao, Shuaiheng	24336	Youth	7.23098	3/31/2028		NY	0.23933	12/5/2026
+Tao, Shuaiheng	24336	Youth	7.23100	3/31/2028		NY	0.23932	12/5/2026
 Tao, Siyi	23310	Adult Full	4.26748	8/4/2023		NJ	0.66897	5/7/2017
 Tao, Yueh-Ming	9110	Adult Full	-6.75000	5/26/1999		MD	0.56000	6/1/1998
 Tao, Zhuoang	31724	Youth	-1.36510	4/21/2026		IL	0.64699	5/24/2025
@@ -14387,7 +14388,7 @@ Tydeman, Frederick	777	Adult Full	-14.30000	11/28/1993	Austin Go Club	TX	0.00000
 Tyler, Jonathan	21939	Adult Full		2/21/2023		TN		
 Tyson, Terry	12926	Tournament Pass	-3.39000	1/16/2006		CA	0.77000	2/1/2006
 Tzeng, Yi-Ren	10494	Adult Full	-1.70000	4/15/2002		MD	0.63000	4/1/2001
-Uch, Paris	22885	Adult Full	-7.29553	4/15/2027	Austin Go Club	TX	0.29973	12/6/2026
+Uch, Paris	22885	Adult Full	-7.29552	4/15/2027	Austin Go Club	TX	0.29973	12/6/2026
 Uchiama, Nariaki	9008	Tournament Pass	2.53000	2/19/1998			0.57000	9/1/1998
 Uckele, John	18778	Adult Full - Lifetime	-5.32011	9/1/2064		MA	0.56009	7/22/2018
 Udell, Anthony	8031	Tournament Pass	-9.78000	3/24/1998		FL	0.51000	6/1/1998
@@ -14513,7 +14514,7 @@ Vanderschaaf, Michelle	32214	Adult Full		11/15/2027		OK
 Vanderveen, Douwe	18527	Tournament Pass	-4.76239	5/3/2011		NH	0.59960	11/13/2010
 VandeVrede, Larry	8111	Adult Full	-30.19000	6/28/1997		MI	2.90000	9/1/1996
 Vanevic, C. Daniel	5087	Adult Full	-8.50000	6/30/2002	Crane's Nest Go Club	FL	0.00000	11/15/1992
-Vang, Chue	31968	Adult Full	-9.89715	8/8/2027	Triangle Go Group	NC	0.41395	12/12/2026
+Vang, Chue	31968	Adult Full	-9.89708	8/8/2027	Triangle Go Group	NC	0.41395	12/12/2026
 VanHoover, Zoe	12353	Tournament Pass	-17.64000	1/10/2004		CA	1.70000	2/1/2004
 VanKoughnett, Peter	32090	Adult Full	1.35581	10/2/2026		MN	0.69678	10/18/2025
 VanSickle, Mathew	10541	Adult Full	-15.22000	5/27/2002		OH	1.56000	9/1/2001
@@ -14529,7 +14530,7 @@ VARMA, Arun	16714	Adult Full	-15.08000	7/23/2009	Bay Area Go Players Assoc.	CA	0
 Varma, Ashish	17706	Adult Full - Lifetime	4.41705	9/1/2064	Twin Cities Go Club	ND	0.29057	5/23/2026
 Vaughn, Michael	8254	Adult Full	-2.82000	4/21/2019		MA	0.42000	11/1/2002
 Vaynshtok, Kseniya	22633	Tournament Pass	-7.46654	5/9/2016		OH	0.94548	5/1/2016
-Vazquez corona, Arturo	31247	Adult Full	-21.75781	9/19/2027	Silicon Valley Go Club	CA	0.40277	11/22/2026
+Vazquez corona, Arturo	31247	Adult Full	-21.75782	9/19/2027	Silicon Valley Go Club	CA	0.40277	11/22/2026
 Vazquez-Nunez, Oscar	19503	Youth	2.10255	4/27/2016		CO	0.55281	3/21/2015
 Ve, Patrick	10226	Adult Full	-24.40000	11/18/2001		IL	0.85000	12/1/2000
 Veach, Toni	31531	Tournament Pass	-18.49838	3/1/2025		AL	1.56990	2/9/2025
@@ -14594,7 +14595,7 @@ Vogel, Jeffrey	3091	Adult Full	-6.43000	10/28/2009		NY	0.67000	1/1/2009
 Vogt, Adam	25798	Adult Full		3/17/2025	Gotham Go Group	NY		
 Voisey, Peter	5238	Adult Full	-3.60000	10/28/1995			0.00000	11/15/1992
 Volfinger, Christopehr	21336	Complimentary	-13.57752	1/1/2023		MA	1.25477	7/13/2014
-Volkov, Boris	32762	Adult Full	-15.60292	8/11/2027		CA	0.71712	11/22/2026
+Volkov, Boris	32762	Adult Full	-15.60283	8/11/2027		CA	0.71712	11/22/2026
 Volosov, Andrew	32273	Adult Full		1/7/2027		MA		
 Volovich, Vladimir	8949	Adult Full		1/7/1999		CA		
 Volpe, David	23297	Adult Full	-7.27028	4/22/2018	Orlando Go Club	FL	0.38099	4/14/2018
@@ -14627,7 +14628,7 @@ Wagner, Annie	24333	Adult Full	3.64437	1/30/2027		MA	0.28056	8/1/2026
 Wagner, Cam	22125	Adult Full	3.39429	3/2/2018		MA	0.33399	12/2/2017
 Wagner, Daniel	20461	Adult Full	-1.51774	3/6/2027	National Go Center	VA	0.32243	7/25/2018
 Wagner, Dave	6797	Tournament Pass	-1.40000	11/28/1993		ON	0.00000	1/15/1994
-Wagner, Joshua	26400	Adult Full	-10.37478	2/12/2027		TX	0.34923	11/7/2026
+Wagner, Joshua	26400	Adult Full	-10.37479	2/12/2027		TX	0.34923	11/7/2026
 Wahl, David	3002	Adult Full	-1.35000	1/8/1999	Seattle AGA Chapter	WA	0.56000	12/1/1995
 Wahl, Ed	11446	Adult Full	-3.77000	12/8/2003	Corvallis Go Club	OR	0.72000	6/1/2003
 Wahl, Sean	20259	Adult Full	-9.95744	10/26/2016	Bay Area Go Players Assoc.	CA	0.53593	6/14/2014
@@ -14712,7 +14713,7 @@ Wang, Alfred	9108	Adult Full	-2.89000	5/21/1999	NOVA Go Club	VA	0.59000	5/1/2005
 Wang, Alvin	24603	Youth	-2.28810	5/16/2020	San Diego Go Club	CA	0.53129	11/30/2019
 Wang, Amy	16898	Youth	3.64803	11/3/2023		NJ	0.40309	7/30/2016
 Wang, Amy	20870	Youth	-21.52628	10/27/2014		OR	0.96695	10/19/2013
-Wang, An	30821	Adult Full	-6.22698	8/15/2027	East Bay Go Players	CA	0.56781	10/1/2026
+Wang, An	30821	Adult Full	-6.24965	8/15/2027	East Bay Go Players	CA	0.55545	11/1/2026
 Wang, Andrew	11576	Adult Full	1.07177	5/9/2011		MA	0.61221	3/20/2010
 Wang, Andy	3660	Adult Full	5.57000	7/28/1994		WA	0.95000	3/1/1997
 Wang, Andy	11345	Adult Full	-23.53000	10/28/2003	Feng Yun Go School	NJ	1.97000	2/1/2003
@@ -14748,7 +14749,7 @@ Wang, Chenzhong	10367	Adult Full	6.37000	2/23/2002	Princeton Go Club	NJ	0.73000	
 Wang, Christina	24579	Youth	-17.03650	6/30/2021		NC	0.79334	5/19/2019
 Wang, Chunming	23464	Complimentary	5.00579	1/1/2023			0.56803	8/6/2017
 Wang, Chunseng	6199	Adult Full	5.48000	12/28/1996		IL	0.48000	3/1/1996
-Wang, Colin	25730	Youth	-8.30704	2/19/2027		TX	0.40477	12/6/2026
+Wang, Colin	25730	Youth	-8.30700	2/19/2027		TX	0.40477	12/6/2026
 Wang, Crystal	13364	Tournament Pass	-11.22000	3/20/2005			0.88000	11/1/2004
 Wang, Dandan	31668	Adult Full	-19.95752	4/1/2026	Austin Go Club	TX	1.27233	11/8/2025
 Wang, David	5966	Adult Full	-4.40000	4/5/2003	Houston Go Club	TX	0.60000	3/1/1995
@@ -14761,7 +14762,7 @@ Wang, Duhua	24929	Adult Full	1.80692	11/6/2020		OH	0.77224	11/2/2019
 Wang, Elbert	26384	Youth	-9.82825	2/13/2027	Mason Go Club	OH	0.64883	8/15/2026
 Wang, Emma	22593	Youth	-31.86826	4/21/2017	Syracuse Go Club	NY	2.80345	4/16/2016
 Wang, Enric	21646	Youth	-5.80100	2/8/2023	Feng Yun Go School	NJ	0.33798	7/14/2019
-Wang, Ephraim	32873	Youth	-11.59752	10/1/2027		TX	1.02538	12/6/2026
+Wang, Ephraim	32873	Youth	-11.59711	10/1/2027		TX	1.02542	12/6/2026
 Wang, Eric	7741	Adult Full	4.73491	10/2/2026	Atlanta Go Club	GA	0.81477	9/12/2026
 Wang, Eric	15199	Adult Full	1.77000	2/8/2009		MD	0.63000	3/1/2008
 Wang, Eric	20869	Youth	-21.27743	10/27/2014		OR	0.92609	10/19/2013
@@ -14780,7 +14781,7 @@ Wang, Ge	30101	Adult Full	4.29888	11/18/2026		GA	0.82605	4/1/2023
 Wang, Geng	19415	Adult Full	-9.92780	11/8/2012		FL	1.19652	11/5/2011
 Wang, George	6736	Adult Full	5.89000	10/15/2004	Houston Go Club	TX	0.44000	5/1/2006
 Wang, George	26104	Tournament Pass	1.82492	2/21/2026	San Diego Go Club	CA	0.31450	1/17/2026
-Wang, George	31345	Youth	-14.01408	11/12/2027	Syracuse Go Club	NY	0.76096	11/14/2026
+Wang, George	31345	Youth	-14.01409	11/12/2027	Syracuse Go Club	NY	0.76096	11/14/2026
 Wang, Guangyu	11075	Tournament Pass	-27.66000	6/24/2002		CA	2.65000	5/1/2002
 Wang, Guankui	26293	Adult Full		12/23/2023		MA		
 Wang, Guanyang	6770	Adult Full	1.60000	11/28/1994		NJ	0.00000	1/15/1994
@@ -14794,10 +14795,10 @@ Wang, Haoran	22892	Adult Full	-8.89093	9/13/2017	Berkeley Go Club	CA	1.14843	10/
 Wang, Haoran	26411	Adult Full	7.09832	5/22/2027		FL	0.26681	7/25/2026
 Wang, Haotian	32361	Youth		2/13/2027		BC		
 Wang, Harry	14294	Tournament Pass	-5.08000	6/10/2006		CA	0.61000	2/1/2006
-Wang, Harry	32966	Youth	1.82410	11/15/2027		CA	0.53306	11/28/2026
+Wang, Harry	32966	Youth	1.82408	11/15/2027		CA	0.53306	11/28/2026
 Wang, Helen	24862	Adult Full	-20.36836	10/6/2020	Seattle AGA Chapter	WA	1.48348	10/6/2019
 Wang, Henry	24524	Youth	-21.65508	3/27/2020	Syracuse Go Club	NY	1.88100	3/23/2019
-Wang, Henry	32462	Youth	-34.42596	4/4/2027	Syracuse Go Club	NY	1.86213	11/14/2026
+Wang, Henry	32462	Youth	-34.42625	4/4/2027	Syracuse Go Club	NY	1.86204	11/14/2026
 Wang, Heping	21099	Adult Full	5.96687	3/6/2018		NJ	0.41475	3/19/2016
 Wang, Herbert	9126	Tournament Pass	3.83000	4/6/2000			0.58000	2/1/2001
 Wang, Hongcheng	31797	Adult Full	1.78139	5/12/2026	San Diego Go Club	PA	0.63519	5/10/2025
@@ -14827,7 +14828,7 @@ Wang, Jia	14101	Adult Full	-11.37000	1/6/2007		MD	1.74000	12/1/2005
 Wang, Jian	13361	Tournament Pass	-1.99000	3/20/2005			0.82000	11/1/2004
 Wang, Jianping	18258	Tournament Pass	4.35980	7/12/2010			0.79190	7/11/2010
 Wang, Jianuo	23465	Complimentary	4.57423	1/1/2023			0.59865	8/6/2017
-Wang, Jin	32874	Adult Full	-7.58510	10/1/2027		TX	0.98155	12/6/2026
+Wang, Jin	32874	Adult Full	-7.58512	10/1/2027		TX	0.98155	12/6/2026
 Wang, Jing	7756	Tournament Pass	5.44000	11/28/1996	Dallas Go Club	TX	0.83000	9/1/2003
 Wang, Jing	26163	Adult Full	-1.53870	10/5/2027		IL	0.31878	10/24/2026
 Wang, Jinhao	31444	Youth	-17.55212	1/6/2027	Dallas Go Club	TX	0.98991	2/14/2026
@@ -14852,7 +14853,7 @@ Wang, Jun	31673	Adult Full	-12.24575	4/3/2026		CA	1.05401	4/19/2025
 Wang, Justin	7335	Adult Full	5.49000	1/9/2009	San Francisco Go Club	CA	0.53000	2/1/2008
 Wang, Justin	15886	Tournament Pass	-17.27000	10/21/2007			0.99000	11/1/2007
 Wang, Justin	23739	Youth	-28.26369	2/21/2020		MD	0.75643	2/15/2019
-Wang, Justin	32749	Adult Full	-10.77841	8/7/2027		FL	0.67400	11/14/2026
+Wang, Justin	32749	Adult Full	-10.77856	8/7/2027		FL	0.67399	11/14/2026
 Wang, Juxian	31022	Adult Full	-3.27472	5/27/2027		NJ	0.23402	12/5/2026
 Wang, Kai Kuk	31172	Youth	-31.26375	8/24/2025		CA	2.98110	9/8/2024
 Wang, Keran	32333	Tournament Pass	1.50191	2/27/2026		CA	0.61779	2/1/2026
@@ -14909,7 +14910,7 @@ Wang, Nathan	24062	Youth	-23.80991	8/23/2019	Mason Go Club	OH	2.17707	8/11/2018
 Wang, Nicholas	25614	Youth	-30.49952	9/24/2022		NC	3.61724	9/25/2021
 Wang, Ningxin	22282	Adult Full	5.93515	1/5/2020		CA	0.52352	3/19/2016
 Wang, Ning-Yuan Ernest	21476	Tournament Pass	-4.87911	5/5/2022		VA	1.03557	4/2/2022
-Wang, Nolan	32987	Youth	-11.12004	12/11/2027			1.21115	12/12/2026
+Wang, Nolan	32987	Youth	-11.12051	12/11/2027			1.21099	12/12/2026
 Wang, Nora	32888	Tournament Pass	-25.50464	11/10/2026		MN	2.85450	10/10/2026
 Wang, Owen	6605	Adult Full	2.44000	5/11/2006	Houston Go Club	TX	0.82000	5/1/2003
 Wang, P.H.	5568	Tournament Pass	7.20000	12/28/1979			0.00000	11/15/1992
@@ -15000,7 +15001,7 @@ Wang, Xiaotiao	22881	Youth	-15.69586	7/25/2023	Orange County Go Club	CA	0.48027	
 Wang, Xiaoxian	22534	Adult Full	-1.37620	4/11/2021	Iowa Go Society	WA	0.50353	6/2/2018
 Wang, Xiaoyu	21444	Adult Full	3.16870	7/15/2027	Gotham Go Group	NJ	0.20663	9/12/2026
 Wang, Xieheng	32118	Tournament Pass	-2.39568	11/14/2025		MN	0.64225	10/18/2025
-Wang, Xilin	31500	Youth	-3.61871	1/18/2027	New York Go Association	NY	0.20259	12/5/2026
+Wang, Xilin	31500	Youth	-3.61875	1/18/2027	New York Go Association	NY	0.20259	12/5/2026
 Wang, Xinpeng	9541	Tournament Pass	3.00000	5/16/1999			1.03000	6/1/1999
 Wang, Xinyu	24731	Adult Full	2.10793	7/13/2020		IL	0.51844	7/17/2019
 Wang, Xiquan	13330	Tournament Pass	1.01060	3/8/2010	Princeton Go Club	PA	0.99896	4/28/2018
@@ -15060,7 +15061,7 @@ Wang, Zhiren	30527	Tournament Pass	-15.37338	11/21/2024		IL	0.61490	11/2/2024
 Wang, Zhiwei	10722	Tournament Pass	5.45000	9/26/2001		CA	0.63000	10/1/2001
 Wang, Zhizheng	30071	Adult Full	1.59690	5/15/2027		MI	0.41724	5/23/2026
 Wang, Zhonghan	22848	Complimentary	2.70607	1/1/2023			0.34880	8/9/2017
-Wang, Zhongrui	32916	Adult Full	-26.43535	10/21/2027	Houston Go Club	TX	0.89950	11/7/2026
+Wang, Zhongrui	32916	Adult Full	-26.43540	10/21/2027	Houston Go Club	TX	0.89951	11/7/2026
 Wang, Zi	10115	Tournament Pass	6.91000	8/1/2000			0.33000	9/1/2009
 Wang, Zihan	23466	Complimentary	1.50116	1/1/2023			0.63900	8/6/2017
 Wang, Zihan	25618	Youth	-27.45083	10/1/2022		CA	1.32295	10/17/2021
@@ -15174,7 +15175,7 @@ WEI, KARL	32729	Adult Full		7/25/2027		OH
 Wei, Ke	9379	Adult Full	7.12000	5/8/2000		TX	0.38000	3/1/2000
 Wei, Kevin	12952	Adult Full	-3.72000	9/22/2005		CA	0.59000	10/1/2004
 Wei, Kuo-An Andy	21689	Adult Full		3/7/2016		NH		
-Wei, Lin	26344	Adult Full	3.89110	12/12/2026		NJ	0.61618	12/5/2026
+Wei, Lin	26344	Adult Full	3.89111	12/12/2026		NJ	0.61618	12/5/2026
 Wei, Linda	8918	Adult Full	-13.11000	1/8/1999		CA	0.53000	3/1/1999
 Wei, Lok Lei	13140	Tournament Pass	-6.14000	1/23/2005		CA	0.76000	2/1/2005
 Wei, Matthew	16899	Adult Full	-7.21000	10/8/2009	Feng Yun Go School	NJ	0.55000	7/1/2009
@@ -15248,7 +15249,7 @@ Wen, Albert	14323	Adult Full	-27.81000	2/28/2007	Feng Yun Go School	NJ	2.58000	7
 Wen, Chuyi	32923	Tournament Pass	-16.54988	11/23/2026		IL	1.71718	10/24/2026
 Wen, Dongfang	7132	Adult Full	2.34000	4/28/1994		VA	0.51000	9/1/1993
 Wen, Edison	31794	Youth		11/4/2027	California Go Association	CA		
-Wen, Feiyang	32474	Youth	-31.36782	4/9/2027		NY	1.47291	11/14/2026
+Wen, Feiyang	32474	Youth	-31.36775	4/9/2027		NY	1.47291	11/14/2026
 Wen, Fengqi	24521	Youth	1.67952	3/27/2028	Feng Yun Go School	NC	0.48412	9/7/2019
 Wen, Guangyao	32922	Tournament Pass	3.17074	11/23/2026		IL	0.78729	10/24/2026
 Wen, Hang	18605	Adult Full	1.03555	7/16/2013	Atlanta Go Club	CA	0.44396	7/14/2012
@@ -15281,13 +15282,13 @@ Wesley, Arthur Thomas Godfre	22883	Adult Full	-16.06536	9/5/2017	Seattle AGA Cha
 Wesley, Glenn	6340	Adult Full	-15.42000	3/28/1994		PA	0.61000	9/1/1993
 Wesp, Patrick	19391	Tournament Pass	-5.98902	12/13/2025		NY	0.47269	11/15/2025
 Wesson, Kyle	14600	Adult Full	-17.36000	6/26/2007		VT	0.79000	8/1/2006
-West, Dylan	32180	Adult Full	-10.97778	11/4/2027	Brooklyn Go Club	NY	0.82054	11/14/2026
+West, Dylan	32180	Adult Full	-10.97789	11/4/2027	Brooklyn Go Club	NY	0.82052	11/14/2026
 Wester, Connor	22343	Youth	-21.02750	2/12/2017		TX	0.98008	2/13/2016
 Westergaard, Kirk	4864	Adult Full	-1.13000	10/28/1995		BC	0.69000	6/1/1997
 Westerman, Lloyd	2982	Adult Full	-1.18000	3/13/2025		NY	0.55000	2/1/2006
 Westfall, Dan	9898	Adult Full	-5.97000	3/24/2002	Davis/Sacramento Go Club	CA	0.49000	1/1/2002
 Westlund, Lane	11126	Adult Full	-11.56000	6/28/2003	Wings Across Calm Water	NY	0.76000	6/1/2003
-Westman, Clay	31236	Tournament Pass	-15.27999	1/10/2027		NC	0.78230	12/12/2026
+Westman, Clay	31236	Tournament Pass	-15.27988	1/10/2027		NC	0.78230	12/12/2026
 Weybright, Stephen	2908	Adult Full	1.14000	3/28/1990		CA	0.48000	12/1/1993
 Weyler, Rex	6142	Tournament Pass	1.60000	12/28/1979			0.00000	11/15/1992
 Whalen, Bradley	25632	Adult Full		4/10/2025		IL		
@@ -15337,7 +15338,7 @@ White, Terry	5269	Adult Full	-10.10000	6/28/1993		WY	0.00000	11/15/1992
 White, Tim	12269	Adult Full	-27.24000	11/18/2004		OR	2.39000	12/1/2003
 Whitehead, Richard	6744	Adult Full	-5.80000	4/1/2000		TN	0.50000	1/1/1998
 Whitehead, Wensdy	20580	Adult Full	-8.21629	9/27/2016	Massachusetts Go Association	MA	0.40677	9/26/2015
-Whiteley, Jamie	31813	Adult Full	-19.45505	5/17/2027	Birmingham Go Club	AZ	0.87263	11/28/2026
+Whiteley, Jamie	31813	Adult Full	-19.45507	5/17/2027	Birmingham Go Club	AZ	0.87264	11/28/2026
 Whiteley, Norman	2899	Adult Full	5.40000	12/9/2008		CA	0.45000	3/1/1995
 Whiteside, David	8329	Adult Full	-9.59679	7/23/2027		CA	0.75548	10/21/2017
 Whitlock, David	15462	Adult Full	-20.12000	5/3/2008		WA	1.78000	4/1/2007
@@ -15349,7 +15350,7 @@ Whitmont, Andrew	7005	Adult Full	-7.80000	1/16/2013	Seattle AGA Chapter	WA	0.830
 Whitmore, Andrew	9625	Adult Full	-29.73000	8/19/2000		WA	0.63000	9/1/1999
 Whitney, Kara	23144	Adult Full	-19.55170	4/16/2021	Middle TN Go Club	TN	0.63991	1/18/2020
 Whitney, Lyndon	12830	Adult Full	-15.24239	4/7/2013		NY	0.81730	3/31/2012
-Whitney, Lyndon	32952	Adult Full	-16.86513	11/8/2027	Empty Sky Go Club	NY	1.69459	11/14/2026
+Whitney, Lyndon	32952	Adult Full	-16.86583	11/8/2027	Empty Sky Go Club	NY	1.69441	11/14/2026
 Whitney, Steven	23389	Tournament Pass	-13.30551	7/16/2017		CA	1.49505	7/8/2017
 Whitney, Tucker	20856	Adult Full	-20.52852	10/17/2014		NM	1.71578	10/19/2013
 Whitt, Brian	30810	Adult Full	-16.72063	3/11/2025		CA	1.00149	8/17/2024
@@ -15549,7 +15550,7 @@ Wong, Clement	19958	Adult Full	-3.15729	11/2/2014		TX	0.47517	10/26/2014
 Wong, David	966	Adult Full	2.69000	3/29/2008		VA	0.37000	11/1/2007
 Wong, Ethan	23051	Youth	-2.23629	3/16/2033		CA	0.38097	4/15/2023
 Wong, Gary	18384	Adult Full	-10.59675	11/16/2011		CA	0.68267	9/18/2010
-Wong, Howard	14893	Adult Full	1.28322	7/18/2028	Gotham Go Group	NY	0.12511	12/6/2026
+Wong, Howard	14893	Adult Full	1.28032	7/18/2028	Gotham Go Group	NY	0.12514	12/6/2026
 Wong, Isaac	5299	Tournament Pass	-1.93000	1/23/2005		CA	0.44000	2/1/2005
 Wong, James	1859	Adult Full	6.78000	2/3/2007		NY	0.54000	2/1/2006
 Wong, Jason	13576	Tournament Pass	-40.25000	5/14/2005			2.77000	5/1/2005
@@ -15668,7 +15669,7 @@ Wu, Jackson	31598	Youth		2/18/2027		CA
 Wu, James	13275	Adult Full	3.18996	10/22/2018	NOVA Go Club	VA	0.60674	4/27/2011
 Wu, Jared	32833	Youth	-24.58718	9/12/2027	San Diego Go Club	CA	0.79168	11/28/2026
 Wu, Jayden	24170	Youth	-18.93347	2/16/2022	New York Go Association	NY	0.91086	11/17/2018
-Wu, Jayden	32832	Youth	-16.25448	9/12/2027	San Diego Go Club	CA	0.67437	11/28/2026
+Wu, Jayden	32832	Youth	-16.25458	9/12/2027	San Diego Go Club	CA	0.67437	11/28/2026
 Wu, Jeff	16591	Adult Full	-5.03796	3/8/2015	Feng Yun Go School	NJ	0.27687	8/10/2014
 Wu, Jennifer	12608	Adult Full	-8.10000	4/23/2006		MA	0.88000	11/1/2004
 Wu, Jen-Ya	1932	Adult Full	4.86000	11/23/2000		NY	0.44000	3/1/2000
@@ -15712,7 +15713,7 @@ Wu, Peter	25516	Tournament Pass		6/30/2021		BC
 Wu, Qiong Maggie	22988	Youth	-20.59291	11/10/2017	Syracuse Go Club	NY	1.07932	11/12/2016
 Wu, Qiyou	22300	Complimentary	6.70798	8/4/2056			0.46203	8/2/2026
 Wu, Ray	25028	Adult Full	-6.82297	1/20/2021		CA	1.01808	10/26/2019
-Wu, Rui	32590	Adult Full	2.75436	5/12/2027		NY	0.55576	11/14/2026
+Wu, Rui	32590	Adult Full	2.75183	5/12/2027		NY	0.55599	11/14/2026
 Wu, Ryan	22560	Tournament Pass	-31.59007	4/16/2016			0.77223	3/5/2016
 Wu, Saiyuan	25095	Youth	5.22055	2/3/2020			0.69192	2/2/2020
 Wu, Sean	20359	Adult Full	-1.11298	1/11/2014	Davis/Sacramento Go Club	CA	0.54923	11/2/2013
@@ -15790,7 +15791,7 @@ Xia, Andy	15317	Youth	-23.56000	3/14/2008	Feng Yun Go School	NJ	0.43000	11/1/200
 Xia, Calvin	20157	Youth	-10.43128	9/12/2014		CA	0.36450	10/5/2013
 Xia, Daniel	12213	Adult Full	-3.89000	11/2/2010	Feng Yun Go School	NJ	0.36000	6/1/2008
 Xia, Daniel	13738	Adult Full	-21.74000	10/5/2008	Feng Yun Go School	NJ	0.71000	3/1/2008
-Xia, Eric	32000	Youth	-15.99445	11/13/2027		NY	0.37043	12/5/2026
+Xia, Eric	32000	Youth	-15.99440	11/13/2027		NY	0.37043	12/5/2026
 Xia, Felix	32014	Youth	-12.44758	9/4/2027		CA	0.67312	9/5/2026
 Xia, Jake	32013	Adult Full	1.48742	9/4/2027		CA	0.35936	9/5/2026
 Xia, Maojie	20602	Adult Full	7.65316	5/10/2015		MT	0.48468	8/4/2013
@@ -15807,7 +15808,7 @@ Xia, Ziyu	23633	Youth	-19.73601	11/12/2019		CA	0.60487	5/19/2019
 Xiang, Cheng	10492	Adult Full	5.94000	4/15/2002		MD	0.45000	8/1/2001
 Xiang, Jiexin	17423	Adult Full	-24.37000	4/9/2010	Houston Go Club	TX	0.79000	5/1/2009
 Xiang, Qian	17424	Adult Full	3.52000	4/9/2010	Houston Go Club	TX	0.52000	5/1/2009
-Xiang, Richard	26191	Youth	-7.85967	12/11/2027	San Diego Go Club	CA	0.35091	11/28/2026
+Xiang, Richard	26191	Youth	-7.85968	12/11/2027	San Diego Go Club	CA	0.35091	11/28/2026
 Xiang, Ricky	15467	Adult Full	-23.43000	5/6/2008	Feng Yun Go School	NJ	0.53000	12/1/2007
 Xiang, Ruiqing	31087	Adult Full	-6.26958	7/5/2025	San Francisco Go Club	CA	0.78599	7/6/2024
 Xiang, Shou	13253	Adult Full	3.68000	2/3/2006	Salt Lake Go Club	UT	0.65000	10/1/2007
@@ -15863,7 +15864,7 @@ XIe, Linling	31317	Youth		10/29/2025		CA
 Xie, Perry	16870	Adult Full	-23.51000	9/30/2009		CA	1.53000	10/1/2008
 Xie, Phillip	8597	Adult Full	-5.63000	1/13/2003	Houston Go Club	TX	0.44000	6/1/1999
 Xie, Rui	12742	Tournament Pass	7.36915	11/14/2008	Houston Go Club	TX	0.43799	5/26/2012
-Xie, Tieling	20782	Adult Full	3.68568	4/8/2028	Dallas Go Club	TX	0.41705	11/7/2026
+Xie, Tieling	20782	Adult Full	3.68569	4/8/2028	Dallas Go Club	TX	0.41705	11/7/2026
 Xie, Tommy	24816	Adult Full	1.37370	9/13/2020	New York Go Association	CT	0.55149	11/9/2019
 Xie, Tony	19247	Complimentary	6.67757	1/1/2023			0.39559	8/3/2016
 Xie, Victoria	21653	Youth	-1.12182	2/9/2027	Feng Yun Go School	NJ	0.50207	5/7/2023
@@ -15905,7 +15906,7 @@ Xu, Chunlin	22519	Adult Full	-6.75929	4/7/2017	Austin Go Club	TX	0.38381	8/1/201
 Xu, Dairong	17533	Adult Full	7.41770	11/7/2017		MA	0.63537	2/11/2017
 Xu, Daniel	31740	Youth	-32.77283	4/26/2026	Yorba Linda Go Club	CA	3.30760	5/10/2025
 Xu, Dapeng	11591	Adult Full	2.33000	1/30/2004		MA	0.71000	2/1/2003
-Xu, Dawei	31634	Youth	2.14125	3/18/2027		NJ	0.36028	11/14/2026
+Xu, Dawei	31634	Youth	2.14102	3/18/2027		NJ	0.36029	11/14/2026
 Xu, Dazhi	10816	Tournament Pass	5.73881	2/28/2023		NY	0.46299	2/26/2023
 Xu, Diana	11240	Adult Full	-9.26000	7/3/2010	Evanston Go Club	IL	1.19000	10/1/2009
 Xu, Dong	32740	Adult Full	-13.56334	8/3/2027		ON	0.77399	8/15/2026
@@ -15929,7 +15930,7 @@ Xu, Huijia	30884	Complimentary		10/12/2024		ON
 Xu, Jacob	21462	Adult Full	-8.05089	10/25/2015		CA	0.63729	10/26/2014
 Xu, Jasmine	30896	Youth	-22.87411	4/8/2025		CA	1.04351	4/13/2024
 Xu, Jeff	23894	Adult Full	-1.44679	4/30/2019	Bay Area Go Players Assoc.	CA	0.67118	4/7/2018
-Xu, Jeffrey	32381	Youth	-2.52072	2/26/2027		TX	0.51260	12/6/2026
+Xu, Jeffrey	32381	Youth	-2.52071	2/26/2027		TX	0.51260	12/6/2026
 Xu, jiayong	22678	Tournament Pass	-2.97503	6/5/2016		NY	0.76059	6/6/2016
 Xu, Jie	18825	Adult Full	-2.75743	6/9/2012	Stony Brook University Go Club	NY	0.79696	5/7/2011
 XU, JIEXIAG	30419	Youth		9/7/2024		CA		
@@ -16012,7 +16013,7 @@ Xue, Yi	20416	Complimentary	7.79576	1/1/2023			0.67601	1/26/2013
 Xue, Yuheng	22700	Youth	3.50963	7/17/2019		MA	0.55352	5/28/2018
 Xun, Zhang	14509	Tournament Pass	6.40000	5/16/2006			0.62000	5/1/2006
 Y, KATHY	31895	Complimentary		12/22/2025				
-Yabrudes, Miguelangel	12410	Adult Full	-3.71724	7/24/2027		NY	3.47804	11/14/2026
+Yabrudes, Miguelangel	12410	Adult Full	-3.72639	7/24/2027		NY	3.47316	11/14/2026
 Yabrudes, Miguelangel	26412	Adult Full	-8.17891	2/20/2024		NY	0.80192	2/26/2023
 Yahe, Benjamen	15095	Tournament Pass	1.81000	1/15/2007			0.65000	2/1/2007
 Yam, Peter	2003	Adult Full	4.92000	3/13/2018			0.33000	6/1/2003
@@ -16123,7 +16124,7 @@ Yang, Jeff	8971	Tournament Pass	-1.22000	1/13/1998		CA	0.91000	3/1/1998
 Yang, Jeffrey	12573	Adult Full	-38.16000	4/3/2005		MD	1.30000	4/1/2004
 Yang, Jimmy	17850	Adult Full	5.62384	10/25/2015		VA	0.21678	8/10/2014
 Yang, Jing	4839	Tournament Pass	8.54298	10/22/2009		MB	0.42374	7/29/2012
-Yang, Jun	32429	Adult Full	-10.44793	3/22/2028		TX	0.31336	12/6/2026
+Yang, Jun	32429	Adult Full	-10.44794	3/22/2028		TX	0.31336	12/6/2026
 Yang, Jun Jim	22639	Adult Full	-14.95581	6/10/2027	GWRM Baltimore Go Club	MD	0.40568	5/25/2019
 Yang, Katherine	14470	Adult Full	-27.39000	5/3/2010	Feng Yun Go School	NJ	0.66000	6/1/2008
 Yang, Kevin	14980	Adult Full	-1.06000	12/17/2008	Orange County Go Club	CA	0.58000	12/1/2007
@@ -16180,7 +16181,7 @@ Yang, Zhi Rui	18534	Adult Full	6.85921	11/18/2011	Bay Area Go Players Assoc.	CA	
 Yang, Zifan	21600	Adult Full	9.31786	1/23/2016		MI	0.68144	9/26/2015
 Yang, Zijiang	12140	Adult Full	2.90000	9/17/2004		WA	0.62000	10/1/2003
 Yano, Hiromi	31092	Complimentary	-4.57680	1/7/2025			0.43185	7/23/2024
-Yao, Cham	32958	Adult Full	-12.87328	11/11/2027		NY	0.72619	11/14/2026
+Yao, Cham	32958	Adult Full	-12.87332	11/11/2027		NY	0.72619	11/14/2026
 Yao, Daqing	31983	Tournament Pass	-4.15361	9/18/2025		PA	0.60144	8/30/2025
 Yao, David	23627	Tournament Pass	-2.55857	11/11/2017			0.68595	10/21/2017
 Yao, Echo	25427	Complimentary		1/1/2023		BC		
@@ -16195,7 +16196,7 @@ Yao, Kan	20584	Adult Full	5.41506	4/24/2026		TX	0.76283	4/26/2025
 Yao, Keith	21650	Youth	-13.20022	2/8/2018	Feng Yun Go School	NJ	0.70083	8/3/2016
 Yao, Kenneth	21649	Youth	-3.35069	2/8/2018	Feng Yun Go School	NJ	0.40957	8/3/2016
 Yao, Lechen	32409	Youth	3.53682	3/7/2027		CA	0.65004	10/23/2026
-Yao, Lijing	30532	Adult Full	-4.79467	11/3/2027	Gotham Go Group	NY	0.30099	11/14/2026
+Yao, Lijing	30532	Adult Full	-4.79468	11/3/2027	Gotham Go Group	NY	0.30099	11/14/2026
 Yao, Lucas	31407	Youth	-3.49431	1/12/2027		CA	0.44828	1/17/2026
 Yao, Peter	3195	Adult Full	1.02000	3/28/1994		FL	0.71000	9/1/1993
 Yao, Sandy	23318	Youth	-16.62704	5/7/2018		WA	0.82729	5/7/2017
@@ -16242,7 +16243,7 @@ Ye, Zhanqing	30615	Youth	-1.38897	11/21/2024	San Diego Go Club	CA	0.59186	11/25/
 Ye, Ziwei	22182	Adult Full	-19.68192	10/24/2016	Empty Sky Go Club	NY	1.45698	10/24/2015
 Yeager, Daniel	15031	Adult Full	-26.26000	12/19/2007		IN	1.56000	5/1/2007
 Yean, Ung	2907	Adult Full	1.58000	10/28/1994	Seattle AGA Chapter	WA	0.51000	9/1/1994
-Yeates, Cameron	32588	Adult Full	-13.48157	5/11/2027	Gotham Go Group	NY	0.52962	11/14/2026
+Yeates, Cameron	32588	Adult Full	-13.48160	5/11/2027	Gotham Go Group	NY	0.52962	11/14/2026
 Yeates, Keith	3491	Adult Full	-4.90000	4/28/1996		OH	0.00000	11/15/1992
 Yedidia, Jonathan	8542	Adult Full	-12.86000	4/30/1998		MA	0.82000	6/1/1997
 Yee, Bennet	22434	Adult Full - Lifetime		9/1/2064		CA		
@@ -16331,7 +16332,7 @@ Yin, Hanwei	14839	Adult Full	-8.87000	4/15/2008			0.80000	12/1/2007
 Yin, Heqi	31424	Adult Full	5.86038	4/5/2027		WI	0.37695	11/14/2026
 Yin, Hezheng	22944	Adult Full	1.90829	10/6/2017		CA	0.65322	10/8/2016
 Yin, Huasong	16008	Adult Full	7.26103	5/28/2017		TN	0.97852	12/1/2012
-Yin, Igasho	26209	Youth	4.93064	12/9/2027	Orange County Go Club	CA	0.22352	11/28/2026
+Yin, Igasho	26209	Youth	4.93066	12/9/2027	Orange County Go Club	CA	0.22352	11/28/2026
 Yin, Jim	25017	Tournament Pass	6.31891	1/14/2020		CA	0.62835	10/26/2019
 Yin, Jun	5495	Tournament Pass	6.16605	12/28/1979			0.64754	8/1/2016
 Yin, Kuo	16745	Tournament Pass	9.26000	8/14/2008			0.55000	9/1/2008
@@ -16466,7 +16467,7 @@ Yowonske, Matthew	26390	Adult Full	-6.94693	2/14/2025		PA	0.79175	2/24/2023
 Yu, Alex	17583	Adult Full	-27.34000	6/24/2010	Feng Yun Go School	NJ	0.92000	7/1/2009
 Yu, Alexander	23407	Tournament Pass	-2.27300	10/11/2025	Princeton Go Club	NJ	0.75471	9/13/2025
 Yu, An	20418	Complimentary	7.28664	1/1/2023			0.62027	1/26/2013
-Yu, Anida	30736	Youth	-10.70722	2/11/2027		NY	0.44150	12/5/2026
+Yu, Anida	30736	Youth	-10.70725	2/11/2027		NY	0.44150	12/5/2026
 Yu, Austin	16953	Youth	-2.74719	3/9/2015	Feng Yun Go School	NJ	0.58653	2/28/2015
 Yu, Ben	8726	Adult Full	-2.11000	7/23/1998	Massachusetts Go Association	MA	0.71000	9/1/1997
 Yu, Ben	10694	Adult Full	2.83000	8/9/2001			0.66000	8/1/2001
@@ -16612,7 +16613,7 @@ Zakaria, Rahmat	31601	Complimentary		9/20/2025
 Zakharchuk, Marta	26448	Adult Full	-14.96409	4/16/2027	Upstate SC Go Club	SC	0.34608	6/13/2026
 Zalesak, Andrew	17540	Adult Full	3.72829	6/10/2024	Triangle Go Group	NC	0.40928	6/15/2023
 Zalesak, Matthew	19702	Adult Full	-18.19140	2/16/2013	Triangle Go Group	NC	1.60622	1/15/2012
-Zalesak, Rudy	17571	Adult Full	-19.36393	11/16/2027	Triangle Go Group	NC	1.15425	12/12/2026
+Zalesak, Rudy	17571	Adult Full	-19.36358	11/16/2027	Triangle Go Group	NC	1.15433	12/12/2026
 Zaleski, Allan	12773	Adult Full	-15.23000	6/24/2009		VA	0.50000	2/1/2007
 Zamora, Carlos	14530	Adult Full	-6.43927	4/14/2020	Austin Go Club	TX	0.50431	7/9/2011
 Zamora, Matt	16485	Adult Full	-17.87000	3/31/2009	Univ. of Maryland Go Club	MD	1.08000	4/1/2008
@@ -16649,7 +16650,7 @@ Zeng, Michael	1495	Adult Full	7.15000	5/27/2004		NM	0.24000	1/1/2004
 Zeng, Mike	31534	Youth	6.88700	2/2/2026		CA	0.69607	4/19/2025
 Zeng, Qing	26155	Adult Full	2.76758	10/22/2023	National Go Center	MD	0.51922	10/21/2023
 Zeng, Robert	3794	Adult Full	7.81000	3/5/2009		UT	0.83000	4/1/2008
-Zeng, Shuzhi	30972	Adult Full	2.03089	5/19/2027		NJ	0.19612	12/5/2026
+Zeng, Shuzhi	30972	Adult Full	2.03088	5/19/2027		NJ	0.19612	12/5/2026
 Zeng, Sicheng	16282	Adult Full	-3.95041	6/11/2013		NC	0.42986	8/5/2012
 Zeng, Wenyi	11559	Tournament Pass	3.50000	4/20/2003		PA	0.59000	2/1/2003
 Zeng, Yingsheng	24026	Complimentary	4.72613	1/1/2023			0.49393	7/22/2018
@@ -16682,7 +16683,7 @@ Zhang, Angelina	21232	Youth	-21.64640	5/15/2017		NC	0.79790	5/15/2016
 Zhang, Angie	25413	Youth		2/2/2024		IL		
 Zhang, Anthony	18515	Adult Full	-15.00296	2/5/2012		CO	1.02195	6/11/2011
 Zhang, Arror	30182	Tournament Pass	-30.74253	5/23/2023		CA	0.83157	4/15/2023
-Zhang, Arrow	30394	Youth	-10.15644	8/24/2027	Tech Time Go Club	CA	0.33247	11/22/2026
+Zhang, Arrow	30394	Youth	-10.15647	8/24/2027	Tech Time Go Club	CA	0.33247	11/22/2026
 Zhang, Austin	16283	Adult Full	-29.62000	7/9/2008		NC	2.18000	4/1/2008
 Zhang, Benjamin	32793	Adult Full	-14.87988	8/23/2027	East Bay Go Players	CA	0.94491	9/5/2026
 Zhang, Bin	30093	Complimentary		9/29/2023		GD		
@@ -16697,10 +16698,10 @@ Zhang, Boyao	20529	Youth	-12.30782	4/3/2014			1.20164	2/16/2013
 Zhang, Brady	31865	Youth	7.82349	12/8/2025			0.52647	7/13/2025
 Zhang, Changsong	6203	Adult Full	1.93000	12/28/1995	Austin Go Club	TX	0.49000	3/1/1995
 Zhang, Chao	23068	Adult Full	3.42995	1/8/2019		CA	0.51706	4/1/2017
-Zhang, Chao	31502	Adult Full	-7.06196	1/31/2027	Tech Time Go Club	CA	0.64814	11/22/2026
+Zhang, Chao	31502	Adult Full	-7.06190	1/31/2027	Tech Time Go Club	CA	0.64814	11/22/2026
 Zhang, Charles	15588	Adult Full	-23.23000	6/24/2008	Feng Yun Go School	NJ	0.71000	4/1/2008
 Zhang, Charlie	8561	Adult Full	2.97000	9/13/2004	Houston Go Club	TX	0.26000	8/1/2004
-Zhang, Chase	31580	Youth	-5.60788	2/12/2027	Tech Time Go Club	CA	0.45917	11/28/2026
+Zhang, Chase	31580	Youth	-5.60790	2/12/2027	Tech Time Go Club	CA	0.45917	11/28/2026
 Zhang, Chen	25610	Adult Full	6.68330	9/27/2024	Triangle Go Group	NC	0.60433	9/30/2023
 Zhang, chen hui	24881	Youth	-3.89732	10/17/2024	New York Go Association	NY	0.42847	4/21/2024
 Zhang, Cheng	22771	Adult Full	7.94934	6/28/2017		NJ	0.47154	7/31/2016
@@ -16712,11 +16713,11 @@ Zhang, Colin	20811	Youth	-16.40609	1/16/2016		CT	0.61247	1/29/2015
 Zhang, Connie	21843	Youth	-26.90660	4/19/2016	Syracuse Go Club	NY	1.14716	4/16/2016
 Zhang, Daniel	13095	Adult Full	-29.54000	6/13/2007	Evanston Go Club	IL	0.44000	7/1/2006
 Zhang, Daniel	31555	Youth		2/6/2026		CA		
-Zhang, Dash	25537	Youth	3.96442	7/11/2037	Tech Time Go Club	CA	0.19234	11/28/2026
+Zhang, Dash	25537	Youth	3.96443	7/11/2037	Tech Time Go Club	CA	0.19234	11/28/2026
 Zhang, Dash	31438	Youth		1/4/2026		CA		
 Zhang, David	7327	Tournament Pass	-3.17000	7/28/1994			0.54000	9/1/1994
 Zhang, Dawei	21980	Tournament Pass	5.18054	7/28/2015		CA	0.64872	7/17/2015
-Zhang, Dawei	32393	Adult Full	3.73487	2/27/2027	Tech Time Go Club	CA	0.76271	11/22/2026
+Zhang, Dawei	32393	Adult Full	3.73496	2/27/2027	Tech Time Go Club	CA	0.76271	11/22/2026
 Zhang, De Wu	13797	Tournament Pass	7.69000	8/19/2005		ON	0.41000	9/1/2005
 Zhang, Derek	23869	Youth	-25.78765	4/15/2019		NC	1.16711	4/22/2018
 Zhang, Diana	25648	Youth		11/16/2022		CA		
@@ -16824,7 +16825,7 @@ Zhang, Li	21765	Complimentary	10.30955	1/1/2023			0.74346	2/14/2015
 Zhang, Libo	10517	Tournament Pass	-4.28000	11/12/2001		TX	0.40000	11/1/2001
 Zhang, Ling	17085	Adult Full	-19.33000	1/5/2010		CA	1.03000	2/1/2009
 Zhang, Ling Wen	5074	Adult Full	4.56000	2/28/1998	Davis/Sacramento Go Club	CA	0.56000	3/1/1997
-Zhang, Lingwen	31187	Adult Full	3.95436	8/30/2027		CA	0.17504	11/28/2026
+Zhang, Lingwen	31187	Adult Full	3.95438	8/30/2027		CA	0.17504	11/28/2026
 Zhang, Lionel	10460	Adult Full	6.47943	6/28/2024	Feng Yun Go School	CA	0.59200	8/1/2022
 Zhang, Lisa	16941	Tournament Pass	1.21000	11/3/2008			0.53000	7/1/2009
 Zhang, Liyin	25027	Youth	4.40731	3/18/2025			0.43822	2/15/2025
@@ -16848,7 +16849,7 @@ Zhang, Qi	30975	Tournament Pass	-17.50420	6/5/2024			1.32270	5/4/2024
 Zhang, Qi	31687	Adult Full	-7.16513	4/10/2026	San Francisco Go Club	CA	0.81680	4/19/2025
 Zhang, Qi	32819	Adult Full		9/5/2027		NJ		
 Zhang, Qing	10872	Adult Full	6.40000	1/11/2003	Seattle AGA Chapter	WA	0.75000	8/1/2001
-Zhang, Qingbo	22896	Adult Full	4.82775	2/27/2027	NOVA Go Club	VA	0.12127	12/12/2026
+Zhang, Qingbo	22896	Adult Full	4.82783	2/27/2027	NOVA Go Club	VA	0.12127	12/12/2026
 Zhang, Rain Xu	25656	Youth	-24.80038	11/23/2035	San Diego Go Club	CA	1.31675	5/15/2022
 Zhang, Ren	25023	Tournament Pass	1.29825	1/14/2020			0.75990	10/26/2019
 Zhang, Ren	30917	Adult Full	-2.66086	4/12/2025		CA	0.86624	4/13/2024
@@ -16879,7 +16880,7 @@ Zhang, Sunny Xu	25658	Youth	-26.57548	11/23/2037	San Diego Go Club	CA	0.91717	5/
 Zhang, Suqin	31512	Youth		1/25/2027		WA		
 Zhang, Tian-Ming	6348	Tournament Pass	2.30000	5/28/1993			0.72000	9/1/1993
 Zhang, Tianyang	22325	Adult Full	6.09781	2/4/2017		NY	0.57630	7/17/2019
-Zhang, Tianyang	32750	Youth	4.77164	8/7/2027		MA	0.38304	10/1/2026
+Zhang, Tianyang	32750	Youth	4.72925	8/7/2027		MA	0.35474	11/1/2026
 Zhang, Tianyuan	22817	Youth	6.24981	7/31/2027		IA	0.23263	7/25/2026
 Zhang, Tina	9253	Adult Full	2.57073	5/21/2026		NV	0.68665	2/13/2016
 Zhang, Tingwen	21569	Youth	5.01990	1/7/2019		NY	0.64665	2/28/2015
@@ -16906,7 +16907,7 @@ Zhang, Xiaoyong	18632	Adult Full	-1.31862	2/13/2012	Atlanta Go Club	GA	0.66422	2
 Zhang, Xiayang	21996	Youth	-10.23616	8/1/2017	Southern California Chinese Go Club	CA	0.41458	10/22/2016
 Zhang, Xiecongxiao	31571	Youth		2/9/2026		CA		
 Zhang, Xihan	20046	Adult Full	3.84692	7/27/2013		MA	0.75165	7/12/2012
-Zhang, Xilong	31372	Adult Full	-1.89438	11/19/2027		TX	0.27020	11/7/2026
+Zhang, Xilong	31372	Adult Full	-1.89449	11/19/2027		TX	0.27020	11/7/2026
 Zhang, Xinyi	25916	Adult Full	2.92633	4/30/2023		IL	0.89840	5/14/2022
 Zhang, Xiuyuan	32516	Complimentary	-13.44452	10/23/2026			0.62217	7/25/2026
 Zhang, Xueming	32515	Complimentary	-12.78181	10/23/2026			0.73771	7/25/2026
@@ -16982,7 +16983,7 @@ Zhao, John	10487	Adult Full	-4.36494	2/21/2020		MD	0.32322	2/15/2019
 Zhao, Ju	13489	Adult Full	6.23855	9/23/2013		WA	0.31614	4/14/2012
 Zhao, Junhong	9058	Tournament Pass	2.80000	3/19/1999		MI	0.54000	6/1/1999
 Zhao, Junqi	23473	Complimentary	1.35346	1/1/2023			0.58271	8/6/2017
-Zhao, Kai	30925	Youth	-8.97662	4/14/2027	Western Mass. Go Club	NY	0.52726	12/5/2026
+Zhao, Kai	30925	Youth	-8.97661	4/14/2027	Western Mass. Go Club	NY	0.52726	12/5/2026
 Zhao, Kaiyan	31576	Youth	4.03843	2/10/2026		TX	0.68951	2/15/2025
 Zhao, Kelley	14799	Adult Full	-2.89000	3/8/2010	Feng Yun Go School	NJ	0.38000	10/1/2009
 Zhao, Kevin	15034	Adult Full	-22.75000	10/20/2009	Feng Yun Go School	NJ	1.17000	3/1/2008
@@ -17105,7 +17106,7 @@ Zhou, Andy	30843	Youth	-8.49304	1/26/2027		CA	0.47687	10/23/2026
 Zhou, Angel	24128	Youth	1.67725	11/30/2026	San Diego Go Club	CA	0.21760	11/28/2026
 Zhou, Anna	23082	Youth	-9.60858	7/13/2027	San Diego Go Club	CA	0.19794	11/28/2026
 Zhou, Brandon	18587	Youth	6.29863	1/12/2027	Atlanta Go Club	GA	0.52478	7/13/2025
-Zhou, Brian	32963	Youth	4.52656	11/13/2027		CA	0.52954	11/28/2026
+Zhou, Brian	32963	Youth	4.52658	11/13/2027		CA	0.52955	11/28/2026
 Zhou, Charlotte	26233	Youth	-18.39582	11/29/2025	San Diego Go Club	CA	0.49300	11/30/2024
 Zhou, chuxiang	22480	Tournament Pass	2.48807	3/18/2017	Massachusetts Go Association		0.61110	11/16/2019
 Zhou, Daniel	31690	Complimentary	6.90248	10/28/2026		ON	0.38127	8/17/2025
@@ -17165,7 +17166,7 @@ Zhou, Yansong	10535	Adult Full	7.49881	10/7/2017		NJ	0.81544	9/26/2015
 Zhou, Yao	17610	Adult Full	6.22832	7/2/2010		NY	0.76900	4/17/2010
 Zhou, Yi	6342	Adult Full	-1.10000	10/28/1996		DE	0.75000	12/1/1996
 Zhou, Yi	25942	Adult Full	4.97475	6/23/2026		FL	0.41521	7/13/2025
-Zhou, Yixian	11816	Adult Full	5.92299	11/29/2026	San Diego Go Club	CA	0.17282	11/28/2026
+Zhou, Yixian	11816	Adult Full	5.92300	11/29/2026	San Diego Go Club	CA	0.17282	11/28/2026
 Zhou, Yuan	4566	Adult Full	6.03799	5/31/2028	XYZ Private Go Group	MD	0.51787	11/14/2026
 Zhou, Yuanjing	11283	Adult Full	4.16000	9/1/2005	Triangle Go Group	NC	0.55000	10/1/2004
 Zhou, Zexin	20874	Adult Full	7.66556	10/27/2015		WA	0.70365	10/19/2013
@@ -17247,7 +17248,7 @@ Zhuang, Ethan	20248	Adult Full	-8.81860	10/21/2017			0.45207	10/15/2016
 Zhuang, Guozhong	13593	Adult Full	5.86997	10/15/2018	Portland Go Club	OR	0.46779	10/15/2016
 Zhuang, Jack	30533	Adult Full	-10.79788	10/26/2027	Gotham Go Group	NJ	0.18653	9/12/2026
 Zhuang, Jun	25682	Adult Full		12/16/2022	Mason Go Club	OH		
-Zhuang, Kyrie	32570	Youth	-21.82282	5/2/2027		CA	0.68262	11/22/2026
+Zhuang, Kyrie	32570	Youth	-21.82283	5/2/2027		CA	0.68262	11/22/2026
 Zhuang, Min	31158	Adult Full	-3.50539	9/18/2027		MN	0.48847	10/10/2026
 Zhuang, Timothy	32967	Adult Full		11/15/2027		PA		
 Zhuang, Vincent	13597	Adult Full	6.45476	10/31/2019	Portland Go Club	OR	0.51126	2/10/2019
@@ -17263,7 +17264,7 @@ Zierk, Steven	21255	Tournament Pass	2.79778	10/9/2023		CA	1.05423	8/25/2023
 Zihang, Ruan	10723	Tournament Pass	5.58000	9/26/2001		CA	0.61000	10/1/2001
 Zihe, Zack	12819	Adult Full	-16.83000	7/26/2005		CA	0.98000	8/1/2004
 Zilber, Steven	9666	Adult Full	-10.48309	8/10/2027	Cleveland Go Club	OH	0.25491	6/28/2026
-Ziller, Jasper	20842	Adult Full	-5.87088	3/14/2027	Maine Go	VT	0.26377	11/21/2026
+Ziller, Jasper	20842	Adult Full	-5.87086	3/14/2027	Maine Go	VT	0.26377	11/21/2026
 Zimangi, Marcell	14339	Adult Full	-26.13000	3/12/2007		NJ	1.07000	3/1/2006
 Zimmer, J. Adrian	3520	Adult Full	-6.96000	6/30/2005		OK	0.38000	9/1/2003
 Zimmerbaum, Stephen	4907	Adult Full	-8.00000	3/31/2000	Princeton Go Club	NJ	0.62000	3/1/1997
