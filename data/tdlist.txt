@@ -9652,7 +9652,7 @@ Mason, Joshua	9122	Adult Full	-5.51000	1/20/2002		IL	0.88000	2/1/2001
 Mason, Rafiya	11985	Adult Full	-21.91000	7/29/2005		VA	6.88000	8/1/2004
 Mason, Sean	11644	Adult Full	3.25000	2/7/2006		IL	0.33000	9/1/2004
 Mason, Tommaso	18261	Adult Full	-8.14988	7/15/2011	Springs Go Club	CO	0.68852	2/5/2011
-Mason-Cleary, Benjamin	31428	Adult Full	-8.75112	12/28/2026		OH	0.92654	3/28/2026
+Mason-Cleary, Benjamin	31428	Adult Full	-8.75112	12/28/2027		OH	0.92654	3/28/2026
 Masorn, Dave	32509	Complimentary		10/23/2026				
 Massaro, Cory	10543	Tournament Pass	-20.82000	5/27/2001		OH	1.07000	5/1/2001
 Massey, Jake	32169	Youth	-12.30788	10/30/2026		IL	0.60059	10/24/2026
