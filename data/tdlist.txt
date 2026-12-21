@@ -4873,6 +4873,7 @@ Hall, T Mark	4494	Adult Full	4.48306	3/18/2018			0.34079	7/31/2011
 Halleck-Dube, Connor	30879	Adult Full	-5.63339	4/3/2025	East Bay Go Players	CA	0.67791	11/17/2024
 Haller, Tim	21194	Tournament Pass	-7.29765	5/10/2015		VT	0.63698	5/21/2017
 Hallonquist, Bert	18743	Adult Full	6.11190	9/12/2014	Seattle AGA Chapter	VT	0.32674	1/5/2014
+Hallows, Jay	32996	Adult Full		12/19/2027		AZ		
 Hallquist, Aaron	24082	Adult Full	-7.50932	9/9/2025	Albuquerque Go	NM	0.87852	11/23/2019
 Halls, Mark	21828	Adult Full	-20.05143	4/18/2016	San Diego Go Club	CA	1.81766	4/19/2015
 Halperin, David	21334	Adult Full	-7.63485	8/13/2017		MA	0.37520	8/3/2016
@@ -5936,7 +5937,7 @@ Huang, Zongren	18562	Youth	-13.86903	1/22/2019		CA	0.46687	3/3/2018
 Huang, Zunding	32497	Adult Full	6.05569	4/17/2027	Charlotte Go Club	NC	0.83751	4/18/2026
 Hubbard, Andrew	15063	Adult Full	-1.25000	12/29/2008		IL	0.30000	5/1/2009
 Hubbard, Drew	31595	Adult Full	-27.67162	2/18/2027	Jacksonville Go Club	FL	2.20345	9/27/2025
-Hubbard, Rick	32326	Adult Full		1/28/2027		CA		
+Hubbard, Rick	32326	Adult Full		1/28/2028		CA		
 Hubbard, Stephen	24607	Adult Full	-15.77869	10/2/2023	Seattle AGA Chapter	WA	0.55134	1/5/2020
 Hubbell, Rick	6608	Adult Full	6.43000	6/7/2004	Seattle AGA Chapter	WA	0.35000	4/1/2003
 Hubble, Patrick	30277	Adult Full		5/23/2026	Hill City Go Club	VA		
@@ -14281,6 +14282,7 @@ Tsai, Robert	6070	Adult Full	5.90000	7/28/1996		MA	0.00000	11/15/1992
 Tsai, Simon	19996	Adult Full	-1.12843	6/8/2013		VA	0.69671	6/16/2012
 Tsai, Tevis	21013	Adult Full	-1.84860	1/21/2027	GWRM Baltimore Go Club	MD	0.28541	7/25/2026
 Tsai, Tiffany	9149	Adult Full	4.54000	9/20/2006		CA	0.26000	8/1/2006
+Tsai, Yu-Chen	32997	Youth		12/19/2027		AZ		
 Tsalyuk, Alexander	20325	Adult Full	-27.98777	12/16/2013		CO	1.28588	11/2/2013
 Tsang, Lawrence	10242	Adult Full	-12.22000	3/20/2002		NY	0.81000	12/1/2000
 Tsao, Aiden	31306	Youth	-17.55413	10/20/2025	Houston Go Club	TX	0.73862	11/2/2024
@@ -15038,7 +15040,7 @@ Wang, Yuan Xi	7935	Tournament Pass	5.13000	1/28/1996			0.54000	3/1/1996
 Wang, Yuan Yuan	12157	Adult Full	-7.64000	10/7/2004		NJ	0.75000	12/1/2003
 Wang, Yuanhao	30047	Adult Full	-1.69470	4/4/2026		NJ	0.69741	5/3/2025
 WANG, YUAN-JYUN	31770	Complimentary	10.28562	11/5/2025			0.72356	7/13/2025
-Wang, Yuda	31301	Youth	-5.83251	11/29/2026	Arizona Go Club	AZ	0.58838	11/29/2025
+Wang, Yuda	31301	Youth	-5.83251	12/19/2027		AZ	0.58838	11/29/2025
 Wang, YueQi	30404	Adult Full	-14.96561	8/25/2024		NC	0.40275	7/23/2024
 Wang, Yujie	30283	Youth		5/28/2027		TN		
 Wang, Yulun	24271	Tournament Pass	-1.44987	11/9/2018		IL	0.86689	11/10/2018
