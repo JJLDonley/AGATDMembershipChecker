@@ -623,7 +623,7 @@ Bass, Steven	23902	Adult Full	-18.93062	5/1/2020		MI	0.93348	10/27/2018
 Bassett, Ben	12423	Tournament Pass	-14.47000	1/26/2010		MD	1.20000	12/1/2009
 Bassett, Cody	32914	Tournament Pass	-9.38376	11/20/2026		NM	0.98242	10/24/2026
 Bast, Radovan	25172	Adult Full		6/6/2021				
-Batchelor, Egl	3595	Adult Full	-5.21049	1/10/2027	Bay Area Go Players Assoc.	OR	0.47453	7/23/2024
+Batchelor, Egl	3595	Adult Full	-5.21049	1/10/2028	Bay Area Go Players Assoc.	OR	0.47453	7/23/2024
 Bateman, Keith Alex	25265	Adult Full	-6.15395	7/28/2025		IL	0.39605	5/27/2023
 Bates, Mako	31037	Adult Full	-5.85895	8/16/2027	Maine Go	ME	0.31068	8/23/2026
 Bates, Marcus	22288	Adult Full	-2.54842	1/7/2022		IL	0.60426	9/9/2017
