@@ -4001,7 +4001,7 @@ Frank, Paul	8598	Tournament Pass	-15.70000	5/28/1997			1.12000	6/1/1997
 Frank, Randall	18541	Adult Full	-22.71981	12/11/2011		NY	0.67888	2/26/2011
 Frank, Valentin	23145	Adult Full		7/26/2021		MA		
 Frank, William	30026	Adult Full		3/15/2024	Bay Area Go Players Assoc.	CA		
-Frankel, David	4146	Adult Full	-1.71659	1/11/2027	Oakland County Go Club	MI	0.19441	10/24/2026
+Frankel, David	4146	Adult Full	-1.71659	1/11/2028	Oakland County Go Club	MI	0.19441	10/24/2026
 Frankel Choi, Danielle	17448	Adult Full	-20.92000	4/20/2010		CA	0.93000	6/1/2009
 Frankel-Goldwater, Lee	12210	Adult Full	1.43000	12/8/2007		NY	0.45000	9/1/2007
 Frankhauser, Will	11832	Adult Full	-21.43000	9/2/2004		CA	1.73000	6/1/2003
@@ -4346,7 +4346,7 @@ Gerwig, Jake	13178	Adult Full	-34.59000	1/25/2006		CO	2.56000	2/1/2005
 Gessner, Chad	24994	Adult Full	-4.78997	5/19/2027	West Michigan Go Club	MI	0.31859	10/26/2025
 Geuns-Meyer, Hans	16653	Adult Full	-1.50000	6/5/2009		MA	0.99000	6/1/2008
 Geus, Jeremy	15783	Tournament Pass	-4.55000	9/17/2007			0.53000	10/1/2007
-Gherman, Sorin	10100	Adult Full	6.05613	11/27/2026	Seattle AGA Chapter	WA	0.51706	12/9/2023
+Gherman, Sorin	10100	Adult Full	6.05613	12/21/2027	Seattle AGA Chapter	WA	0.51706	12/9/2023
 Ghizzoni, Jack	17084	Tournament Pass	-22.94000	1/8/2009		CA	1.09000	2/1/2009
 Ghorbani, Chris	21875	Adult Full		7/15/2022		AP		
 Ghosal, Rahul	31160	Adult Full	-4.32000	8/18/2026	Gotham Go Group	NY	0.41048	11/8/2025
@@ -7362,7 +7362,7 @@ Koch, Tim	8438	Adult Full	-19.81000	2/28/1998		PA	1.52000	6/1/1997
 Koch Jr., Lester	7990	Adult Full	-22.66000	3/28/1997		PA	2.35000	6/1/1997
 Kochis, Andrew	5960	Adult Full	-11.02000	6/30/2010		AL	0.42000	9/1/2003
 Kochis, Daniel	6998	Adult Full	-28.11000	5/28/1995	Houston Go Club	TX	0.90000	6/1/1994
-Kochman, Fred	4044	Adult Full	-6.37000	12/22/2026	Princeton Go Club	NJ	0.60000	3/1/2000
+Kochman, Fred	4044	Adult Full	-6.37000	12/21/2027	Princeton Go Club	NJ	0.60000	3/1/2000
 Kochmann, Lynette	13636	Adult Full	-23.85000	6/5/2006		CA	0.96000	9/1/2005
 Kodama, Minoru	6322	Adult Full	-4.10000	3/28/1994		IL	0.00000	1/15/1994
 Koegel, Daniel	21624	Adult Full	-9.29102	2/3/2018		CO	0.92085	3/2/2016
@@ -9441,7 +9441,7 @@ Mahoney, Dennis	11974	Adult Full	-7.63674	6/23/2026	Danger Monkey Go Club	CO	0.3
 Mai, Barry	14782	Adult Full	-21.02000	10/14/2007	Evanston Go Club	IL	0.96000	10/1/2006
 Mai, Cat	22937	Adult Full	-2.76345	3/24/2027	Massachusetts Go Association	NY	0.68747	11/14/2026
 Maia, Joe	3856	Adult Full	-2.97070	2/20/2027	GWRM Baltimore Go Club	MD	0.33214	5/25/2019
-Maier, Billy	16731	Adult Full	-2.41998	12/30/2026	Albuquerque Go	NM	0.31528	10/24/2026
+Maier, Billy	16731	Adult Full	-2.41998	12/30/2027	Albuquerque Go	NM	0.31528	10/24/2026
 Maier, Henry	17259	Tournament Pass	-18.02000	3/17/2009	Portland Go Club		1.90000	3/1/2009
 Mailing, Ian	11857	Adult Full	-3.31000	5/19/2004		MI	0.74000	6/1/2003
 Maines, Scott	6707	Adult Full	-4.60000	10/28/1994		CA	0.00000	1/15/1994
@@ -12643,7 +12643,7 @@ Serra, Gabriel	13660	Adult Full	-25.52000	10/17/2006		CA	3.23000	6/1/2005
 Sert, Alton	11194	Adult Full	-20.84000	7/25/2003		MA	1.98000	8/1/2002
 Sesma, Angel	31632	Complimentary		6/12/2026		CDM		
 Setterstrom, Christopher	25321	Adult Full		10/8/2023	Tampa Go Club	TX		
-Setti, Rodrigo	32280	Adult Full	-14.99774	1/10/2027		IL	0.50503	10/24/2026
+Setti, Rodrigo	32280	Adult Full	-14.99774	1/10/2028		IL	0.50503	10/24/2026
 Seuk, Iljing	10859	Adult Full	5.65000	1/11/2003	Seattle AGA Chapter	WA	0.91000	2/1/2002
 Severns, Curtis	6155	Tournament Pass	-12.00000	12/28/1979			0.00000	11/15/1992
 Sewell, David	22327	Adult Full	-24.00054	2/5/2017		AR	1.56936	2/13/2016
