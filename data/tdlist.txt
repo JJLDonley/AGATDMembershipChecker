@@ -1440,7 +1440,7 @@ Cao, Fengli	18638	Adult Full	2.88493	2/13/2012	Atlanta Go Club	GA	0.50659	6/11/2
 Cao, Guoliang	10314	Tournament Pass	6.23054	1/2/2008		NJ	0.77190	2/28/2015
 Cao, Guoqian	30806	Youth	-8.26267	3/8/2027	Tech Time Go Club	CA	0.83152	10/11/2025
 Cao, Guorui	30780	Youth	-2.67083	2/24/2027	Tech Time Go Club	CA	0.45463	10/11/2025
-Cao, Guyang	31423	Adult Full	5.60111	12/24/2026	University of Wisconsin GO Club	WI	0.46749	10/24/2026
+Cao, Guyang	31423	Adult Full	5.60111	12/24/2027	University of Wisconsin GO Club	WI	0.46749	10/24/2026
 Cao, Hengning	30123	Adult Full	4.46164	4/9/2024		NY	0.65826	4/15/2023
 Cao, Jasper	30846	Youth	-7.25077	3/23/2025	Tech Time Go Club	CA	0.95189	3/31/2024
 Cao, Jingya	30545	Adult Full	5.93246	10/28/2026	San Diego Go Club	CA	0.30640	1/11/2025
@@ -12113,7 +12113,7 @@ Rosenblum, Steven	15196	Adult Full	-3.11134	10/19/2014	Ventura County Go Club	CA
 Rosenbusch, Doris	7017	Adult Full	-20.83000	9/30/1998		MI	0.66000	9/1/1993
 Rosenfeld, Melvin	651	Adult Full	-1.30914	5/27/2020		CA	0.78093	7/31/2011
 Rosenstein, David	8365	Adult Full	-11.42000	3/15/2018			0.42000	3/1/1999
-Rosenthal, Alan	32256	Adult Full		12/22/2026	San Diego Go Club	CA		
+Rosenthal, Alan	32256	Adult Full		12/23/2027	San Diego Go Club	CA		
 ROSENTHAL, DANIEL	32905	Adult Full		10/16/2027		WA		
 Rosenthal, Rainer	22739	Complimentary	-7.18048	1/1/2023			0.36102	7/31/2016
 Roshan Eisner, Eric	19811	Adult Full	-2.99881	4/2/2027	San Francisco Go Club	CA	0.45119	10/23/2026
@@ -14087,7 +14087,7 @@ Thomason, Jason	24631	Adult Full	4.13955	4/15/2027	Danger Monkey Go Club	CO	0.44
 Thompson, Andre	18501	Adult Full	-23.01367	11/16/2011		UT	0.78302	4/15/2011
 Thompson, Avery	19803	Adult Full	-4.73507	9/30/2019	Empty Sky Go Club	NY	0.48638	9/30/2017
 Thompson, Barrett	32123	Adult Full	-20.50354	10/16/2026	Atlanta Go Club	GA	2.47639	10/19/2025
-Thompson, Bill	13123	Adult Full	-13.50396	1/2/2027		BC	0.33347	10/7/2018
+Thompson, Bill	13123	Adult Full	-13.50396	1/2/2028		BC	0.33347	10/7/2018
 Thompson, Brock	15388	Adult Full	-35.54000	4/2/2008	Syracuse Go Club	NY	0.79000	9/1/2008
 Thompson, Bryan Nels	26192	Adult Full	-12.10215	11/4/2025		NY	0.58901	4/13/2024
 Thompson, Carrie	17823	Adult Full	-3.37139	10/16/2010		UT	0.84293	2/25/2012
