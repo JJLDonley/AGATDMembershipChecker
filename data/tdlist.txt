@@ -6810,7 +6810,7 @@ Keithley, Tyler	17863	Adult Full		4/30/2025	Southwest Missouri Go Club	MO
 Kelleher, Joanne	9247	Adult Full	-18.17000	3/27/2004	Santa Monica Go Club	CA	0.41000	7/1/2002
 Keller, Mark	22796	Adult Full	-17.43987	9/14/2024	Pasadena Go Club	CA	0.78067	10/22/2016
 Kelley, Bob	9046	Adult Full	-19.28000	3/20/1999	Seattle AGA Chapter	WA	2.27000	6/1/1998
-Kelley, Evan	32002	Adult Full	-15.25174	1/6/2027		MA	0.52415	9/5/2026
+Kelley, Evan	32002	Adult Full	-15.25174	1/6/2028		MA	0.52415	9/5/2026
 Kelley, Jason	31456	Adult Full		1/9/2026		CO		
 Kelley, Joel	12659	Adult Full	-30.46000	5/22/2005	Corvallis Go Club	OR	2.59000	6/1/2004
 Kelley, Martin	12097	Adult Full	-9.63770	5/30/2027	Ghost City Go	NC	0.31578	9/26/2026
@@ -16001,6 +16001,7 @@ Xu, Zhaoxuan	7873	Adult Full	3.22000	11/24/2001		NY	0.51000	12/1/2000
 Xu, Zhengang	8224	Adult Full	2.04000	9/28/1997		IL	1.28000	12/1/1996
 Xu, Zhigang	10813	Tournament Pass	4.63000	2/13/2002			0.61000	1/1/2002
 Xu, Zhigang	10925	Tournament Pass	4.78000	2/24/2002			0.58000	2/1/2002
+Xu, Zhiyou	32998	Youth		12/23/2027		MA		
 Xu, Ziren	2111	Tournament Pass	7.12000	5/28/1996		NJ	0.52000	6/1/1996
 Xu, ziting	24974	Adult Full	-10.73071	12/6/2020	New York Go Association	NY	0.79933	2/8/2020
 Xuan, Jun	23624	Tournament Pass	-31.99760	11/11/2017			0.93347	10/21/2017
