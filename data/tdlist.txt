@@ -491,7 +491,7 @@ Baker, William	26350	Adult Full	-20.34000	1/24/2024	Austin Go Club	TX	0.64000	7/
 Bakke, Mark	23740	Tournament Pass	-15.67204	2/14/2020		TX	0.79574	2/16/2019
 Bakker, Feite	15665	Adult Full	-1.68000	7/13/2010		DC	0.42000	9/1/2009
 Bakker, Oepke	9199	Tournament Pass	-1.98000	8/4/1998			0.74000	9/1/1998
-Balay, Meijke	22905	Adult Full	2.21508	1/5/2027	Salt Lake Go Club	CA	0.31701	8/3/2026
+Balay, Meijke	22905	Adult Full	2.21508	1/5/2028	Salt Lake Go Club	CA	0.31701	8/3/2026
 Balci, Alper	26199	Adult Full	-1.41550	9/5/2027	Columbus Go Club	OH	0.43257	3/28/2026
 Baldridge, Ethan	12100	Adult Full	2.18821	3/13/2018			0.38002	7/16/2011
 Baldwin, Fred	4917	Adult Full	-9.26627	8/31/2027		PA	0.50762	7/22/2018
@@ -7940,7 +7940,7 @@ Lee, Hyunho	31882	Complimentary		12/16/2025		SL
 Lee, Ian	32162	Youth	-4.75325	10/27/2027	Univ. of Maryland Go Club		0.86702	9/12/2026
 Lee, Im Bong	10394	Tournament Pass	-3.45000	2/28/2001			0.71000	3/1/2001
 Lee, In Chul	6992	Adult Full	2.47000	5/28/1995		CA	0.59000	6/1/1994
-Lee, Inha	30722	Youth	-6.24167	2/4/2027	National Go Center	MD	0.50366	10/17/2026
+Lee, Inha	30722	Youth	-6.24167	2/4/2028	National Go Center	MD	0.50366	10/17/2026
 Lee, Inho	8048	Tournament Pass	2.50000	5/28/1996			0.73000	6/1/1996
 Lee, Iris Nan	25598	Adult Full	-26.60095	8/29/2022	San Diego Go Club	CA	2.14045	8/29/2021
 Lee, Ja	19366	Tournament Pass	2.10480	10/11/2011	Atlanta Go Club		0.64754	10/1/2011
@@ -7978,7 +7978,7 @@ Lee, Joon	8078	Adult Full	-3.84000	11/30/1998		WA	0.56000	6/1/1998
 Lee, Joon	21181	Adult Full	4.24706	5/10/2015		VA	0.65116	4/26/2014
 Lee, Joon	22176	Adult Full	-5.43049	10/3/2026	Univ. of Maryland Go Club	MD	0.52927	5/26/2018
 Lee, Joongul	7625	Adult Full	3.05000	4/28/1996		TX	0.38000	3/1/1996
-Lee, Joonha	30721	Youth	-3.44845	2/4/2027	National Go Center	MD	0.26393	10/17/2026
+Lee, Joonha	30721	Youth	-3.44845	2/4/2028	National Go Center	MD	0.26393	10/17/2026
 Lee, Jooyoung	9041	Adult Full	4.05000	3/19/1999		NY	0.90000	6/1/1998
 Lee, Joseph	5739	Adult Full	-9.70000	12/28/1992		NJ	0.00000	11/15/1992
 Lee, Joshua	14474	Adult Full	5.40702	10/7/2022	National Go Center	VA	0.43634	8/1/2022
@@ -13199,7 +13199,7 @@ Sohn, John	10863	Adult Full	3.80000	1/11/2003	Seattle AGA Chapter	WA	0.88000	10/
 Sohn, Joon	10412	Tournament Pass	1.46000	2/28/2001			0.60000	3/1/2001
 Sokolowski, James	24039	Adult Full	-13.27543	8/7/2020	Houston Go Club	TX	0.74794	2/15/2020
 Sokolowski, Robert	19772	Adult Full	-19.49026	3/1/2013			1.21996	2/25/2012
-Solberg, Richard	3833	Adult Full	-3.10334	1/5/2027	Evanston Go Club	IL	0.20580	10/24/2026
+Solberg, Richard	3833	Adult Full	-3.10334	1/5/2028	Evanston Go Club	IL	0.20580	10/24/2026
 Soletti, Ramon	6485	Tournament Pass	3.00000	5/28/1993			0.75000	9/1/1993
 Soley, Aaron	18275	Tournament Pass	-4.02073	6/12/2026	Evanston Go Club	IL	0.32975	5/23/2026
 Soley, Juliet	24885	Youth	-21.74305	10/19/2020	Evanston Go Club	IL	0.81067	11/9/2019
@@ -14927,7 +14927,7 @@ Wang, Po-Hsiang	31596	Adult Full		2/18/2026		MA
 Wang, Po-Jen	21853	Adult Full	2.47967	5/9/2019		NJ	0.49214	5/19/2018
 Wang, Preston	24225	Youth	-4.58236	9/19/2023	San Diego Go Club	CA	0.50727	9/25/2022
 Wang, Prince	22553	Tournament Pass	-33.55334	4/16/2016			2.39146	3/5/2016
-Wang, Puzhu	32320	Adult Full	6.46635	1/26/2027		MI	0.40217	5/23/2026
+Wang, Puzhu	32320	Adult Full	6.46635	1/26/2028		MI	0.40217	5/23/2026
 Wang, Qiang	13616	Adult Full	-1.89000	5/31/2008		NY	0.61000	10/1/2005
 Wang, Qin Ying	24452	Adult Full	-4.56964	2/13/2020			0.78325	2/10/2019
 Wang, Qing Dan	20478	Adult Full	-8.81987	3/9/2017		NJ	0.71028	3/19/2016
@@ -16571,6 +16571,7 @@ Yuan, Sidney	2211	Adult Full	1.21000	7/10/2021		CA	0.87000	9/1/2003
 Yuan, Tianjun	19304	Adult Full	-1.03906	10/26/2012		MA	0.97458	8/27/2011
 Yuan, Tiantian	20583	Adult Full	3.49567	8/3/2014			0.50606	7/14/2013
 Yuan, Vincent	20882	Tournament Pass	1.48904	10/30/2013		MA	0.63392	10/20/2013
+yuan, weihua	32999	Adult Full		12/25/2027	Salt Lake Go Club	UT		
 Yuan, William	25715	Youth		2/6/2023	San Francisco Go Club	CA		
 Yuan, Yanhua	20475	Adult Full	-21.05393	3/6/2015		NJ	2.24754	3/2/2013
 Yuan, Yijun	30455	Adult Full		10/2/2024	Evanston Go Club	IL		
