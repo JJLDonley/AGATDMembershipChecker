@@ -6407,7 +6407,7 @@ Jiang, Xiaodong	30707	Adult Full	2.29256	1/27/2025	Ann Arbor Go Club	MI	0.52034	
 Jiang, Xinquan	30858	Adult Full	-9.30082	3/26/2025		CA	0.79106	3/31/2024
 Jiang, Xinying	20705	Adult Full	6.85992	5/10/2021			0.29030	10/26/2019
 Jiang, Xizhe	22592	Youth	-7.93077	4/21/2017	Syracuse Go Club	NY	1.09737	4/16/2016
-jiang, xukun	30708	Youth	5.06575	1/29/2027		TX	0.21341	12/6/2026
+jiang, xukun	30708	Youth	5.06575	1/29/2028		TX	0.21341	12/6/2026
 Jiang, Yazhi	32362	Youth		2/14/2027		VA		
 Jiang, Yimin	6414	Adult Full	-2.52000	4/28/1994		VA	0.53000	9/1/1993
 Jiang, Yin	20526	Adult Full	2.09357	4/3/2014			0.63459	2/16/2013
