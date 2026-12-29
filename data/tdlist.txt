@@ -7433,6 +7433,7 @@ Korodj, Steve	9113	Tournament Pass	-4.76000	5/28/1998		CO	0.56000	6/1/1998
 Koroski, PJ	13948	Adult Full	-21.69000	10/28/2006	Empty Sky Go Club	ME	1.00000	11/1/2005
 Koshida, Masatsun	7778	Tournament Pass	3.92000	8/28/1995			0.57000	9/1/1997
 Koshiya, Kazuo	9344	Adult Full	6.95000	12/26/2000		NJ	0.47000	3/1/2000
+Koshland, Ed	32986	Adult Full		12/27/2027		TN		
 Koslow, Julian Anthony	18586	Adult Full	-16.27919	1/11/2018	San Diego Go Club	CA	0.35640	8/6/2017
 Koss, Matt	26069	Adult Full	-16.73227	9/5/2023	West Michigan Go Club	MI	0.70874	10/1/2022
 Kostka, Hans	6651	Adult Full	1.74000	9/28/1997		IL	0.46000	1/1/1998
@@ -8533,7 +8534,7 @@ Liang, Guang Xiang	18380	Adult Full	-4.88707	11/15/2011		CA	0.67049	9/18/2010
 Liang, Guangqiu	23539	Adult Full	5.67843	10/8/2026		GA	0.44036	10/19/2025
 Liang, Haolin	31003	Youth	-6.52407	5/22/2025		TX	0.66075	7/23/2024
 Liang, ISOBEL	23346	Youth	-13.25840	7/30/2021		NJ	0.40190	7/14/2019
-Liang, Jie	11018	Adult Full	7.17865	12/28/2026		NH	0.62693	1/25/2025
+Liang, Jie	11018	Adult Full	7.17865	12/27/2027		NH	0.62693	1/25/2025
 Liang, Jonathan	14796	Adult Full	-3.21939	3/1/2013	Feng Yun Go School	NJ	0.50813	2/25/2012
 Liang, Lihui	23394	Tournament Pass	-9.98613	7/16/2017		CA	0.85546	7/8/2017
 Liang, Maozhi	6050	Adult Full	-6.52000	5/28/1993		IL	0.47000	9/1/1993
@@ -14656,7 +14657,7 @@ Walker, Hal	9709	Adult Full	-7.67550	4/12/2024		OH	0.48042	7/12/2023
 Walker, Justin	12451	Adult Full	-9.15000	2/13/2005		CO	0.88000	9/1/2004
 Walker, Kevin	2016	Adult Full	-1.35000	6/27/1999		UT	0.53000	6/1/1998
 Walker, Kevin	14346	Adult Full	-22.22000	3/21/2007	Seattle AGA Chapter	WA	2.27000	3/1/2006
-Walker, Mead	3252	Adult Full	-7.69616	1/11/2027	Phoenixville Go Club	PA	1.07497	3/14/2026
+Walker, Mead	3252	Adult Full	-7.69616	1/11/2028	Phoenixville Go Club	PA	1.07497	3/14/2026
 Walker, Roland	14615	Adult Full	-11.16000	7/12/2007		IL	0.91000	7/1/2007
 Walker, Stephen	20238	Tournament Pass	-2.95446	10/20/2012			0.63891	11/7/2015
 Walkowiak, Adrien	22684	Adult Full	-6.97581	6/8/2017		IL	0.51723	10/8/2016
