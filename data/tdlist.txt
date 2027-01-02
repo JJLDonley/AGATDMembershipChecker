@@ -3500,7 +3500,7 @@ Edelmann, Matthew	25762	Adult Full	-13.38412	3/10/2023	Stony Brook University Go
 Edey, Marion	2482	Adult Full	-9.85531	5/24/2027	National Go Center	MD	0.31626	11/1/2026
 Edgar, David	21218	Adult Full	3.51592	6/11/2027		OH	0.49157	6/18/2026
 Edge, Jake	16430	Adult Full	-13.70118	1/2/2026		SD	0.35584	8/1/2010
-Edmonds, Joshua	20852	Adult Full	1.66470	1/4/2027		OH	0.32546	3/28/2026
+Edmonds, Joshua	20852	Adult Full	1.66470	1/4/2028		OH	0.32546	3/28/2026
 Edson, Sandra	8954	Adult Full	-11.32372	3/19/2017			0.61105	4/9/2016
 Edwards, Bill	3018	Adult Full	-2.85126	8/27/2024	Atlanta Go Club	GA	0.84707	9/16/2023
 Edwards, Brad	12566	Adult Full	-14.02000	12/30/2018		FL	0.58000	6/1/2008
@@ -8265,7 +8265,7 @@ Li, Baifu	16314	Adult Full	-6.30015	6/11/2016		VA	0.48298	6/13/2015
 Li, Bengu	15939	Adult Full	1.10000	11/7/2008	Portland Go Club	OR	0.56000	12/1/2007
 Li, Bin	4250	Adult Full	1.97694	5/28/1990		NY	0.86720	8/27/2011
 Li, Bo	24105	Adult Full	-1.27849	6/7/2023		CA	0.54354	10/22/2022
-Li, Brett	31188	Youth	-5.43661	1/11/2027		CA	0.63776	9/5/2026
+Li, Brett	31188	Youth	-5.43661	1/11/2028		CA	0.63776	9/5/2026
 Li, Calvin	15207	Adult Full	-12.87000	2/8/2008		VA	0.49000	8/1/2007
 Li, Calvin	26153	Adult Full	-16.41218	10/22/2025	National Go Center	VA	0.85999	10/21/2023
 Li, Caroline	26304	Youth	-7.40041	1/3/2027		MD	0.44224	5/23/2026
@@ -14283,7 +14283,7 @@ Tsai, Norman	13700	Adult Full	6.19249	8/22/2017		CA	0.33572	10/22/2016
 Tsai, Peter	6974	Adult Full	-3.31000	5/3/2000		IL	0.64000	6/1/1999
 Tsai, Robert	6070	Adult Full	5.90000	7/28/1996		MA	0.00000	11/15/1992
 Tsai, Simon	19996	Adult Full	-1.12843	6/8/2013		VA	0.69671	6/16/2012
-Tsai, Tevis	21013	Adult Full	-1.84860	1/1/2028	GWRM Baltimore Go Club	MD	0.28541	7/25/2026
+Tsai, Tevis	21013	Adult Full	-1.84860	1/21/2028	GWRM Baltimore Go Club	MD	0.28541	7/25/2026
 Tsai, Tiffany	9149	Adult Full	4.54000	9/20/2006		CA	0.26000	8/1/2006
 Tsai, Yu-Chen	32997	Youth		12/19/2027	Phoenix Go Club	AZ		
 Tsalyuk, Alexander	20325	Adult Full	-27.98777	12/16/2013		CO	1.28588	11/2/2013
@@ -14908,7 +14908,7 @@ Wang, Michelle	21461	Adult Full	-23.77112	10/25/2015		CA	1.64037	10/26/2014
 Wang, Min	25952	Adult Full	-1.37720	10/26/2024	Danger Monkey Go Club	CO	0.41563	10/28/2023
 Wang, Ming	12750	Tournament Pass	-1.35000	6/10/2004		MI	0.71000	6/1/2004
 Wang, Mingxuan	31503	Youth		1/19/2026		MA		
-Wang, Mingxuan	32252	Adult Full	4.91029	12/13/2026	Massachusetts Go Association	MA	0.32625	9/5/2026
+Wang, Mingxuan	32252	Adult Full	4.91029	1/1/2028	Massachusetts Go Association	MA	0.32625	9/5/2026
 Wang, Minzhi	23432	Adult Full	5.11110	7/12/2020		NY	0.51382	8/31/2019
 Wang, Mitchell	15284	Tournament Pass	-25.68000	2/27/2007			1.09000	3/1/2007
 Wang, Muyuan	20524	Adult Full	3.53512	2/17/2017	Capital Go Club	MD	0.30463	5/28/2016
